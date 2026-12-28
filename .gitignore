@@ -1,0 +1,17 @@
+node_modules/
+dist/
+coverage/
+*.log
+test-results/
+playwright-report/
+.env*
+*.pem
+*.key
+private/
+raw/
+*.policylab.json
+*.parquet
+.venv/
+__pycache__/
+.DS_Store
+.vscode/

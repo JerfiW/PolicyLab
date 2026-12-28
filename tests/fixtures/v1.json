@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "old",
+  "name": "Illustrative v1 fixture",
+  "created": "2026-01-01T00:00:00.000Z",
+  "updated": "2026-01-02T00:00:00.000Z",
+  "illustrative": true,
+  "summary": "Migration test only",
+  "nodes": [
+    {
+      "id": "a",
+      "label": "A",
+      "kind": "Activity",
+      "x": 1,
+      "y": 2,
+      "group": null,
+      "description": "",
+      "references": [
+        "legacy"
+      ]
+    }
+  ],
+  "edges": [],
+  "references": [
+    {
+      "id": "legacy",
+      "citation": "Illustrative legacy attachment",
+      "url": "",
+      "notes": "Retain",
+      "status": "Mixed"
+    }
+  ],
+  "appraisals": [
+    {
+      "id": "judgment",
+      "referenceId": "legacy",
+      "method": "Fixture",
+      "judgment": "Unknown"
+    }
+  ],
+  "reproduction": {
+    "creator": "PolicyLab 0.1",
+    "notes": "",
+    "seed": null
+  },
+  "groups": [],
+  "interventions": [],
+  "objectives": [],
+  "outcomes": [],
+  "populations": [],
+  "geographies": [],
+  "datasets": [],
+  "assumptions": [],
+  "parameters": [],
+  "scenarios": [],
+  "criteria": [],
+  "preferences": [],
+  "evaluations": [],
+  "analyses": []
+}

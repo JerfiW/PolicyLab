@@ -1,0 +1,1130 @@
+.app {
+  --signal: #ffda26;
+  --bg: white;
+  --surface: #f4f4f0;
+  --text: #131311;
+  --sub: #5c5c54;
+  --line: #d9d9d2;
+  --soft: #eeeee9;
+  --accent: #674e00;
+  --wash: #fff2ab;
+  --bad: #ab2826;
+  --rail: 79px;
+  --focus: #2a5eca;
+  display: grid;
+  grid-template-columns: var(--rail) minmax(0, 1fr);
+  grid-template-rows: auto minmax(0, 1fr) auto;
+}
+.app.night {
+  --bg: #191918;
+  --surface: #101010;
+  --text: #fafaf6;
+  --sub: #bebeb6;
+  --line: #393936;
+  --soft: #282824;
+  --accent: #ffde43;
+  --wash: #463d14;
+  --bad: #ff9e97;
+  --focus: #9bbfff;
+}
+.app.atHome {
+  --rail: 0px;
+}
+.app .stage,
+.app .statusbar {
+  grid-column: 2;
+}
+.app .stage {
+  grid-row: 2;
+  min-width: 0;
+  outline: none;
+}
+.app .top,
+.workspaceNav,
+.globe,
+.front {
+  --focus: #ffe454;
+}
+.app .top {
+  height: 62px;
+  grid-column: 1/-1;
+  grid-row: 1;
+  background: #080808;
+  color: white;
+  padding: 0 22px;
+  gap: 15px;
+  border-color: #2b2b29;
+  --line: #494946;
+  --soft: #242421;
+  --sub: #c3c3bc;
+}
+.atHome .top {
+  padding-inline: 6%;
+  height: 74px;
+}
+.atHome .brand span {
+  display: inline;
+}
+.atHome .brand {
+  font-size: 26px;
+}
+.atHome .homeProjects {
+  color: #eee;
+  height: 40px;
+  padding: 0 14px;
+  margin-left: 16px;
+}
+.top .tool {
+  color: white;
+}
+.top .quick {
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  padding: 0 9px;
+  height: 35px;
+  color: #d2d2cc;
+  font-size: 13px;
+}
+.quick kbd {
+  font:
+    500 11px "DM Sans Variable",
+    sans-serif;
+  background: #30302f;
+  border-radius: 3px;
+  padding: 2px 6px;
+  color: #efefed;
+}
+.top .sample {
+  border: 1px solid #655c25;
+  color: var(--signal);
+  background: none;
+  border-radius: 4px;
+}
+.top .project {
+  max-width: 34vw;
+}
+.app .primary,
+.app .primary:hover {
+  background: var(--signal);
+  color: #090909;
+  border: 0;
+  font-weight: 730;
+}
+.app .primary:hover {
+  background: #ffe86c;
+}
+.app .primary:disabled {
+  opacity: 0.58;
+}
+.app .workspaceNav {
+  background: #080808;
+  color: #c3c3bd;
+  overflow: auto;
+  display: flex;
+  flex-direction: column;
+  grid-column: 1;
+  grid-row: 2/-1;
+  gap: 5px;
+  align-items: stretch;
+  padding: 14px 7px;
+  scrollbar-width: thin;
+  scrollbar-color: #777 #111;
+}
+.workspaceNav button {
+  min-height: clamp(53px, 7.4vh, 70px);
+  flex: none;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 12px;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  border-radius: 8px;
+}
+.workspaceNav button:nth-child(6) {
+  margin-top: 17px;
+  position: relative;
+}
+.workspaceNav button:nth-child(6):before {
+  content: "";
+  position: absolute;
+  top: -12px;
+  width: 70%;
+  height: 1px;
+  background: #393938;
+}
+.workspaceNav button svg {
+  width: 22px;
+  height: 22px;
+  stroke-width: 1.6;
+}
+.workspaceNav button:hover,
+.top button:not(.primary):hover {
+  background: #292927;
+  color: white;
+}
+.workspaceNav button[aria-current] {
+  background: var(--signal);
+  color: black;
+  font-weight: 800;
+}
+.app
+  :where(a, button, input, select, summary, textarea, [tabindex]):focus-visible,
+.app .upload:focus-within {
+  outline: 3px solid var(--focus);
+  outline-offset: -2px;
+}
+.app .skip {
+  position: absolute;
+  left: 0;
+  top: -200px;
+  z-index: 100;
+  padding: 14px;
+}
+.app .skip:focus-visible {
+  top: 0;
+  color: black;
+  background: var(--signal);
+}
+.app :is(button, .btn, a, summary) {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: #ffda2655;
+}
+.app :is(button, .btn, summary):active:not(:disabled) {
+  filter: brightness(0.87);
+}
+.app :is(input, select, textarea) {
+  accent-color: var(--accent);
+  border-color: color-mix(in srgb, var(--sub) 52%, var(--bg));
+  border-radius: 5px;
+}
+.app input[type="range"] {
+  accent-color: var(--text);
+  cursor: pointer;
+}
+.app :where(table, output, dd) {
+  font-variant-numeric: tabular-nums;
+}
+.app :where(h1, h2, h3) {
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+.app :where(p, li) {
+  text-wrap: pretty;
+}
+.app .searchBox:focus-within {
+  border-color: var(--focus);
+  box-shadow: 0 0 0 1px var(--focus);
+}
+.app .searchBox input:focus-visible {
+  outline: 0;
+}
+.app .btn {
+  border-color: color-mix(in srgb, var(--sub) 38%, var(--bg));
+  background: var(--bg);
+  color: var(--text);
+  box-shadow: none;
+}
+.app .btn:hover {
+  background: var(--soft);
+  border-color: var(--sub);
+}
+.app .btn.active {
+  background: var(--wash);
+}
+.app :where(.textButton, a):hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.app dialog {
+  overscroll-behavior: contain;
+  border: none;
+  border-radius: 13px;
+  box-shadow: 0 20px 80px #0004;
+}
+dialog::backdrop {
+  background: #0009;
+}
+dialog:is([aria-label="Projects"], [aria-label="Find a workspace"]) {
+  width: min(580px, 96vw);
+}
+.app dialog section > header {
+  margin-bottom: 17px;
+}
+.app dialog header > h2 {
+  font-size: 22px;
+  letter-spacing: -0.04em;
+}
+.app dialog .open {
+  padding: 12px;
+  min-height: 54px;
+  gap: 14px;
+}
+.app dialog .open > svg:first-child {
+  width: 23px;
+  height: 23px;
+  color: var(--text);
+}
+.app dialog .open span {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.app dialog .file[data-open="true"] {
+  background: var(--wash);
+}
+.files {
+  margin-top: 8px;
+}
+.finder .searchBox {
+  min-height: 44px;
+  margin-bottom: 12px;
+}
+.finder .recents {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+  padding-block: 8px;
+}
+.finder .recents button {
+  background: var(--soft);
+  padding: 6px;
+  font-size: 13px;
+}
+.app .failure {
+  color: #ffa5a0;
+}
+@media (max-width: 1150px) {
+  .top .quick span,
+  .top .quick kbd {
+    display: none;
+  }
+  .app .top {
+    gap: 8px;
+    padding-inline: 14px;
+  }
+}
+@media (max-width: 960px) {
+  .app {
+    --rail: 65px;
+  }
+  .app .workspaceNav {
+    padding: 9px 3px;
+  }
+  .workspaceNav button {
+    font-size: 11px;
+  }
+  .top .project {
+    max-width: 40vw;
+  }
+}
+@media (max-width: 720px) {
+  .app {
+    grid-template-rows: auto minmax(0, 1fr) auto auto;
+    --rail: 0px;
+  }
+  .app .top {
+    height: 52px;
+    gap: 5px;
+    padding-inline: 9px;
+  }
+  .app.atHome .top {
+    height: 60px;
+    padding-inline: 5%;
+  }
+  .atHome .brand {
+    font-size: 20px;
+    gap: 4px;
+  }
+  .atHome .homeProjects {
+    margin: 0;
+    padding: 0 5px;
+    font-size: 13px;
+  }
+  .app .top .quick,
+  .app .top .tool {
+    height: 39px;
+    width: 32px;
+    padding: 0;
+    border: 0;
+    flex-shrink: 0;
+  }
+  .top .project {
+    max-width: none;
+  }
+  .top .sample {
+    font-size: 10px;
+  }
+  .app .workspaceNav {
+    grid-row: 4;
+    grid-column: 1/-1;
+    padding: 4px 6px calc(4px + env(safe-area-inset-bottom));
+    flex-direction: row;
+    gap: 1px;
+    scrollbar-width: none;
+  }
+  .workspaceNav button {
+    min-height: 48px;
+    min-width: 60px;
+    flex: 1;
+    gap: 3px;
+    font-size: 11.5px;
+  }
+  .workspaceNav button svg {
+    width: 19px;
+    height: 19px;
+  }
+  .workspaceNav button:nth-child(6) {
+    margin: 0;
+  }
+  .workspaceNav button:nth-child(6):before {
+    display: none;
+  }
+  .app .statusbar {
+    grid-row: 3;
+    padding-inline: 9px;
+  }
+  .app dialog {
+    margin: auto auto 0;
+    max-width: 100%;
+    width: 100%;
+    max-height: 92dvh;
+    border-radius: 16px 16px 0 0;
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+  .app dialog section {
+    padding: 18px;
+  }
+  .app dialog .open {
+    padding: 9px;
+    gap: 6px;
+  }
+  .app dialog .file .tool {
+    width: 32px;
+  }
+  .top .failure {
+    position: fixed;
+    top: 55px;
+    background: #4e1818;
+    z-index: 40;
+    left: 5%;
+    padding: 5px;
+  }
+}
+@media (pointer: coarse) {
+  .app :is(.btn, .primary, .danger, select, summary, .textButton) {
+    min-height: 40px;
+  }
+  .app input:not([type="checkbox"], [type="radio"], [type="range"]) {
+    min-height: 39px;
+  }
+  .app input[type="range"] {
+    min-height: 32px;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  dialog[open] {
+    animation: open-panel 0.14s ease-out;
+  }
+  .workspaceNav svg {
+    transition: transform 0.14s;
+  }
+  .workspaceNav button:active svg {
+    transform: scale(0.9);
+  }
+}
+@keyframes open-panel {
+  from {
+    opacity: 0.45;
+    transform: translateY(7px);
+  }
+}
+@media (prefers-contrast: more) {
+  .app {
+    --line: var(--sub);
+  }
+  .app dialog {
+    border: 2px solid var(--text);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .app *,
+  .app *:before,
+  .app *:after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+.app .top .saved svg {
+  color: var(--signal);
+}
+.app .top .logolink {
+  text-decoration: none;
+}
+.app .workspaceNav button[aria-current] {
+  color: black;
+  background: var(--signal);
+}
+.app .library h4,
+.app .details h4,
+.app .topics h4,
+.app .profile h4,
+.app .listHeading {
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--sub);
+  font-weight: 650;
+  font-size: 13px;
+}
+.library .entry .symbol {
+  border-radius: 50%;
+}
+.app .library .entry {
+  min-height: 41px;
+}
+.app .library header h2,
+.app .inspector header h2 {
+  letter-spacing: -0.04em;
+  font-size: 17px;
+}
+.app .canvas .card {
+  border-radius: 6px;
+  border: 1px solid var(--line);
+  box-shadow:
+    0 2px 3px #1111,
+    0 6px 14px #1111;
+  border-left: 5px solid var(--tone);
+}
+.canvas .card .category {
+  border-radius: 4px;
+  background: none;
+  gap: 6px;
+  padding: 0 12px;
+  font-size: 13px;
+}
+.canvas .card strong {
+  margin: 3px 13px;
+  letter-spacing: -0.04em;
+}
+.canvas .card[data-kind="Assumption"] {
+  border: 2px dashed var(--tone);
+  border-radius: 18px;
+}
+.canvas .card[data-kind="Risk"] {
+  background: color-mix(in srgb, var(--tone) 7%, var(--bg));
+}
+.canvas .card[data-kind="Outcome"] {
+  border-radius: 6px 27px 27px 6px;
+}
+.app .canvas .selected .card,
+.app .canvas .react-flow__node:focus-visible .card {
+  background: var(--signal);
+  border-color: #171713;
+  color: #080808;
+  box-shadow:
+    0 0 0 2px var(--bg),
+    0 0 0 4px var(--text),
+    0 6px 20px #18181820;
+}
+.canvas .selected .category,
+.canvas .selected .symbol,
+.canvas .selected .group {
+  color: #080808;
+}
+.canvas .overview .card strong {
+  margin: 2px 6px;
+  font-size: 22px;
+  line-height: 1.08;
+}
+.canvas.overview .card strong {
+  font-size: 21px;
+  line-height: 1.12;
+  margin: 3px 10px;
+}
+.canvas.overview .card .category {
+  font-size: 0;
+  height: 33px;
+}
+.canvas.overview .refcount {
+  font-size: 18px;
+}
+.app .canvas .tools {
+  background: #151514;
+  color: white;
+  --sub: #eee;
+  --line: #444;
+  --soft: #333;
+  --focus: var(--signal);
+  border-color: #31312e;
+  border-radius: 10px;
+  padding: 5px;
+  box-shadow: 0 3px 12px #0003;
+}
+.canvas .tools .active {
+  background: var(--signal);
+  color: black;
+}
+.canvas .legend {
+  padding: 6px 10px;
+  font-size: 13px;
+  white-space: nowrap;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  bottom: 27px;
+}
+.app .tabs .chosen,
+.app .tabsD button[aria-pressed="true"],
+.app .kindTabs button.chosen {
+  color: var(--text);
+  border-bottom: 3px solid var(--signal);
+  font-weight: 750;
+}
+.app .inspector .fields {
+  padding-block: 16px;
+}
+.app .inspector .refsection {
+  background: var(--surface);
+}
+.app .inspector .refsection .btn {
+  background: var(--bg);
+}
+.app .inspector .tabs {
+  justify-content: space-between;
+  gap: 0;
+}
+.inspector .tabs button {
+  flex: 1;
+}
+.app .dhead,
+.app .researchHead {
+  background: var(--bg);
+  padding-block: 16px;
+}
+.app :is(.dhead, .researchHead) h1 {
+  font-size: clamp(22px, 2vw, 32px);
+  letter-spacing: -0.05em;
+  line-height: 1.2;
+}
+.app .topics,
+.app .research .details,
+.app .profile {
+  background: var(--surface);
+}
+.app .discoverList,
+.app .researchBar {
+  background: var(--bg);
+}
+.app .searchBox {
+  border-color: color-mix(in srgb, var(--sub) 50%, var(--bg));
+  border-radius: 6px;
+}
+.app .searchBox input {
+  font-size: 15px;
+}
+.suggestions,
+.places,
+.readNext {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.suggestions {
+  padding: 0 18px 10px;
+}
+.suggestions button,
+.places button,
+.readNext button {
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 13px;
+  font-weight: 680;
+  background: var(--soft);
+}
+.app :is(.suggestions, .places, .readNext) button:hover {
+  background: var(--wash);
+}
+.app .profile h2,
+.app .detailsScroll h3:first-child {
+  font-size: clamp(21px, 1.6vw, 26px);
+  line-height: 1.16;
+  letter-spacing: -0.04em;
+}
+.app .glance {
+  padding: 16px;
+  background: #121212;
+  border: 0;
+  border-radius: 6px;
+  gap: 9px;
+}
+.app .glance span {
+  color: #eee;
+  font-size: 12px;
+}
+.app .glance b {
+  color: var(--signal);
+  font-size: 24px;
+}
+.app .profile p,
+.app .detailsScroll p {
+  font-size: 14px;
+  line-height: 1.55;
+}
+.app .readNext {
+  padding: 6px 12px;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--line);
+  font-size: 12px;
+}
+.readNext button {
+  font-size: 12px;
+  padding: 6px;
+}
+.app .recordTitle {
+  padding-left: 14px;
+  border-left: 3px solid #90918d;
+  font-size: 15px;
+}
+.recordTitle[data-type="Study"] {
+  border-color: #4572be;
+}
+.recordTitle[data-type="Finding"] {
+  border-color: #118354;
+}
+.recordTitle[data-type="Appraisal"] {
+  border-color: #995bc6;
+}
+.app .recordTitle small,
+.app .sourceStatus {
+  font-size: 13px;
+}
+.app .recordRow.current {
+  box-shadow: none;
+}
+.app .bubbleTable th[data-axis="true"] {
+  background: var(--signal);
+  color: black;
+}
+.app .bubbleTable td[data-axis="true"] {
+  background: color-mix(in srgb, var(--wash) 50%, var(--bg));
+}
+.app .bubbleTable button {
+  scroll-margin: 82px 5px 8px 178px;
+}
+.app .bubbleTable .bubble {
+  background: var(--text);
+  color: var(--bg);
+  font-size: 14px;
+  font-weight: 750;
+}
+.app .bubbleTable .cell.picked {
+  background: var(--signal);
+  color: #111;
+  box-shadow: inset 0 0 0 2px #222;
+}
+.app .cell.picked .bubble {
+  background: black;
+  color: white;
+}
+.app .bubbleTable .cell.picked .direction {
+  color: #121212;
+}
+.app .bubbleTable .cell:not(.picked):hover {
+  box-shadow: inset 0 0 0 2px var(--text);
+}
+.app .networkBody .field {
+  --text: #fafaf6;
+  --surface: #10100f;
+  --bg: #1a1a18;
+  --line: #494941;
+  --sub: #c5c4bc;
+  --soft: #383831;
+  --focus: #fff;
+  --accent: var(--signal);
+  color: var(--text);
+  background-color: var(--surface);
+  background-image: radial-gradient(#383832 0.75px, transparent 0.8px);
+  background-size: 17px 17px;
+}
+.field .graphCap .isolate {
+  margin-left: 0;
+}
+.field .graphCap button.isolate[aria-pressed="true"] {
+  background: var(--signal);
+  color: black;
+}
+.field .graphCap b {
+  margin-right: auto;
+}
+.app .graphFoot {
+  border-top: 1px solid #363633;
+  background: #151514;
+}
+.field .graphCap {
+  background: #151514;
+}
+.app .graphFoot span {
+  color: #f1f1e9;
+}
+.field .graphFoot button:hover {
+  background: var(--soft);
+}
+.field .netLabel {
+  letter-spacing: -0.02em;
+  font-size: 16px;
+}
+.net .faint:not(:hover, :focus-visible) {
+  opacity: 0.28;
+}
+.net g[role="button"]:focus-visible > :first-child {
+  stroke: #fff;
+  stroke-width: 5px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .net g[role="button"] {
+    transition: opacity 0.16s ease-out;
+  }
+  .app :is(.detailsScroll, .simSheet, .graphInspector) {
+    animation: reveal 0.14s ease-out;
+  }
+}
+@keyframes reveal {
+  from {
+    opacity: 0.55;
+  }
+}
+@media (max-width: 1100px) {
+  .suggestions {
+    display: none;
+  }
+}
+@media (max-width: 720px) {
+  .app .dhead,
+  .app .researchHead {
+    padding-block: 9px;
+  }
+  .app .dhead h1,
+  .app .researchHead h1 {
+    font-size: 20px;
+  }
+  .app .readNext {
+    padding: 4px;
+  }
+  .app .readNext button {
+    min-height: 34px;
+  }
+  .app .graphCap {
+    padding: 6px 10px;
+    gap: 5px;
+    font-size: 11px;
+  }
+  .app .graphCap button {
+    padding: 6px;
+    font-size: 12px;
+  }
+  .app .graphFoot {
+    padding: 9px;
+  }
+  .app .bubbleTable button {
+    scroll-margin-left: 108px;
+  }
+  .app .glance {
+    padding: 10px;
+  }
+  .app .canvas .card strong {
+    font-size: 17px;
+  }
+  .app .tools .tool {
+    flex-shrink: 1;
+  }
+}
+
+.app .top a.logolink {
+  color: white;
+}
+.app .top .brand {
+  color: white;
+}
+.app .dl .primary,
+.app .sim .primary {
+  background: var(--signal);
+  color: #080808;
+}
+.app .dl .primary:enabled:hover,
+.app .sim .primary:enabled:hover {
+  background: #ffe979;
+  color: #080808;
+}
+.app .workspaceNav button[aria-current]:hover {
+  background: #ffe979;
+}
+.app dialog .open:hover {
+  background: var(--soft);
+}
+.app .cover .frontActions a {
+  color: white;
+}
+.app .cover .credit a {
+  color: #c7c7bd;
+}
+.app .cover .credit a:hover,
+.app .cover .frontActions a:hover {
+  color: var(--signal);
+}
+.app .react-flow__attribution a {
+  color: var(--sub);
+  font-size: 11px;
+  text-decoration: underline;
+}
+.app .canvas .react-flow__attribution {
+  background: var(--surface);
+}
+.homeLink {
+  color: #f4f4f1 !important;
+  text-decoration: none;
+  font-weight: 570;
+  padding: 10px;
+}
+.trial {
+  display: grid;
+  gap: 17px;
+}
+.trial label {
+  font-size: 15px;
+}
+.trial label b {
+  font-size: 20px;
+  float: right;
+}
+.trial input {
+  width: 100%;
+  min-height: 34px;
+  margin-block: 8px;
+}
+.trialPlot {
+  background: #141413;
+  color: white;
+  padding: 21px;
+  border-radius: 8px;
+}
+.trialPlot small,
+.trialPlot > span {
+  display: block;
+  color: #ccc;
+  font-size: 13px;
+}
+.trialPlot strong {
+  color: var(--signal);
+  font-size: 34px;
+  letter-spacing: -0.05em;
+}
+.trialLine {
+  height: 19px;
+  margin: 14px 0 5px;
+  background: #43433d;
+  position: relative;
+}
+.trialLine i {
+  position: absolute;
+  z-index: 1;
+  top: -3px;
+  bottom: -3px;
+  width: 3px;
+  background: white;
+  box-shadow: 0 0 0 1px black;
+}
+.trialLine div {
+  transform-origin: left center;
+  background: var(--signal);
+  height: 100%;
+}
+.trialPlot p {
+  color: white;
+  margin-top: 9px;
+  font-size: 15px;
+}
+.app dialog[aria-label="How far will the budget go?"] {
+  width: min(96vw, 495px);
+}
+.app dialog[aria-label="Find a workspace"] .finder {
+  max-height: min(60dvh, 620px);
+  overflow: auto;
+}
+.finder .searchBox {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.finder .open {
+  scroll-margin-top: 56px;
+}
+.app dialog .open {
+  min-width: 0;
+}
+.app dialog .file {
+  flex-wrap: nowrap;
+}
+.app .stage [role="status"]:is(p) {
+  padding: 18px;
+}
+.app .canvas .tools .tool[aria-label="Spotlight links of selection"].active {
+  outline: 1px solid var(--signal);
+}
+@media (max-width: 800px) {
+  .homeLink {
+    display: none;
+  }
+}
+@media (max-width: 720px) {
+  .app .workspaceNav {
+    scroll-snap-type: x proximity;
+  }
+  .app .workspaceNav button {
+    scroll-snap-align: center;
+  }
+  .app .workspaceNav button {
+    min-width: max(61px, calc((100% - 5px) / 6));
+    white-space: nowrap;
+  }
+  .app .workspaceNav button:nth-child(6) {
+    scroll-snap-align: center;
+  }
+  .app .statusbar {
+    min-height: 24px;
+    height: auto;
+    flex-wrap: wrap;
+  }
+  .app .brand {
+    flex-shrink: 0;
+  }
+  .app .obs .oTop {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: start;
+  }
+  .app .obs .oTop .oRow {
+    display: contents;
+  }
+  .app .obs .oTop span {
+    grid-column: 1;
+    font-size: 11px;
+    line-height: 1.4;
+  }
+  .app .obs .oTop .btn {
+    grid-column: 2;
+    grid-row: 1/3;
+  }
+  .app .obs .oTop strong {
+    align-self: center;
+    font-size: 18px;
+  }
+  .app .obs .oTools button[aria-label*="time"] {
+    min-height: 38px;
+  }
+  .app .obs .oNav button {
+    font-size: 13px;
+  }
+  .app .dl .dlTop select,
+  .app .sim .simTop select {
+    min-width: 0;
+    flex: 1 0 calc(50% - 5px);
+    padding-inline: 5px;
+    font-size: 13px;
+    text-overflow: ellipsis;
+  }
+  .app .dl .dlTop button {
+    min-height: 35px;
+    font-size: 12px;
+  }
+  .app .frontGrid .intro .resume {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+  }
+}
+@media (max-width: 360px) {
+  .app .dl .dlTop select,
+  .app .sim .simTop select {
+    padding-inline: 3px;
+    font-size: 12px;
+  }
+  .app .dl .dlTop button {
+    padding: 5px;
+  }
+  .app .dlTop span {
+    font-size: 11px;
+  }
+  .app .dl .dlTabs button {
+    font-size: 11px;
+  }
+  .app .obs .oTop span {
+    font-size: 10px;
+  }
+}
+.app .sim .stressKey {
+  color: var(--text);
+  background: var(--wash);
+  padding: 9px 12px;
+  font-size: 14px;
+}
+.app .sim .simTabs button {
+  padding-inline: 11px;
+}
+@media (max-width: 580px) {
+  .app .sim .simTabs {
+    justify-content: flex-start;
+    gap: 0;
+    overflow-x: auto;
+    flex-wrap: nowrap;
+  }
+  .app .sim .simTabs button {
+    flex: none;
+    min-height: 40px;
+    padding-inline: 8px;
+    font-size: 13px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .app .canvas .react-flow__node {
+    transition: none !important;
+  }
+}
+.app .finder label.searchBox {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+  padding: 0 10px;
+  background: var(--bg);
+  border: 1px solid var(--sub);
+  border-radius: 6px;
+}
+.app .finder label.searchBox:focus-within {
+  box-shadow: inset 0 0 0 2px var(--focus);
+}
+.app .finder .searchBox input {
+  border: 0;
+  background: none;
+  box-shadow: none;
+  min-width: 0;
+  outline: none;
+  width: 100%;
+}
+.app .saveAlert {
+  position: fixed;
+  z-index: 120;
+  top: 62px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(96%, 480px);
+}
+.app .saveAlert button {
+  background: var(--bad);
+  color: var(--bg);
+  padding: 12px;
+}
+@media (max-width: 360px) {
+  .app .dl .dlTabs {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

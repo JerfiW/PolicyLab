@@ -1,0 +1,1005 @@
+[
+  {
+    "ref": "11753",
+    "intervention": "Corruption audits",
+    "title": "Village road oversight",
+    "country": "Indonesia",
+    "population": "Village road projects",
+    "design": "Randomized trial",
+    "implementation": "Advance notice of more frequent audits and separate community oversight arms",
+    "cost": "Audit costs compared with missing spending",
+    "findings": [
+      {
+        "outcome": "Missing expenditure",
+        "direction": "Beneficial",
+        "description": "Announced audit increases reduced the spending discrepancy estimated by engineers."
+      },
+      {
+        "outcome": "Missing wages",
+        "direction": "Beneficial",
+        "description": "Community monitoring reduced the unexplained wage component."
+      },
+      {
+        "outcome": "Missing materials",
+        "direction": "Inconclusive",
+        "description": "Community monitoring did not clearly reduce unexplained materials spending."
+      }
+    ]
+  },
+  {
+    "ref": "14937",
+    "intervention": "Re-election eligibility",
+    "title": "Mayoral incentives in Brazil",
+    "country": "Brazil",
+    "population": "Municipal governments",
+    "design": "Observational comparison",
+    "implementation": "Term rules compared using municipal audits",
+    "cost": "",
+    "findings": [
+      {
+        "outcome": "Corruption",
+        "direction": "Beneficial",
+        "description": "Municipalities with re-election incentives had less misappropriation in audit data. Electoral incentives may coincide with other differences."
+      }
+    ]
+  },
+  {
+    "ref": "14123",
+    "intervention": "Local referendums",
+    "title": "Village project selection",
+    "country": "Indonesia",
+    "population": "Village residents",
+    "design": "Randomized trial",
+    "implementation": "Direct votes compared with delegate meetings",
+    "cost": "",
+    "findings": [
+      {
+        "outcome": "Satisfaction",
+        "direction": "Beneficial",
+        "description": "Residents reported greater satisfaction under direct voting."
+      },
+      {
+        "outcome": "Project knowledge",
+        "direction": "Beneficial",
+        "description": "Residents knew more about the selected project."
+      },
+      {
+        "outcome": "Participation intentions",
+        "direction": "Beneficial",
+        "description": "Reported willingness to contribute was higher with a direct vote."
+      }
+    ]
+  },
+  {
+    "ref": "24422",
+    "intervention": "Job search assistance",
+    "title": "Nevada employment services",
+    "country": "United States",
+    "population": "Unemployed workers",
+    "design": "Field experiment",
+    "implementation": "Nevada assistance programme",
+    "cost": "",
+    "findings": [
+      {
+        "outcome": "Employment",
+        "direction": "Beneficial",
+        "description": "Employment improved on average, with estimated losses for some participants."
+      },
+      {
+        "outcome": "Earnings",
+        "direction": "Beneficial",
+        "description": "Participants earned more on average over follow-up."
+      },
+      {
+        "outcome": "Housing stability",
+        "direction": "Beneficial",
+        "description": "Participants were less likely to lose homeownership."
+      },
+      {
+        "outcome": "Tax filing",
+        "direction": "Beneficial",
+        "description": "Federal tax filing rose among participants."
+      }
+    ]
+  },
+  {
+    "ref": "27267",
+    "intervention": "Unemployment insurance",
+    "title": "Longer benefit entitlement in Upper Austria",
+    "country": "Austria",
+    "population": "Unemployed workers",
+    "design": "Administrative comparison",
+    "implementation": "Extension of benefit duration",
+    "cost": "",
+    "findings": [
+      {
+        "outcome": "Unemployment duration",
+        "direction": "Adverse",
+        "description": "Eligibility for longer benefits was linked to longer spells out of work."
+      },
+      {
+        "outcome": "Disability claims",
+        "direction": "Beneficial",
+        "description": "Eligible women were less likely to file disability claims."
+      },
+      {
+        "outcome": "Cardiac events",
+        "direction": "Adverse",
+        "description": "Men faced higher estimated cardiac event risk under the extension."
+      }
+    ]
+  },
+  {
+    "ref": "21340",
+    "intervention": "Earned income tax credit",
+    "title": "Tax credits and single mothers",
+    "country": "United States",
+    "population": "Single mothers",
+    "design": "Quasi-experiment",
+    "implementation": "Credit generosity varied by year and family size",
+    "cost": "",
+    "findings": [
+      {
+        "outcome": "Employment",
+        "direction": "Beneficial",
+        "description": "More generous credits were associated with higher employment."
+      },
+      {
+        "outcome": "Poverty",
+        "direction": "Beneficial",
+        "description": "Fewer families fell below the poverty line after taxes and transfers."
+      }
+    ]
+  },
+  {
+    "ref": "15769",
+    "intervention": "Tax enforcement",
+    "title": "Audits and compliance in Denmark",
+    "country": "Denmark",
+    "population": "Income tax filers",
+    "design": "Randomized trial",
+    "implementation": "Random audits followed by warning letters",
+    "cost": "",
+    "findings": [
+      {
+        "outcome": "Income reporting",
+        "direction": "Beneficial",
+        "description": "Previously audited taxpayers subsequently declared more income themselves."
+      },
+      {
+        "outcome": "Income reporting",
+        "direction": "Beneficial",
+        "description": "Letters stating a higher audit probability produced larger reporting responses. Direction refers to disclosure."
+      }
+    ]
+  },
+  {
+    "ref": "20007",
+    "intervention": "Tax reminders",
+    "title": "Behavioural tax collection trials",
+    "country": "United Kingdom",
+    "population": "Individual taxpayers",
+    "design": "Field experiments",
+    "implementation": "Social norm and public goods messages in reminders",
+    "cost": "Authors describe no extra implementation cost in this context",
+    "findings": [
+      {
+        "outcome": "Tax compliance",
+        "direction": "Beneficial",
+        "description": "Enriched payment reminders improved compliance across the paired experiments."
+      },
+      {
+        "outcome": "Revenue",
+        "direction": "Beneficial",
+        "description": "Collections rose during the sample period."
+      }
+    ]
+  },
+  {
+    "ref": "28758",
+    "intervention": "Import tariffs",
+    "title": "Trade announcements and markets",
+    "country": "United States",
+    "population": "Listed companies",
+    "design": "Event analysis and modelling",
+    "implementation": "US–China trade announcements",
+    "cost": "",
+    "findings": [
+      {
+        "outcome": "Stock returns",
+        "direction": "Adverse",
+        "description": "Share prices fell around announcements, particularly for firms trading with China."
+      },
+      {
+        "outcome": "Welfare",
+        "direction": "Adverse",
+        "description": "Model-based estimates imply US welfare losses. This is an inferred quantity."
+      }
+    ]
+  },
+  {
+    "ref": "33527",
+    "intervention": "Conditional cash transfers",
+    "title": "Withdrawal of Prospera",
+    "country": "Mexico",
+    "population": "School-age youth",
+    "design": "Quasi-experiment",
+    "implementation": "Sudden withdrawal across areas with differing exposure",
+    "cost": "",
+    "findings": [
+      {
+        "outcome": "School enrolment",
+        "direction": "Adverse",
+        "description": "Withdrawal was associated with lower enrolment, particularly among high-school-age boys."
+      },
+      {
+        "outcome": "Child work",
+        "direction": "Adverse",
+        "description": "Work increased for high-school-age boys after withdrawal. Direction assumes prevention of early labour is valued."
+      }
+    ]
+  },
+  {
+    "ref": "18535",
+    "intervention": "Food stamps",
+    "title": "Childhood access to food assistance",
+    "country": "United States",
+    "population": "Childhood cohorts",
+    "design": "Quasi-experiment",
+    "implementation": "County rollout compared across birth cohorts",
+    "cost": "",
+    "findings": [
+      {
+        "outcome": "Metabolic health",
+        "direction": "Beneficial",
+        "description": "Childhood access was linked to less metabolic syndrome in adulthood."
+      },
+      {
+        "outcome": "Economic independence",
+        "direction": "Beneficial",
+        "description": "Women exposed as children showed greater adult economic self-sufficiency."
+      }
+    ]
+  },
+  {
+    "ref": "8061",
+    "intervention": "Social pensions",
+    "title": "Pension recipients and child growth",
+    "country": "South Africa",
+    "population": "Children in pension households",
+    "design": "Observational comparison",
+    "implementation": "Pension expansion with contrasts by recipient gender",
+    "cost": "",
+    "findings": [
+      {
+        "outcome": "Weight for height",
+        "direction": "Beneficial",
+        "description": "Girls had improved relative weight with pensions received by women."
+      },
+      {
+        "outcome": "Height for age",
+        "direction": "Beneficial",
+        "description": "Girls also showed better relative height in the female-recipient comparison."
+      },
+      {
+        "outcome": "Child growth",
+        "direction": "Inconclusive",
+        "description": "The paper reports limited gains for boys. Precision was not extracted."
+      }
+    ]
+  },
+  {
+    "ref": "22499",
+    "intervention": "Public works programmes",
+    "title": "Rural employment and crime",
+    "country": "India",
+    "population": "Rural households",
+    "design": "Observational comparison",
+    "implementation": "Employment guarantee rollout with rainfall controls",
+    "cost": "",
+    "findings": [
+      {
+        "outcome": "Property crime",
+        "direction": "Beneficial",
+        "description": "More programme employment was associated with lower property crime."
+      },
+      {
+        "outcome": "Violent crime",
+        "direction": "Beneficial",
+        "description": "Violent crime was also lower in the employment estimates."
+      }
+    ]
+  },
+  {
+    "ref": "32338",
+    "intervention": "Class size reduction",
+    "title": "Reanalysis of Tennessee STAR",
+    "country": "United States",
+    "population": "School pupils",
+    "design": "Experimental reanalysis",
+    "implementation": "Smaller classes with varying compliance",
+    "cost": "",
+    "findings": [
+      {
+        "outcome": "Education",
+        "direction": "Mixed",
+        "description": "Test score estimates varied substantially between schools. Scaling depends on compliance and context."
+      }
+    ]
+  },
+  {
+    "ref": "15323",
+    "intervention": "Teacher incentives",
+    "title": "Performance bonuses in Andhra Pradesh",
+    "country": "India",
+    "population": "Rural primary pupils",
+    "design": "Randomized trial",
+    "implementation": "Teacher bonus tied to independent student tests",
+    "cost": "Mean bonus around 3% of annual pay, excluding other programme expenses",
+    "findings": [
+      {
+        "outcome": "Mathematics",
+        "direction": "Beneficial",
+        "description": "Pupils in incentive schools did better on mathematics tests."
+      },
+      {
+        "outcome": "Language",
+        "direction": "Beneficial",
+        "description": "Pupils in incentive schools did better on language tests."
+      },
+      {
+        "outcome": "Education",
+        "direction": "Beneficial",
+        "description": "Performance also improved in subjects outside the incentive scheme."
+      }
+    ]
+  },
+  {
+    "ref": "20308",
+    "intervention": "School meals",
+    "title": "Free breakfast delivery",
+    "country": "United States",
+    "population": "School pupils",
+    "design": "Experimental analysis",
+    "implementation": "Universal cafeteria breakfast or meals in class",
+    "cost": "",
+    "findings": [
+      {
+        "outcome": "Meal participation",
+        "direction": "Beneficial",
+        "description": "Both approaches increased school breakfast use, partly by moving meals from home."
+      },
+      {
+        "outcome": "Nutrition",
+        "direction": "Inconclusive",
+        "description": "Overall daily nutrition gains were unclear despite higher take-up."
+      },
+      {
+        "outcome": "Education",
+        "direction": "Inconclusive",
+        "description": "The authors report little evidence of overall achievement gains."
+      }
+    ]
+  },
+  {
+    "ref": "24181",
+    "intervention": "Rent control",
+    "title": "Rent control expansion in San Francisco",
+    "country": "United States",
+    "population": "Renters and landlords",
+    "design": "Quasi-experiment",
+    "implementation": "Extended rent regulation",
+    "cost": "",
+    "findings": [
+      {
+        "outcome": "Housing stability",
+        "direction": "Beneficial",
+        "description": "Covered renters were more likely to stay at the same address."
+      },
+      {
+        "outcome": "Rental supply",
+        "direction": "Adverse",
+        "description": "Landlords reduced the stock offered for rent."
+      },
+      {
+        "outcome": "Rents",
+        "direction": "Adverse",
+        "description": "Authors attribute higher citywide rents to reduced supply. This is a market-level estimate."
+      }
+    ]
+  },
+  {
+    "ref": "32289",
+    "intervention": "Eviction moratoria",
+    "title": "Tenant screening during eviction restrictions",
+    "country": "United States",
+    "population": "Rental applicants",
+    "design": "Field experiment and policy timing",
+    "implementation": "Staggered expiry of moratoria and inquiry experiment",
+    "cost": "",
+    "findings": [
+      {
+        "outcome": "Equal access",
+        "direction": "Adverse",
+        "description": "Managers shifted responses away from Black applicants during restrictions."
+      },
+      {
+        "outcome": "Response rate",
+        "direction": "Inconclusive",
+        "description": "Overall responsiveness showed no clear change despite shifts between groups."
+      }
+    ]
+  },
+  {
+    "ref": "19322",
+    "intervention": "Slum upgrading",
+    "title": "TECHO dwelling improvements",
+    "country": "El Salvador; Mexico; Uruguay",
+    "population": "Households in informal settlements",
+    "design": "Field experiment",
+    "implementation": "Basic prefabricated dwellings on site",
+    "cost": "",
+    "findings": [
+      {
+        "outcome": "Housing conditions",
+        "direction": "Beneficial",
+        "description": "Household dwelling conditions improved in the upgrade programme."
+      },
+      {
+        "outcome": "Satisfaction",
+        "direction": "Beneficial",
+        "description": "Recipients reported better quality of life."
+      },
+      {
+        "outcome": "Perceived safety",
+        "direction": "Mixed",
+        "description": "Perceived safety rose in El Salvador. Comparable gains were unclear in the two other samples."
+      },
+      {
+        "outcome": "Employment",
+        "direction": "Inconclusive",
+        "description": "Labour outcomes showed no robust change across the samples."
+      }
+    ]
+  },
+  {
+    "ref": "18950",
+    "intervention": "Microcredit",
+    "title": "Spandana expansion in Hyderabad",
+    "country": "India",
+    "population": "Urban households",
+    "design": "Randomized trial",
+    "implementation": "Group lending branches introduced by area",
+    "cost": "",
+    "findings": [
+      {
+        "outcome": "Credit access",
+        "direction": "Beneficial",
+        "description": "Borrowing was initially more common in areas assigned a branch."
+      },
+      {
+        "outcome": "Investment",
+        "direction": "Beneficial",
+        "description": "Existing enterprises invested more in early follow-up."
+      },
+      {
+        "outcome": "Consumption",
+        "direction": "Inconclusive",
+        "description": "Average spending per person showed no clear initial increase."
+      },
+      {
+        "outcome": "Firm profits",
+        "direction": "Inconclusive",
+        "description": "Later mean profits showed no clear improvement, though upper-tail gains were reported."
+      }
+    ]
+  },
+  {
+    "ref": "20327",
+    "intervention": "Rural electrification",
+    "title": "Connection rates in western Kenya",
+    "country": "Kenya",
+    "population": "Households and businesses",
+    "design": "Descriptive study",
+    "implementation": "Mapping structures near grid investments",
+    "cost": "",
+    "findings": [
+      {
+        "outcome": "Electricity access",
+        "direction": "Adverse",
+        "description": "Connection rates remained low even near infrastructure. Descriptive shortfall only."
+      }
+    ]
+  },
+  {
+    "ref": "27192",
+    "intervention": "Agricultural extension",
+    "title": "Language access to farm advice",
+    "country": "India",
+    "population": "Farmers",
+    "design": "Observational comparison",
+    "implementation": "Government advice by telephone across language groups",
+    "cost": "",
+    "findings": [
+      {
+        "outcome": "Technology adoption",
+        "direction": "Adverse",
+        "description": "Language mismatch was linked to lower adoption of modern inputs."
+      },
+      {
+        "outcome": "Productivity",
+        "direction": "Inconclusive",
+        "description": "No clear productivity differences were detected in the first five years."
+      }
+    ]
+  },
+  {
+    "ref": "29079",
+    "intervention": "Community driven development",
+    "title": "Decentralized aid in Sierra Leone",
+    "country": "Sierra Leone",
+    "population": "Local communities",
+    "design": "Randomized trial",
+    "implementation": "Community-led local development",
+    "cost": "",
+    "findings": [
+      {
+        "outcome": "Public goods",
+        "direction": "Beneficial",
+        "description": "Public goods remained more available in programme communities."
+      },
+      {
+        "outcome": "Market activity",
+        "direction": "Beneficial",
+        "description": "The authors found lasting gains in local market activity."
+      },
+      {
+        "outcome": "Institutional capacity",
+        "direction": "Beneficial",
+        "description": "The institutional changes were favourable but smaller."
+      }
+    ]
+  },
+  {
+    "ref": "21331",
+    "intervention": "Weatherization",
+    "title": "Residential energy retrofit evaluation",
+    "country": "",
+    "population": "Households",
+    "design": "Field experiment",
+    "implementation": "Home energy upgrades",
+    "cost": "Upfront costs roughly twice realized energy savings in the authors’ comparison",
+    "findings": [
+      {
+        "outcome": "Energy savings",
+        "direction": "Adverse",
+        "description": "Realized savings fell short of engineering projections. The comparison is to forecasts."
+      },
+      {
+        "outcome": "Indoor temperature",
+        "direction": "Inconclusive",
+        "description": "Evidence for a compensating increase in indoor temperatures was weak."
+      }
+    ]
+  },
+  {
+    "ref": "34111",
+    "intervention": "Emissions trading",
+    "title": "Two US air pollution markets",
+    "country": "United States",
+    "population": "Regulated facilities",
+    "design": "Quasi-experiment",
+    "implementation": "RECLAIM and NOx Budget Trading compared to separate benchmarks",
+    "cost": "",
+    "findings": [
+      {
+        "outcome": "Allocative efficiency",
+        "direction": "Beneficial",
+        "description": "Estimated allocation efficiency improved under California RECLAIM."
+      },
+      {
+        "outcome": "Allocative efficiency",
+        "direction": "Inconclusive",
+        "description": "The NOx Budget Trading analysis did not identify a clear change."
+      }
+    ]
+  },
+  {
+    "ref": "22378",
+    "intervention": "Payments for ecosystem services",
+    "title": "Forest conservation contracts",
+    "country": "Uganda",
+    "population": "Forest owners",
+    "design": "Randomized trial",
+    "implementation": "Payments conditional on forest protection",
+    "cost": "Programme cost compared to valued emissions delay",
+    "findings": [
+      {
+        "outcome": "Forest cover",
+        "direction": "Beneficial",
+        "description": "Satellite imagery showed smaller tree cover losses in assigned villages."
+      },
+      {
+        "outcome": "Displacement",
+        "direction": "Inconclusive",
+        "description": "No clear shift in cutting to nearby land was detected."
+      }
+    ]
+  },
+  {
+    "ref": "14790",
+    "intervention": "Smoking bans",
+    "title": "Workplace restrictions and health",
+    "country": "United States",
+    "population": "Residents of comparison areas",
+    "design": "Observational comparison",
+    "implementation": "Regional restrictions compared over short intervals",
+    "cost": "",
+    "findings": [
+      {
+        "outcome": "Mortality",
+        "direction": "Inconclusive",
+        "description": "Short-run mortality declines were statistically unclear."
+      },
+      {
+        "outcome": "Hospital admissions",
+        "direction": "Inconclusive",
+        "description": "The study did not detect clear short-term reductions in admissions for heart attacks."
+      }
+    ]
+  },
+  {
+    "ref": "32899",
+    "intervention": "Vaccination incentives",
+    "title": "Guaranteed and lottery rewards",
+    "country": "",
+    "population": "Vaccination study participants",
+    "design": "Field experiment",
+    "implementation": "Guaranteed rewards contrasted with other incentive designs",
+    "cost": "Guaranteed payment of $20, currency basis and full delivery costs not extracted",
+    "findings": [
+      {
+        "outcome": "Vaccination",
+        "direction": "Beneficial",
+        "description": "The guaranteed offer increased short-term uptake."
+      },
+      {
+        "outcome": "Vaccination",
+        "direction": "Beneficial",
+        "description": "Higher uptake was still reported over the longer horizon."
+      },
+      {
+        "outcome": "Family spillovers",
+        "direction": "Beneficial",
+        "description": "The authors report higher vaccination among relatives."
+      }
+    ]
+  },
+  {
+    "ref": "29294",
+    "intervention": "Sanitation incentives",
+    "title": "Community rewards and pledges",
+    "country": "Bangladesh",
+    "population": "Rural households",
+    "design": "Randomized trial",
+    "implementation": "Group rewards and public or private pledges",
+    "cost": "",
+    "findings": [
+      {
+        "outcome": "Hygienic latrines",
+        "direction": "Beneficial",
+        "description": "Group financial rewards increased ownership in the short run."
+      },
+      {
+        "outcome": "Hygienic latrines",
+        "direction": "Beneficial",
+        "description": "Making a pledge publicly also increased ownership in the short run."
+      }
+    ]
+  },
+  {
+    "ref": "19441",
+    "intervention": "School vouchers",
+    "title": "Andhra Pradesh choice lottery",
+    "country": "India",
+    "population": "School pupils",
+    "design": "Randomized lottery",
+    "implementation": "Two-stage private school voucher lottery",
+    "cost": "Private schools averaged under one third of public school cost per student in this sample",
+    "findings": [
+      {
+        "outcome": "Language",
+        "direction": "Inconclusive",
+        "description": "Telugu score differences between lottery groups were unclear."
+      },
+      {
+        "outcome": "Mathematics",
+        "direction": "Inconclusive",
+        "description": "Math scores did not clearly differ across lottery groups."
+      },
+      {
+        "outcome": "Education",
+        "direction": "Beneficial",
+        "description": "Winners had higher scores when averaged across all subjects."
+      },
+      {
+        "outcome": "Peer spillovers",
+        "direction": "Inconclusive",
+        "description": "No clear spillovers were found on non-applicants."
+      }
+    ]
+  },
+  {
+    "ref": "31570",
+    "intervention": "Vocational training",
+    "title": "Training and interviews in Uganda",
+    "country": "Uganda",
+    "population": "Young job seekers",
+    "design": "Field experiment",
+    "implementation": "Training with and without arranged employer interviews",
+    "cost": "",
+    "findings": [
+      {
+        "outcome": "Job search",
+        "direction": "Beneficial",
+        "description": "Those offered training searched more intensively."
+      },
+      {
+        "outcome": "Job quality",
+        "direction": "Beneficial",
+        "description": "Trainees without matching obtained jobs at higher-quality firms than those also offered interviews."
+      }
+    ]
+  },
+  {
+    "ref": "7860",
+    "intervention": "School construction",
+    "title": "Primary school expansion",
+    "country": "Indonesia",
+    "population": "School-age cohorts",
+    "design": "Quasi-experiment",
+    "implementation": "Construction intensity varied by region and cohort",
+    "cost": "",
+    "findings": [
+      {
+        "outcome": "Education",
+        "direction": "Beneficial",
+        "description": "Younger exposed cohorts completed more schooling in areas with more construction."
+      },
+      {
+        "outcome": "Earnings",
+        "direction": "Beneficial",
+        "description": "Exposure to school construction was linked to higher earnings."
+      }
+    ]
+  },
+  {
+    "ref": "32263",
+    "intervention": "Cash transfers",
+    "title": "Cash and agricultural input fairs",
+    "country": "Malawi",
+    "population": "Agricultural households",
+    "design": "Field experiment",
+    "implementation": "Cash and local input access crossed experimentally",
+    "cost": "",
+    "findings": [
+      {
+        "outcome": "Investment",
+        "direction": "Beneficial",
+        "description": "Investment rose with cash alone."
+      },
+      {
+        "outcome": "Investment",
+        "direction": "Beneficial",
+        "description": "Combined access to cash and an input fair generated larger gains than cash alone."
+      },
+      {
+        "outcome": "Investment",
+        "direction": "Inconclusive",
+        "description": "An input fair on its own did not produce a clear gain."
+      }
+    ]
+  },
+  {
+    "ref": "19119",
+    "intervention": "Microcredit",
+    "title": "Group credit expansion in Mexico",
+    "country": "Mexico",
+    "population": "Eligible borrowers",
+    "design": "Randomized trial",
+    "implementation": "Group credit placement assigned by cluster",
+    "cost": "",
+    "findings": [
+      {
+        "outcome": "Household welfare",
+        "direction": "Mixed",
+        "description": "The authors describe some gains, little indication of harm and variation across borrowers. No common effect extracted."
+      }
+    ]
+  },
+  {
+    "ref": "16850",
+    "intervention": "Teacher incentives",
+    "title": "School bonuses in New York City",
+    "country": "United States",
+    "population": "Public school pupils",
+    "design": "Randomized trial",
+    "implementation": "School-level financial incentives",
+    "cost": "",
+    "findings": [
+      {
+        "outcome": "Education",
+        "direction": "Inconclusive",
+        "description": "No convincing improvement in achievement emerged. Some estimates point toward declines."
+      },
+      {
+        "outcome": "Attendance",
+        "direction": "Inconclusive",
+        "description": "An attendance gain was not established."
+      },
+      {
+        "outcome": "Graduation",
+        "direction": "Inconclusive",
+        "description": "An increase in graduation was not established."
+      }
+    ]
+  },
+  {
+    "ref": "17190",
+    "intervention": "Health insurance expansion",
+    "title": "Oregon Medicaid lottery",
+    "country": "United States",
+    "population": "Uninsured adults",
+    "design": "Randomized lottery",
+    "implementation": "Opportunity to apply for Medicaid",
+    "cost": "",
+    "findings": [
+      {
+        "outcome": "Insurance coverage",
+        "direction": "Beneficial",
+        "description": "Lottery selection raised insurance coverage."
+      },
+      {
+        "outcome": "Care access",
+        "direction": "Beneficial",
+        "description": "Selected adults used more preventive services. Direction values access."
+      },
+      {
+        "outcome": "Medical debt",
+        "direction": "Beneficial",
+        "description": "Selected adults carried less medical debt."
+      },
+      {
+        "outcome": "Health",
+        "direction": "Beneficial",
+        "description": "Selected adults rated their mental and physical health more positively."
+      }
+    ]
+  },
+  {
+    "ref": "4509",
+    "intervention": "Minimum wage",
+    "title": "Fast food employment across state borders",
+    "country": "United States",
+    "population": "Fast food establishments",
+    "design": "Quasi-experiment",
+    "implementation": "New Jersey wage floor compared with Pennsylvania",
+    "cost": "",
+    "findings": [
+      {
+        "outcome": "Employment",
+        "direction": "Beneficial",
+        "description": "New Jersey employment rose relative to Pennsylvania in the authors’ survey."
+      }
+    ]
+  },
+  {
+    "ref": "26164",
+    "intervention": "Housing mobility support",
+    "title": "Creating Moves to Opportunity",
+    "country": "United States",
+    "population": "Voucher recipients",
+    "design": "Randomized trial",
+    "implementation": "Personalized search support in Seattle and King County",
+    "cost": "",
+    "findings": [
+      {
+        "outcome": "Neighbourhood access",
+        "direction": "Beneficial",
+        "description": "Full support produced more moves to opportunity areas than lower-intensity assistance."
+      },
+      {
+        "outcome": "Satisfaction",
+        "direction": "Beneficial",
+        "description": "Families induced to move reported higher neighbourhood satisfaction."
+      }
+    ]
+  },
+  {
+    "ref": "22683",
+    "intervention": "Enterprise grants",
+    "title": "Occupational options in Ethiopia",
+    "country": "Ethiopia",
+    "population": "Entry-level applicants",
+    "design": "Randomized trial",
+    "implementation": "Business grant and training compared with factory offers and a control",
+    "cost": "Enterprise arm included $300 plus training. Full cost not coded",
+    "findings": [
+      {
+        "outcome": "Earnings",
+        "direction": "Beneficial",
+        "description": "Earnings increased under the entrepreneurship package."
+      },
+      {
+        "outcome": "Self-employment",
+        "direction": "Beneficial",
+        "description": "Business support increased self-employment."
+      },
+      {
+        "outcome": "Income",
+        "direction": "Inconclusive",
+        "description": "Factory offers showed limited income gains in the separate industrial arm."
+      }
+    ]
+  },
+  {
+    "ref": "23595",
+    "intervention": "Trade liberalization",
+    "title": "Regional labour adjustment in Brazil",
+    "country": "Brazil",
+    "population": "Workers",
+    "design": "Observational comparison",
+    "implementation": "Trade reform and changes in local labour demand",
+    "cost": "",
+    "findings": []
+  },
+  {
+    "ref": "11832",
+    "intervention": "Childcare subsidies",
+    "title": "Quebec childcare reform",
+    "country": "Canada",
+    "population": "Two-parent families",
+    "design": "Observational comparison",
+    "implementation": "Universal subsidized care",
+    "cost": "",
+    "findings": [
+      {
+        "outcome": "Care access",
+        "direction": "Beneficial",
+        "description": "Use of formal care rose, partly by replacing informal arrangements."
+      },
+      {
+        "outcome": "Child health",
+        "direction": "Adverse",
+        "description": "The study reports deterioration in several child health indicators."
+      },
+      {
+        "outcome": "Parent health",
+        "direction": "Adverse",
+        "description": "Reported parental health worsened in the analysis."
+      }
+    ]
+  },
+  {
+    "ref": "19259",
+    "intervention": "Environmental audits",
+    "title": "Auditor incentives in Gujarat",
+    "country": "India",
+    "population": "Industrial plants",
+    "design": "Field experiment",
+    "implementation": "Revised incentives for third-party auditors",
+    "cost": "",
+    "findings": [
+      {
+        "outcome": "Reporting accuracy",
+        "direction": "Beneficial",
+        "description": "Auditors classified fewer noncompliant plants as compliant."
+      },
+      {
+        "outcome": "Emissions",
+        "direction": "Beneficial",
+        "description": "Plants under the revised arrangements reduced emissions."
+      }
+    ]
+  }
+]

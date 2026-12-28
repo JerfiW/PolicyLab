@@ -1,0 +1,828 @@
+{
+ "citations": [
+  [
+   "pub-1eb2c1c505a766bf4b42",
+   "pub-2640d26a1193958aa677",
+   "https://openalex.org/W3185715109",
+   "https://openalex.org/W2914873285"
+  ],
+  [
+   "pub-1eb2c1c505a766bf4b42",
+   "pub-b9f19b0698f35866c9d0",
+   "https://openalex.org/W3185715109",
+   "https://openalex.org/W2477177347"
+  ],
+  [
+   "pub-2513b7a7aaf5819ce3ab",
+   "pub-846818e27a314290118e",
+   "https://openalex.org/W2547628661",
+   "https://openalex.org/W3124257051"
+  ],
+  [
+   "pub-2513b7a7aaf5819ce3ab",
+   "pub-aebe0e3d27d4959753c0",
+   "https://openalex.org/W2547628661",
+   "https://openalex.org/W2042669628"
+  ],
+  [
+   "pub-2640d26a1193958aa677",
+   "pub-607dc3a2171c0f2c7e41",
+   "https://openalex.org/W2914873285",
+   "https://openalex.org/W2170297571"
+  ],
+  [
+   "pub-2e582568a75da9c0a0b3",
+   "pub-616be438bc80e12b708c",
+   "https://openalex.org/W2806647986",
+   "https://openalex.org/W2028907325"
+  ],
+  [
+   "pub-2e582568a75da9c0a0b3",
+   "pub-e0fd59b87a4870ada2ca",
+   "https://openalex.org/W2806647986",
+   "https://openalex.org/W2081409143"
+  ],
+  [
+   "pub-527a342f90006b02cce0",
+   "pub-0b9de8602ae6911fc026",
+   "https://openalex.org/W2472138116",
+   "https://openalex.org/W3122127560"
+  ],
+  [
+   "pub-527a342f90006b02cce0",
+   "pub-3ec9f44bc962e6cea4f6",
+   "https://openalex.org/W2472138116",
+   "https://openalex.org/W2162713787"
+  ],
+  [
+   "pub-616be438bc80e12b708c",
+   "pub-a23f5f61a07a24722f82",
+   "https://openalex.org/W2028907325",
+   "https://openalex.org/W1995081145"
+  ],
+  [
+   "pub-846818e27a314290118e",
+   "pub-2513b7a7aaf5819ce3ab",
+   "https://openalex.org/W3124257051",
+   "https://openalex.org/W2547628661"
+  ],
+  [
+   "pub-846818e27a314290118e",
+   "pub-aebe0e3d27d4959753c0",
+   "https://openalex.org/W3124257051",
+   "https://openalex.org/W2042669628"
+  ],
+  [
+   "pub-846818e27a314290118e",
+   "pub-e0fd59b87a4870ada2ca",
+   "https://openalex.org/W3124257051",
+   "https://openalex.org/W2081409143"
+  ],
+  [
+   "pub-846818e27a314290118e",
+   "pub-ea4a57b63b1ab3ddfe83",
+   "https://openalex.org/W3124257051",
+   "https://openalex.org/W1952236819"
+  ],
+  [
+   "pub-8708d5a11cc1218a67b6",
+   "pub-aebe0e3d27d4959753c0",
+   "https://openalex.org/W2674712043",
+   "https://openalex.org/W2042669628"
+  ],
+  [
+   "pub-89719b331c39f17263d8",
+   "pub-b9f19b0698f35866c9d0",
+   "https://openalex.org/W4288760195",
+   "https://openalex.org/W2477177347"
+  ],
+  [
+   "pub-9beb59a7c317642fa3b8",
+   "pub-b9f19b0698f35866c9d0",
+   "https://openalex.org/W4386249627",
+   "https://openalex.org/W2477177347"
+  ],
+  [
+   "pub-ae8e8459178a80c7d427",
+   "pub-0b9de8602ae6911fc026",
+   "https://openalex.org/W2563645686",
+   "https://openalex.org/W3122127560"
+  ],
+  [
+   "pub-aebe0e3d27d4959753c0",
+   "pub-058d47e2d2f4af0e8286",
+   "https://openalex.org/W2042669628",
+   "https://openalex.org/W2065896992"
+  ],
+  [
+   "pub-b142a803e6098c22abda",
+   "pub-4ed9ad0ddb1a0d1a2308",
+   "https://openalex.org/W4392859475",
+   "https://openalex.org/W3159619700"
+  ],
+  [
+   "pub-b142a803e6098c22abda",
+   "pub-8034c6d1af3441c97d3b",
+   "https://openalex.org/W4392859475",
+   "https://openalex.org/W2913478111"
+  ],
+  [
+   "pub-b142a803e6098c22abda",
+   "pub-b9f19b0698f35866c9d0",
+   "https://openalex.org/W4392859475",
+   "https://openalex.org/W2477177347"
+  ],
+  [
+   "pub-cf444101165fc4ac74b8",
+   "pub-3ec9f44bc962e6cea4f6",
+   "https://openalex.org/W1586476872",
+   "https://openalex.org/W2162713787"
+  ],
+  [
+   "pub-e0fd59b87a4870ada2ca",
+   "pub-a23f5f61a07a24722f82",
+   "https://openalex.org/W2081409143",
+   "https://openalex.org/W1995081145"
+  ],
+  [
+   "pub-ea4a57b63b1ab3ddfe83",
+   "pub-aebe0e3d27d4959753c0",
+   "https://openalex.org/W1952236819",
+   "https://openalex.org/W2042669628"
+  ],
+  [
+   "pub-fefd56fe1096279e2d04",
+   "pub-0b9de8602ae6911fc026",
+   "https://openalex.org/W4206445979",
+   "https://openalex.org/W3122127560"
+  ],
+  [
+   "pub-fefd56fe1096279e2d04",
+   "pub-6d396be599f21622e4f8",
+   "https://openalex.org/W4206445979",
+   "https://openalex.org/W2014249256"
+  ],
+  [
+   "pub-fefd56fe1096279e2d04",
+   "pub-cf444101165fc4ac74b8",
+   "https://openalex.org/W4206445979",
+   "https://openalex.org/W1586476872"
+  ]
+ ],
+ "affiliations": [
+  [
+   "pub-058d47e2d2f4af0e8286",
+   "https://openalex.org/I139322472",
+   "Universiti Sains Malaysia",
+   "https://openalex.org/W2065896992"
+  ],
+  [
+   "pub-058d47e2d2f4af0e8286",
+   "https://openalex.org/I81365321",
+   "Old Dominion University",
+   "https://openalex.org/W2065896992"
+  ],
+  [
+   "pub-058d47e2d2f4af0e8286",
+   "https://openalex.org/I91083438",
+   "Fort Hays State University",
+   "https://openalex.org/W2065896992"
+  ],
+  [
+   "pub-09012cf4633fa7cd54e9",
+   "https://openalex.org/I172675005",
+   "Nanyang Technological University",
+   "https://openalex.org/W1502666275"
+  ],
+  [
+   "pub-0b9de8602ae6911fc026",
+   "https://openalex.org/I12097938",
+   "West Virginia University",
+   "https://openalex.org/W3122127560"
+  ],
+  [
+   "pub-0b9de8602ae6911fc026",
+   "https://openalex.org/I63135867",
+   "University of Cincinnati",
+   "https://openalex.org/W3122127560"
+  ],
+  [
+   "pub-0e4642d1c3afd351db50",
+   "https://openalex.org/I47301684",
+   "Illinois State University",
+   "https://openalex.org/W2044159746"
+  ],
+  [
+   "pub-1a634d5bfb12fa47916d",
+   "https://openalex.org/I139264467",
+   "Seoul National University",
+   "https://openalex.org/W2920770720"
+  ],
+  [
+   "pub-1a634d5bfb12fa47916d",
+   "https://openalex.org/I2800807537",
+   "Korea Research Institute for Vocational Education and Training",
+   "https://openalex.org/W2920770720"
+  ],
+  [
+   "pub-1eb2c1c505a766bf4b42",
+   "https://openalex.org/I1320745970",
+   "Food and Agriculture Organization of the United Nations",
+   "https://openalex.org/W3185715109"
+  ],
+  [
+   "pub-1eb2c1c505a766bf4b42",
+   "https://openalex.org/I139924743",
+   "Bentley University",
+   "https://openalex.org/W3185715109"
+  ],
+  [
+   "pub-1eb2c1c505a766bf4b42",
+   "https://openalex.org/I24306055",
+   "Suffolk University",
+   "https://openalex.org/W3185715109"
+  ],
+  [
+   "pub-1eb2c1c505a766bf4b42",
+   "https://openalex.org/I3131550300",
+   "Université Toulouse-I-Capitole",
+   "https://openalex.org/W3185715109"
+  ],
+  [
+   "pub-1eb2c1c505a766bf4b42",
+   "https://openalex.org/I4210087849",
+   "University of Rwanda",
+   "https://openalex.org/W3185715109"
+  ],
+  [
+   "pub-1eb2c1c505a766bf4b42",
+   "https://openalex.org/I51101395",
+   "Université Paris 1 Panthéon-Sorbonne",
+   "https://openalex.org/W3185715109"
+  ],
+  [
+   "pub-2513b7a7aaf5819ce3ab",
+   "https://openalex.org/I124055696",
+   "University of Copenhagen",
+   "https://openalex.org/W2547628661"
+  ],
+  [
+   "pub-2513b7a7aaf5819ce3ab",
+   "https://openalex.org/I75027704",
+   "University of Tennessee at Knoxville",
+   "https://openalex.org/W2547628661"
+  ],
+  [
+   "pub-2640d26a1193958aa677",
+   "https://openalex.org/I153718931",
+   "University of Ottawa",
+   "https://openalex.org/W2914873285"
+  ],
+  [
+   "pub-2640d26a1193958aa677",
+   "https://openalex.org/I182451676",
+   "Université du Québec à Rimouski",
+   "https://openalex.org/W2914873285"
+  ],
+  [
+   "pub-28c8b145688970d933ad",
+   "https://openalex.org/I4210149091",
+   "Universitas Yapis Papua",
+   "https://openalex.org/W4400224167"
+  ],
+  [
+   "pub-2b985e601a083c8f57bc",
+   "https://openalex.org/I111979921",
+   "Northwestern University",
+   "https://openalex.org/W2324065024"
+  ],
+  [
+   "pub-2da86d7db32f0d98269e",
+   "https://openalex.org/I3019917394",
+   "Schulman, Ronca & Bucuvalas",
+   "https://openalex.org/W2582921750"
+  ],
+  [
+   "pub-2da86d7db32f0d98269e",
+   "https://openalex.org/I4210152550",
+   "Abt Global (United States)",
+   "https://openalex.org/W2582921750"
+  ],
+  [
+   "pub-2e582568a75da9c0a0b3",
+   "https://openalex.org/I153718931",
+   "University of Ottawa",
+   "https://openalex.org/W2806647986"
+  ],
+  [
+   "pub-2e582568a75da9c0a0b3",
+   "https://openalex.org/I41156924",
+   "Victoria University of Wellington",
+   "https://openalex.org/W2806647986"
+  ],
+  [
+   "pub-2e582568a75da9c0a0b3",
+   "https://openalex.org/I4405287085",
+   "Telfer School of Management",
+   "https://openalex.org/W2806647986"
+  ],
+  [
+   "pub-322dee31236eb0007008",
+   "https://openalex.org/I12834331",
+   "University of Wyoming",
+   "https://openalex.org/W4408748749"
+  ],
+  [
+   "pub-322dee31236eb0007008",
+   "https://openalex.org/I1302991022",
+   "Milken Institute",
+   "https://openalex.org/W4408748749"
+  ],
+  [
+   "pub-322dee31236eb0007008",
+   "https://openalex.org/I69737025",
+   "Universidad de Chile",
+   "https://openalex.org/W4408748749"
+  ],
+  [
+   "pub-32db3c71135a3b49ef75",
+   "https://openalex.org/I132389103",
+   "Economic and Social Research Institute",
+   "https://openalex.org/W2159012004"
+  ],
+  [
+   "pub-32db3c71135a3b49ef75",
+   "https://openalex.org/I145872427",
+   "Radboud University Nijmegen",
+   "https://openalex.org/W2159012004"
+  ],
+  [
+   "pub-32db3c71135a3b49ef75",
+   "https://openalex.org/I161593684",
+   "Stockholm University",
+   "https://openalex.org/W2159012004"
+  ],
+  [
+   "pub-32db3c71135a3b49ef75",
+   "https://openalex.org/I913481162",
+   "Wageningen University & Research",
+   "https://openalex.org/W2159012004"
+  ],
+  [
+   "pub-33e70b29f20e9951ab66",
+   "https://openalex.org/I102322142",
+   "Rutgers, The State University of New Jersey",
+   "https://openalex.org/W3000536975"
+  ],
+  [
+   "pub-33e70b29f20e9951ab66",
+   "https://openalex.org/I135310074",
+   "University of Wisconsin–Madison",
+   "https://openalex.org/W3000536975"
+  ],
+  [
+   "pub-33e70b29f20e9951ab66",
+   "https://openalex.org/I5388228",
+   "University of Rochester",
+   "https://openalex.org/W3000536975"
+  ],
+  [
+   "pub-33e70b29f20e9951ab66",
+   "https://openalex.org/I77697173",
+   "Federal Reserve Bank of Chicago",
+   "https://openalex.org/W3000536975"
+  ],
+  [
+   "pub-3bfdd9093d834a6a64fc",
+   "https://openalex.org/I84392919",
+   "Temple University",
+   "https://openalex.org/W2170871478"
+  ],
+  [
+   "pub-3ec9f44bc962e6cea4f6",
+   "https://openalex.org/I3019917394",
+   "Schulman, Ronca & Bucuvalas",
+   "https://openalex.org/W2162713787"
+  ],
+  [
+   "pub-3ec9f44bc962e6cea4f6",
+   "https://openalex.org/I4210152550",
+   "Abt Global (United States)",
+   "https://openalex.org/W2162713787"
+  ],
+  [
+   "pub-4ed9ad0ddb1a0d1a2308",
+   "https://openalex.org/I16076960",
+   "COMSATS University Islamabad",
+   "https://openalex.org/W3159619700"
+  ],
+  [
+   "pub-4ed9ad0ddb1a0d1a2308",
+   "https://openalex.org/I189909677",
+   "Pakistan Institute of Development Economics",
+   "https://openalex.org/W3159619700"
+  ],
+  [
+   "pub-4ed9ad0ddb1a0d1a2308",
+   "https://openalex.org/I56590836",
+   "Monash University",
+   "https://openalex.org/W3159619700"
+  ],
+  [
+   "pub-4ed9ad0ddb1a0d1a2308",
+   "https://openalex.org/I82951845",
+   "RMIT University",
+   "https://openalex.org/W3159619700"
+  ],
+  [
+   "pub-527a342f90006b02cce0",
+   "https://openalex.org/I136199984",
+   "Harvard University",
+   "https://openalex.org/W2472138116"
+  ],
+  [
+   "pub-607dc3a2171c0f2c7e41",
+   "https://openalex.org/I121934306",
+   "Tufts University",
+   "https://openalex.org/W2170297571"
+  ],
+  [
+   "pub-607dc3a2171c0f2c7e41",
+   "https://openalex.org/I1321305853",
+   "National Bureau of Economic Research",
+   "https://openalex.org/W2170297571"
+  ],
+  [
+   "pub-607dc3a2171c0f2c7e41",
+   "https://openalex.org/I161318765",
+   "University of California, Los Angeles",
+   "https://openalex.org/W2170297571"
+  ],
+  [
+   "pub-607dc3a2171c0f2c7e41",
+   "https://openalex.org/I20089843",
+   "Princeton University",
+   "https://openalex.org/W2170297571"
+  ],
+  [
+   "pub-607dc3a2171c0f2c7e41",
+   "https://openalex.org/I4210126298",
+   "Duke Medical Center",
+   "https://openalex.org/W2170297571"
+  ],
+  [
+   "pub-611c205f1298eb02b8a5",
+   "https://openalex.org/I223532165",
+   "University of Utah",
+   "https://openalex.org/W1991911677"
+  ],
+  [
+   "pub-616be438bc80e12b708c",
+   "https://openalex.org/I160993911",
+   "Queensland University of Technology",
+   "https://openalex.org/W2028907325"
+  ],
+  [
+   "pub-616be438bc80e12b708c",
+   "https://openalex.org/I902853133",
+   "University of Rajshahi",
+   "https://openalex.org/W2028907325"
+  ],
+  [
+   "pub-65422b043f3ac48555de",
+   "https://openalex.org/I136199984",
+   "Harvard University",
+   "https://openalex.org/W2027910825"
+  ],
+  [
+   "pub-673c8a8f18c6182bdfce",
+   "https://openalex.org/I118136607",
+   "General Motors (United States)",
+   "https://openalex.org/W2117349368"
+  ],
+  [
+   "pub-673c8a8f18c6182bdfce",
+   "https://openalex.org/I2801120862",
+   "General Motors (India)",
+   "https://openalex.org/W2117349368"
+  ],
+  [
+   "pub-673c8a8f18c6182bdfce",
+   "https://openalex.org/I59270414",
+   "Indian Institute of Science Bangalore",
+   "https://openalex.org/W2117349368"
+  ],
+  [
+   "pub-6a776ce624f8accda2fd",
+   "https://openalex.org/I94624287",
+   "University of Twente",
+   "https://openalex.org/W1973008688"
+  ],
+  [
+   "pub-6d396be599f21622e4f8",
+   "https://openalex.org/I102322142",
+   "Rutgers, The State University of New Jersey",
+   "https://openalex.org/W2014249256"
+  ],
+  [
+   "pub-6d396be599f21622e4f8",
+   "https://openalex.org/I4210101538",
+   "National Association of Realtors",
+   "https://openalex.org/W2014249256"
+  ],
+  [
+   "pub-6d396be599f21622e4f8",
+   "https://openalex.org/I63135867",
+   "University of Cincinnati",
+   "https://openalex.org/W2014249256"
+  ],
+  [
+   "pub-6d396be599f21622e4f8",
+   "https://openalex.org/I7882870",
+   "University of Glasgow",
+   "https://openalex.org/W2014249256"
+  ],
+  [
+   "pub-8034c6d1af3441c97d3b",
+   "https://openalex.org/I112289208",
+   "United Nations Children's Fund",
+   "https://openalex.org/W2913478111"
+  ],
+  [
+   "pub-8034c6d1af3441c97d3b",
+   "https://openalex.org/I114027177",
+   "University of North Carolina at Chapel Hill",
+   "https://openalex.org/W2913478111"
+  ],
+  [
+   "pub-846818e27a314290118e",
+   "https://openalex.org/I184564680",
+   "Inter-American Development Bank",
+   "https://openalex.org/W3124257051"
+  ],
+  [
+   "pub-846818e27a314290118e",
+   "https://openalex.org/I99464096",
+   "KU Leuven",
+   "https://openalex.org/W3124257051"
+  ],
+  [
+   "pub-8708d5a11cc1218a67b6",
+   "https://openalex.org/I72951846",
+   "Washington State University",
+   "https://openalex.org/W2674712043"
+  ],
+  [
+   "pub-89719b331c39f17263d8",
+   "https://openalex.org/I139924743",
+   "Bentley University",
+   "https://openalex.org/W4288760195"
+  ],
+  [
+   "pub-89719b331c39f17263d8",
+   "https://openalex.org/I150468666",
+   "Emory University",
+   "https://openalex.org/W4288760195"
+  ],
+  [
+   "pub-89719b331c39f17263d8",
+   "https://openalex.org/I197518295",
+   "IZA - Institute of Labor Economics",
+   "https://openalex.org/W4288760195"
+  ],
+  [
+   "pub-89719b331c39f17263d8",
+   "https://openalex.org/I4210143333",
+   "Economic Research Forum",
+   "https://openalex.org/W4288760195"
+  ],
+  [
+   "pub-90aa6a1cc4add399bfb3",
+   "https://openalex.org/I103163165",
+   "Florida State University",
+   "https://openalex.org/W2057541993"
+  ],
+  [
+   "pub-90aa6a1cc4add399bfb3",
+   "https://openalex.org/I181565077",
+   "Georgia State University",
+   "https://openalex.org/W2057541993"
+  ],
+  [
+   "pub-90aa6a1cc4add399bfb3",
+   "https://openalex.org/I52064589",
+   "Clark Atlanta University",
+   "https://openalex.org/W2057541993"
+  ],
+  [
+   "pub-933bf91cf1cb7ce4adc2",
+   "https://openalex.org/I881427289",
+   "University of Gothenburg",
+   "https://openalex.org/W2052314281"
+  ],
+  [
+   "pub-9beb59a7c317642fa3b8",
+   "https://openalex.org/I141945490",
+   "University of British Columbia",
+   "https://openalex.org/W4386249627"
+  ],
+  [
+   "pub-9ce6cd0e4b9b1a75a6ae",
+   "https://openalex.org/I39586589",
+   "Swansea University",
+   "https://openalex.org/W2009571398"
+  ],
+  [
+   "pub-9e62e3757f864e67d902",
+   "https://openalex.org/I44202434",
+   "Fundação Getulio Vargas",
+   "https://openalex.org/W2883339876"
+  ],
+  [
+   "pub-9e62e3757f864e67d902",
+   "https://openalex.org/I46247651",
+   "University of Manitoba",
+   "https://openalex.org/W2883339876"
+  ],
+  [
+   "pub-9e62e3757f864e67d902",
+   "https://openalex.org/I60158472",
+   "Concordia University",
+   "https://openalex.org/W2883339876"
+  ],
+  [
+   "pub-ae8e8459178a80c7d427",
+   "https://openalex.org/I66946132",
+   "University of Maryland, College Park",
+   "https://openalex.org/W2563645686"
+  ],
+  [
+   "pub-ae8e8459178a80c7d427",
+   "https://openalex.org/I859038795",
+   "Virginia Tech",
+   "https://openalex.org/W2563645686"
+  ],
+  [
+   "pub-aebe0e3d27d4959753c0",
+   "https://openalex.org/I184564680",
+   "Inter-American Development Bank",
+   "https://openalex.org/W2042669628"
+  ],
+  [
+   "pub-b142a803e6098c22abda",
+   "https://openalex.org/I16076960",
+   "COMSATS University Islamabad",
+   "https://openalex.org/W4392859475"
+  ],
+  [
+   "pub-b142a803e6098c22abda",
+   "https://openalex.org/I189909677",
+   "Pakistan Institute of Development Economics",
+   "https://openalex.org/W4392859475"
+  ],
+  [
+   "pub-b142a803e6098c22abda",
+   "https://openalex.org/I56590836",
+   "Monash University",
+   "https://openalex.org/W4392859475"
+  ],
+  [
+   "pub-b142a803e6098c22abda",
+   "https://openalex.org/I82951845",
+   "RMIT University",
+   "https://openalex.org/W4392859475"
+  ],
+  [
+   "pub-b9b423154ce8c85b50e9",
+   "https://openalex.org/I100005738",
+   "Brigham Young University",
+   "https://openalex.org/W3100522150"
+  ],
+  [
+   "pub-b9b423154ce8c85b50e9",
+   "https://openalex.org/I136199984",
+   "Harvard University",
+   "https://openalex.org/W3100522150"
+  ],
+  [
+   "pub-b9f19b0698f35866c9d0",
+   "https://openalex.org/I20089843",
+   "Princeton University",
+   "https://openalex.org/W2477177347"
+  ],
+  [
+   "pub-b9f19b0698f35866c9d0",
+   "https://openalex.org/I4210093245",
+   "Busara Center for Behavioral Economics",
+   "https://openalex.org/W2477177347"
+  ],
+  [
+   "pub-b9f19b0698f35866c9d0",
+   "https://openalex.org/I4210128842",
+   "Busara Center for Behavioral Economics",
+   "https://openalex.org/W2477177347"
+  ],
+  [
+   "pub-c1b26bfb9a12d7f9a0bd",
+   "https://openalex.org/I118136607",
+   "General Motors (United States)",
+   "https://openalex.org/W1996233888"
+  ],
+  [
+   "pub-c1b26bfb9a12d7f9a0bd",
+   "https://openalex.org/I59270414",
+   "Indian Institute of Science Bangalore",
+   "https://openalex.org/W1996233888"
+  ],
+  [
+   "pub-c52074307fe12541021b",
+   "https://openalex.org/I192396691",
+   "LSU New Orleans",
+   "https://openalex.org/W1982309520"
+  ],
+  [
+   "pub-cf444101165fc4ac74b8",
+   "https://openalex.org/I12097938",
+   "West Virginia University",
+   "https://openalex.org/W1586476872"
+  ],
+  [
+   "pub-cf444101165fc4ac74b8",
+   "https://openalex.org/I165733156",
+   "University of Georgia",
+   "https://openalex.org/W1586476872"
+  ],
+  [
+   "pub-e0fd59b87a4870ada2ca",
+   "https://openalex.org/I18014758",
+   "Simon Fraser University",
+   "https://openalex.org/W2081409143"
+  ],
+  [
+   "pub-e6056621eeb4eaf7682f",
+   "https://openalex.org/I4210102533",
+   "Istituto per lo Sviluppo della Formazione Professionale dei Lavoratori",
+   "https://openalex.org/W2074927403"
+  ],
+  [
+   "pub-ea4a57b63b1ab3ddfe83",
+   "https://openalex.org/I114457229",
+   "University of Geneva",
+   "https://openalex.org/W1952236819"
+  ],
+  [
+   "pub-ea4a57b63b1ab3ddfe83",
+   "https://openalex.org/I1334329717",
+   "World Bank",
+   "https://openalex.org/W1952236819"
+  ],
+  [
+   "pub-ea4a57b63b1ab3ddfe83",
+   "https://openalex.org/I20089843",
+   "Princeton University",
+   "https://openalex.org/W1952236819"
+  ],
+  [
+   "pub-ea4ef6e58761a69af467",
+   "https://openalex.org/I143804889",
+   "Loughborough University",
+   "https://openalex.org/W2072482067"
+  ],
+  [
+   "pub-ea4ef6e58761a69af467",
+   "https://openalex.org/I204136569",
+   "The Open University",
+   "https://openalex.org/W2072482067"
+  ],
+  [
+   "pub-ed0a9e27f04215ffccf0",
+   "https://openalex.org/I14243506",
+   "Hong Kong Polytechnic University",
+   "https://openalex.org/W2170329670"
+  ],
+  [
+   "pub-ed0a9e27f04215ffccf0",
+   "https://openalex.org/I165932596",
+   "National University of Singapore",
+   "https://openalex.org/W2170329670"
+  ],
+  [
+   "pub-ed0a9e27f04215ffccf0",
+   "https://openalex.org/I170201317",
+   "University of Pittsburgh",
+   "https://openalex.org/W2170329670"
+  ],
+  [
+   "pub-ee9c882e646b7f00bb94",
+   "https://openalex.org/I124055696",
+   "University of Copenhagen",
+   "https://openalex.org/W2050446554"
+  ],
+  [
+   "pub-fefd56fe1096279e2d04",
+   "https://openalex.org/I204250578",
+   "University of California, Irvine",
+   "https://openalex.org/W4206445979"
+  ]
+ ]
+}

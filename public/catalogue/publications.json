@@ -1,0 +1,3512 @@
+[
+ {
+  "kind": "Publication",
+  "id": "pub-53ca7398417f9f1dcc46",
+  "title": "The Effects of Housing Assistance on Labor Supply: Evidence from a Voucher Lottery",
+  "doi": "10.3386/w14570",
+  "authors": "Brian Jacob; Jens Ludwig",
+  "year": 2008,
+  "format": "report",
+  "venue": "National Bureau of Economic Research",
+  "access": "Unknown",
+  "url": "https://doi.org/10.3386/w14570",
+  "topic": "Housing & urban policy",
+  "source": "Crossref",
+  "external": "10.3386/w14570",
+  "retrieved": "2026-12-27T16:28:33Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.3386/w14570",
+    "retrieved": "2026-12-27T16:28:33Z",
+    "query": "https://api.crossref.org/works/10.3386/w14570"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-daf7f9994cb301981ea9",
+  "title": "The Effects of Exposure to Better Neighborhoods on Children: New Evidence from the Moving to Opportunity Experiment",
+  "doi": "10.3386/w21156",
+  "authors": "Raj Chetty; Nathaniel Hendren; Lawrence Katz",
+  "year": 2015,
+  "format": "report",
+  "venue": "National Bureau of Economic Research",
+  "access": "Unknown",
+  "url": "https://doi.org/10.3386/w21156",
+  "topic": "Housing & urban policy",
+  "source": "Crossref",
+  "external": "10.3386/w21156",
+  "retrieved": "2026-12-27T16:28:35Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.3386/w21156",
+    "retrieved": "2026-12-27T16:28:35Z",
+    "query": "https://api.crossref.org/works/10.3386/w21156"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-3f0d9aeb6dcc2d0f5fca",
+  "title": "The Effects of Exposure to Better Neighborhoods on Children: New Evidence from the Moving to Opportunity Experiment",
+  "doi": "10.1257/aer.20150572",
+  "authors": "Raj Chetty; Nathaniel Hendren; Lawrence F. Katz",
+  "year": 2016,
+  "format": "journal-article",
+  "venue": "American Economic Review",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1257/aer.20150572",
+  "topic": "Housing & urban policy",
+  "source": "Crossref",
+  "external": "10.1257/aer.20150572",
+  "retrieved": "2026-12-27T16:28:37Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.1257/aer.20150572",
+    "retrieved": "2026-12-27T16:28:37Z",
+    "query": "https://api.crossref.org/works/10.1257/aer.20150572"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-ae8e8459178a80c7d427",
+  "title": "Amenities, affordability, and housing vouchers",
+  "doi": "10.1111/jors.12400",
+  "authors": "David S. Bieri; Casey J. Dawkins",
+  "year": 2018,
+  "format": "journal-article",
+  "venue": "Journal of Regional Science",
+  "access": "Open",
+  "url": "https://doi.org/10.1111/jors.12400",
+  "topic": "Housing & urban policy",
+  "source": "Crossref",
+  "external": "10.1111/jors.12400",
+  "retrieved": "2026-12-27T16:28:38Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.1111/jors.12400",
+    "retrieved": "2026-12-27T16:28:38Z",
+    "query": "https://api.crossref.org/works?query.title=housing+vouchers&rows=12&filter=type%3Ajournal-article"
+   },
+   {
+    "provider": "OpenAlex",
+    "identifier": "https://openalex.org/W2563645686",
+    "retrieved": "2026-12-27T16:28:43Z",
+    "query": "https://api.openalex.org/works?filter=title.search%3Ahousing+vouchers%2Ctype%3Aarticle&per_page=12"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-ea28f8d08862992608f9",
+  "title": "Housing Vouchers for the Poor",
+  "doi": "10.2307/3324703",
+  "authors": "Jill Khadduri; Raymond J. Struyk",
+  "year": 1982,
+  "format": "journal-article",
+  "venue": "Journal of Policy Analysis and Management",
+  "access": "Unknown",
+  "url": "https://doi.org/10.2307/3324703",
+  "topic": "Housing & urban policy",
+  "source": "Crossref",
+  "external": "10.2307/3324703",
+  "retrieved": "2026-12-27T16:28:38Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.2307/3324703",
+    "retrieved": "2026-12-27T16:28:38Z",
+    "query": "https://api.crossref.org/works?query.title=housing+vouchers&rows=12&filter=type%3Ajournal-article"
+   },
+   {
+    "provider": "OpenAlex",
+    "identifier": "https://openalex.org/W2166759837",
+    "retrieved": "2026-12-27T16:28:43Z",
+    "query": "https://api.openalex.org/works?filter=title.search%3Ahousing+vouchers%2Ctype%3Aarticle&per_page=12"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-2da86d7db32f0d98269e",
+  "title": "Housing demand and neighborhood choice with housing vouchers",
+  "doi": "10.1016/j.jue.2016.12.002",
+  "authors": "Judy Geyer",
+  "year": 2017,
+  "format": "journal-article",
+  "venue": "Journal of Urban Economics",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1016/j.jue.2016.12.002",
+  "topic": "Housing & urban policy",
+  "source": "Crossref",
+  "external": "10.1016/j.jue.2016.12.002",
+  "retrieved": "2026-12-27T16:28:38Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.1016/j.jue.2016.12.002",
+    "retrieved": "2026-12-27T16:28:38Z",
+    "query": "https://api.crossref.org/works?query.title=housing+vouchers&rows=12&filter=type%3Ajournal-article"
+   },
+   {
+    "provider": "OpenAlex",
+    "identifier": "https://openalex.org/W2582921750",
+    "retrieved": "2026-12-27T16:28:43Z",
+    "query": "https://api.openalex.org/works?filter=title.search%3Ahousing+vouchers%2Ctype%3Aarticle&per_page=12"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-6d396be599f21622e4f8",
+  "title": "Housing Vouchers and Residential Mobility",
+  "doi": "10.1177/0885412203254333",
+  "authors": "David P. Varady; Carole C. Walker",
+  "year": 2003,
+  "format": "journal-article",
+  "venue": "Journal of Planning Literature",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1177/0885412203254333",
+  "topic": "Housing & urban policy",
+  "source": "Crossref",
+  "external": "10.1177/0885412203254333",
+  "retrieved": "2026-12-27T16:28:38Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.1177/0885412203254333",
+    "retrieved": "2026-12-27T16:28:38Z",
+    "query": "https://api.crossref.org/works?query.title=housing+vouchers&rows=12&filter=type%3Ajournal-article"
+   },
+   {
+    "provider": "OpenAlex",
+    "identifier": "https://openalex.org/W2014249256",
+    "retrieved": "2026-12-27T16:28:43Z",
+    "query": "https://api.openalex.org/works?filter=title.search%3Ahousing+vouchers%2Ctype%3Aarticle&per_page=12"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-b30c62c374219bebdc27",
+  "title": "Neighborhood Effects and Housing Vouchers",
+  "doi": "10.2139/ssrn.3795027",
+  "authors": "Morris Davis; Jesse Gregory; Daniel A. Hartley; Kegon Tan",
+  "year": 2021,
+  "format": "journal-article",
+  "venue": "SSRN Electronic Journal",
+  "access": "Unknown",
+  "url": "https://doi.org/10.2139/ssrn.3795027",
+  "topic": "Housing & urban policy",
+  "source": "Crossref",
+  "external": "10.2139/ssrn.3795027",
+  "retrieved": "2026-12-27T16:28:38Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.2139/ssrn.3795027",
+    "retrieved": "2026-12-27T16:28:38Z",
+    "query": "https://api.crossref.org/works?query.title=housing+vouchers&rows=12&filter=type%3Ajournal-article"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-33e70b29f20e9951ab66",
+  "title": "Neighborhood effects and housing vouchers",
+  "doi": "10.3982/qe1664",
+  "authors": "Morris A. Davis; Jesse Gregory; Daniel A. Hartley; Kegon T. K. Tan",
+  "year": 2021,
+  "format": "journal-article",
+  "venue": "Quantitative Economics",
+  "access": "Open",
+  "url": "https://doi.org/10.3982/qe1664",
+  "topic": "Housing & urban policy",
+  "source": "Crossref",
+  "external": "10.3982/qe1664",
+  "retrieved": "2026-12-27T16:28:38Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.3982/qe1664",
+    "retrieved": "2026-12-27T16:28:38Z",
+    "query": "https://api.crossref.org/works?query.title=housing+vouchers&rows=12&filter=type%3Ajournal-article"
+   },
+   {
+    "provider": "OpenAlex",
+    "identifier": "https://openalex.org/W3000536975",
+    "retrieved": "2026-12-27T16:28:43Z",
+    "query": "https://api.openalex.org/works?filter=title.search%3Ahousing+vouchers%2Ctype%3Aarticle&per_page=12"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-4ef6ebdff3b0aeeedc2e",
+  "title": "Amenities, Affordability, and Housing Vouchers",
+  "doi": "10.2139/ssrn.3138613",
+  "authors": "David S. Bieri; Casey Dawkins",
+  "year": 2018,
+  "format": "journal-article",
+  "venue": "SSRN Electronic Journal",
+  "access": "Unknown",
+  "url": "https://doi.org/10.2139/ssrn.3138613",
+  "topic": "Housing & urban policy",
+  "source": "Crossref",
+  "external": "10.2139/ssrn.3138613",
+  "retrieved": "2026-12-27T16:28:38Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.2139/ssrn.3138613",
+    "retrieved": "2026-12-27T16:28:38Z",
+    "query": "https://api.crossref.org/works?query.title=housing+vouchers&rows=12&filter=type%3Ajournal-article"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-fefd56fe1096279e2d04",
+  "title": "Housing vouchers reduce residential crowding",
+  "doi": "10.1016/j.jhe.2021.101822",
+  "authors": "Kyle Kole",
+  "year": 2022,
+  "format": "journal-article",
+  "venue": "Journal of Housing Economics",
+  "access": "Open",
+  "url": "https://doi.org/10.1016/j.jhe.2021.101822",
+  "topic": "Housing & urban policy",
+  "source": "Crossref",
+  "external": "10.1016/j.jhe.2021.101822",
+  "retrieved": "2026-12-27T16:28:38Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.1016/j.jhe.2021.101822",
+    "retrieved": "2026-12-27T16:28:38Z",
+    "query": "https://api.crossref.org/works?query.title=housing+vouchers&rows=12&filter=type%3Ajournal-article"
+   },
+   {
+    "provider": "OpenAlex",
+    "identifier": "https://openalex.org/W4206445979",
+    "retrieved": "2026-12-27T16:28:43Z",
+    "query": "https://api.openalex.org/works?filter=title.search%3Ahousing+vouchers%2Ctype%3Aarticle&per_page=12"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-0b9de8602ae6911fc026",
+  "title": "Housing Vouchers and the Price of Rental Housing",
+  "doi": "10.1257/pol.20130064",
+  "authors": "Michael D. Eriksen; Amanda Ross",
+  "year": 2015,
+  "format": "journal-article",
+  "venue": "American Economic Journal: Economic Policy",
+  "access": "Open",
+  "url": "https://doi.org/10.1257/pol.20130064",
+  "topic": "Housing & urban policy",
+  "source": "Crossref",
+  "external": "10.1257/pol.20130064",
+  "retrieved": "2026-12-27T16:28:38Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.1257/pol.20130064",
+    "retrieved": "2026-12-27T16:28:38Z",
+    "query": "https://api.crossref.org/works?query.title=housing+vouchers&rows=12&filter=type%3Ajournal-article"
+   },
+   {
+    "provider": "OpenAlex",
+    "identifier": "https://openalex.org/W3122127560",
+    "retrieved": "2026-12-27T16:28:43Z",
+    "query": "https://api.openalex.org/works?filter=title.search%3Ahousing+vouchers%2Ctype%3Aarticle&per_page=12"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-40ba1c1c0d878ebe2747",
+  "title": "Housing vouchers versus housing production: Assessing long‐term costs",
+  "doi": "10.1080/10511482.1998.9521298",
+  "authors": "Kirk McClure",
+  "year": 1998,
+  "format": "journal-article",
+  "venue": "Housing Policy Debate",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1080/10511482.1998.9521298",
+  "topic": "Housing & urban policy",
+  "source": "Crossref",
+  "external": "10.1080/10511482.1998.9521298",
+  "retrieved": "2026-12-27T16:28:38Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.1080/10511482.1998.9521298",
+    "retrieved": "2026-12-27T16:28:38Z",
+    "query": "https://api.crossref.org/works?query.title=housing+vouchers&rows=12&filter=type%3Ajournal-article"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-06bb3a44beb713e04a11",
+  "title": "Leveraging Housing Vouchers to Address Health Disparities",
+  "doi": "10.2105/ajph.2016.303565",
+  "authors": "D. R. Bailey Miles; Barbara Samuels; Craig E. Pollack",
+  "year": 2017,
+  "format": "journal-article",
+  "venue": "American Journal of Public Health",
+  "access": "Unknown",
+  "url": "https://doi.org/10.2105/ajph.2016.303565",
+  "topic": "Housing & urban policy",
+  "source": "Crossref",
+  "external": "10.2105/ajph.2016.303565",
+  "retrieved": "2026-12-27T16:28:38Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.2105/ajph.2016.303565",
+    "retrieved": "2026-12-27T16:28:38Z",
+    "query": "https://api.crossref.org/works?query.title=housing+vouchers&rows=12&filter=type%3Ajournal-article"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-7716a062e405692d0b33",
+  "title": "Housing Vouchers, Tenant Quality, and Apartment Values",
+  "doi": "10.1023/a:1007827821410",
+  "authors": "John D. Benjamin; Peter Chinloy; G. Stacy Sirmans",
+  "year": 2000,
+  "format": "journal-article",
+  "venue": "The Journal of Real Estate Finance and Economics",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1023/a:1007827821410",
+  "topic": "Housing & urban policy",
+  "source": "Crossref",
+  "external": "10.1023/a:1007827821410",
+  "retrieved": "2026-12-27T16:28:38Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.1023/a:1007827821410",
+    "retrieved": "2026-12-27T16:28:38Z",
+    "query": "https://api.crossref.org/works?query.title=housing+vouchers&rows=12&filter=type%3Ajournal-article"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-527a342f90006b02cce0",
+  "title": "Are Landlords Overcharging Housing Voucher Holders?",
+  "doi": "10.1111/cico.12180",
+  "authors": "Matthew Desmond; Kristin L. Perkins",
+  "year": 2016,
+  "format": "article",
+  "venue": "City and Community",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1111/cico.12180",
+  "topic": "Housing & urban policy",
+  "source": "OpenAlex",
+  "external": "https://openalex.org/W2472138116",
+  "retrieved": "2026-12-27T16:28:43Z",
+  "verification": "Unverified",
+  "rights": "CC0 metadata only",
+  "provenance": [
+   {
+    "provider": "OpenAlex",
+    "identifier": "https://openalex.org/W2472138116",
+    "retrieved": "2026-12-27T16:28:43Z",
+    "query": "https://api.openalex.org/works?filter=title.search%3Ahousing+vouchers%2Ctype%3Aarticle&per_page=12"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-65422b043f3ac48555de",
+  "title": "Public Housing, Housing Vouchers, and Student Achievement: Evidence from Public Housing Demolitions in Chicago",
+  "doi": "10.1257/000282804322970788",
+  "authors": "Brian Aaron Jacob",
+  "year": 2004,
+  "format": "article",
+  "venue": "American Economic Review",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1257/000282804322970788",
+  "topic": "Housing & urban policy",
+  "source": "OpenAlex",
+  "external": "https://openalex.org/W2027910825",
+  "retrieved": "2026-12-27T16:28:43Z",
+  "verification": "Unverified",
+  "rights": "CC0 metadata only",
+  "provenance": [
+   {
+    "provider": "OpenAlex",
+    "identifier": "https://openalex.org/W2027910825",
+    "retrieved": "2026-12-27T16:28:43Z",
+    "query": "https://api.openalex.org/works?filter=title.search%3Ahousing+vouchers%2Ctype%3Aarticle&per_page=12"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-3ec9f44bc962e6cea4f6",
+  "title": "Housing affordability and family well‐being: Results from the housing voucher evaluation",
+  "doi": "10.1080/10511482.2008.9521639",
+  "authors": "Michelle Wood; Jennifer Turnham; Gregory B. Mills",
+  "year": 2008,
+  "format": "article",
+  "venue": "Housing Policy Debate",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1080/10511482.2008.9521639",
+  "topic": "Housing & urban policy",
+  "source": "OpenAlex",
+  "external": "https://openalex.org/W2162713787",
+  "retrieved": "2026-12-27T16:28:43Z",
+  "verification": "Unverified",
+  "rights": "CC0 metadata only",
+  "provenance": [
+   {
+    "provider": "OpenAlex",
+    "identifier": "https://openalex.org/W2162713787",
+    "retrieved": "2026-12-27T16:28:43Z",
+    "query": "https://api.openalex.org/works?filter=title.search%3Ahousing+vouchers%2Ctype%3Aarticle&per_page=12"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-cf444101165fc4ac74b8",
+  "title": "The Impact of Housing Vouchers on Mobility and Neighborhood Attributes",
+  "doi": "10.1111/j.1540-6229.2012.00342.x",
+  "authors": "Michael D. Eriksen; Amanda Ross",
+  "year": 2012,
+  "format": "article",
+  "venue": "Real Estate Economics",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1111/j.1540-6229.2012.00342.x",
+  "topic": "Housing & urban policy",
+  "source": "OpenAlex",
+  "external": "https://openalex.org/W1586476872",
+  "retrieved": "2026-12-27T16:28:43Z",
+  "verification": "Unverified",
+  "rights": "CC0 metadata only",
+  "provenance": [
+   {
+    "provider": "OpenAlex",
+    "identifier": "https://openalex.org/W1586476872",
+    "retrieved": "2026-12-27T16:28:43Z",
+    "query": "https://api.openalex.org/works?filter=title.search%3Ahousing+vouchers%2Ctype%3Aarticle&per_page=12"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-6e3e56ea33622d765418",
+  "title": "Use of housing vouchers in Georgia",
+  "doi": "10.25446/oxford.33352167.v1",
+  "authors": "Forced Migration Online",
+  "year": 2026,
+  "format": "Other",
+  "venue": "University of Oxford",
+  "access": "Unknown",
+  "url": "https://doi.org/10.25446/oxford.33352167.v1",
+  "topic": "Housing & urban policy",
+  "source": "DataCite",
+  "external": "10.25446/oxford.33352167.v1",
+  "retrieved": "2026-12-27T16:28:44Z",
+  "verification": "Unverified",
+  "rights": "CC0 metadata only",
+  "provenance": [
+   {
+    "provider": "DataCite",
+    "identifier": "10.25446/oxford.33352167.v1",
+    "retrieved": "2026-12-27T16:28:44Z",
+    "query": "https://api.datacite.org/dois?query=titles.title%3A%22housing+vouchers%22&page%5Bsize%5D=4"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-97256ad175a7540fb2af",
+  "title": "Use of housing vouchers in Georgia",
+  "doi": "10.25446/oxford.33352167",
+  "authors": "Forced Migration Online",
+  "year": 2026,
+  "format": "Other",
+  "venue": "University of Oxford",
+  "access": "Unknown",
+  "url": "https://doi.org/10.25446/oxford.33352167",
+  "topic": "Housing & urban policy",
+  "source": "DataCite",
+  "external": "10.25446/oxford.33352167",
+  "retrieved": "2026-12-27T16:28:44Z",
+  "verification": "Unverified",
+  "rights": "CC0 metadata only",
+  "provenance": [
+   {
+    "provider": "DataCite",
+    "identifier": "10.25446/oxford.33352167",
+    "retrieved": "2026-12-27T16:28:44Z",
+    "query": "https://api.datacite.org/dois?query=titles.title%3A%22housing+vouchers%22&page%5Bsize%5D=4"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-2104cb79d1f87e514f64",
+  "title": "The Aftermath of Gautreaux: Housing Discrimination and a Shift toward Housing Choice Vouchers in Chicago",
+  "doi": "10.6082/ch30c-3w086",
+  "authors": "Gutmann, Valerie",
+  "year": 2019,
+  "format": "JournalArticle",
+  "venue": "University of Chicago",
+  "access": "Unknown",
+  "url": "https://doi.org/10.6082/ch30c-3w086",
+  "topic": "Housing & urban policy",
+  "source": "DataCite",
+  "external": "10.6082/ch30c-3w086",
+  "retrieved": "2026-12-27T16:28:44Z",
+  "verification": "Unverified",
+  "rights": "CC0 metadata only",
+  "provenance": [
+   {
+    "provider": "DataCite",
+    "identifier": "10.6082/ch30c-3w086",
+    "retrieved": "2026-12-27T16:28:44Z",
+    "query": "https://api.datacite.org/dois?query=titles.title%3A%22housing+vouchers%22&page%5Bsize%5D=4"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-60de3abf3883eb9b2b5b",
+  "title": "The Aftermath of Gautreaux: Housing Discrimination and a Shift toward Housing Choice Vouchers in Chicago",
+  "doi": "10.6082/uchicago.5539",
+  "authors": "Gutmann, Valerie",
+  "year": 2019,
+  "format": "JournalArticle",
+  "venue": "University of Chicago",
+  "access": "Unknown",
+  "url": "https://doi.org/10.6082/uchicago.5539",
+  "topic": "Housing & urban policy",
+  "source": "DataCite",
+  "external": "10.6082/uchicago.5539",
+  "retrieved": "2026-12-27T16:28:44Z",
+  "verification": "Unverified",
+  "rights": "CC0 metadata only",
+  "provenance": [
+   {
+    "provider": "DataCite",
+    "identifier": "10.6082/uchicago.5539",
+    "retrieved": "2026-12-27T16:28:44Z",
+    "query": "https://api.datacite.org/dois?query=titles.title%3A%22housing+vouchers%22&page%5Bsize%5D=4"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-f296e1faf794f4b964ea",
+  "title": "Training Disadvantaged Youth in Latin America: Evidence from a Randomized Trial",
+  "doi": "10.3386/w13931",
+  "authors": "Orazio Attanasio; Adriana Kugler; Costas Meghir",
+  "year": 2008,
+  "format": "report",
+  "venue": "National Bureau of Economic Research",
+  "access": "Unknown",
+  "url": "https://doi.org/10.3386/w13931",
+  "topic": "Employment & development",
+  "source": "Crossref",
+  "external": "10.3386/w13931",
+  "retrieved": "2026-12-27T16:29:02Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.3386/w13931",
+    "retrieved": "2026-12-27T16:29:02Z",
+    "query": "https://api.crossref.org/works/10.3386/w13931"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-614d950bf88e7706b227",
+  "title": "Technical and Vocational Education and Training (TVET) Interventions to Improve the Employability and Employment of Young People in Low- and Middle-Income Countries: A Systematic Review",
+  "doi": "10.4073/csr.2013.9",
+  "authors": "Janice Tripney; Jorge Hombrados; Mark Newman; Kimberly Hovish; Chris Brown; Katarzyna Steinka-Fry; Eric Wilkey",
+  "year": 2013,
+  "format": "journal-article",
+  "venue": "Campbell Systematic Reviews: Better Evidence for a Better World",
+  "access": "Unknown",
+  "url": "https://doi.org/10.4073/csr.2013.9",
+  "topic": "Employment & development",
+  "source": "Crossref",
+  "external": "10.4073/csr.2013.9",
+  "retrieved": "2026-12-27T16:29:04Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.4073/csr.2013.9",
+    "retrieved": "2026-12-27T16:29:04Z",
+    "query": "https://api.crossref.org/works/10.4073/csr.2013.9"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-1f7d15ed54276412914b",
+  "title": "Employment Training in Civilian Vocational Rehabilitation",
+  "doi": "10.1097/00002060-192612000-00016",
+  "authors": "&NA;",
+  "year": 1926,
+  "format": "journal-article",
+  "venue": "American Journal of Physical Medicine & Rehabilitation",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1097/00002060-192612000-00016",
+  "topic": "Employment & development",
+  "source": "Crossref",
+  "external": "10.1097/00002060-192612000-00016",
+  "retrieved": "2026-12-27T16:29:05Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.1097/00002060-192612000-00016",
+    "retrieved": "2026-12-27T16:29:05Z",
+    "query": "https://api.crossref.org/works?query.title=vocational+training+employment&rows=12&filter=type%3Ajournal-article"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-933bf91cf1cb7ce4adc2",
+  "title": "Immigrant groups, vocational training, and employment",
+  "doi": "10.1108/03090591211263530",
+  "authors": "Ann Valentin Kvist",
+  "year": 2012,
+  "format": "journal-article",
+  "venue": "European Journal of Training and Development",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1108/03090591211263530",
+  "topic": "Employment & development",
+  "source": "Crossref",
+  "external": "10.1108/03090591211263530",
+  "retrieved": "2026-12-27T16:29:05Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.1108/03090591211263530",
+    "retrieved": "2026-12-27T16:29:05Z",
+    "query": "https://api.crossref.org/works?query.title=vocational+training+employment&rows=12&filter=type%3Ajournal-article"
+   },
+   {
+    "provider": "OpenAlex",
+    "identifier": "https://openalex.org/W2052314281",
+    "retrieved": "2026-12-27T16:29:10Z",
+    "query": "https://api.openalex.org/works?filter=title.search%3Avocational+training+employment%2Ctype%3Aarticle&per_page=12"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-e6056621eeb4eaf7682f",
+  "title": "Vocational Training, Employment and Labour Participation",
+  "doi": "10.1177/135638909700300303",
+  "authors": "Aviana Bulgarelli; Antonio Ranieri",
+  "year": 1997,
+  "format": "journal-article",
+  "venue": "Evaluation",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1177/135638909700300303",
+  "topic": "Employment & development",
+  "source": "Crossref",
+  "external": "10.1177/135638909700300303",
+  "retrieved": "2026-12-27T16:29:05Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.1177/135638909700300303",
+    "retrieved": "2026-12-27T16:29:05Z",
+    "query": "https://api.crossref.org/works?query.title=vocational+training+employment&rows=12&filter=type%3Ajournal-article"
+   },
+   {
+    "provider": "OpenAlex",
+    "identifier": "https://openalex.org/W2074927403",
+    "retrieved": "2026-12-27T16:29:10Z",
+    "query": "https://api.openalex.org/works?filter=title.search%3Avocational+training+employment%2Ctype%3Aarticle&per_page=12"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-ee9c882e646b7f00bb94",
+  "title": "The Incidence of Employment Subsidies for Vocational Training",
+  "doi": "10.3790/aeq.58.2.93",
+  "authors": "Karsten Albæk",
+  "year": 2012,
+  "format": "journal-article",
+  "venue": "Applied Economics Quarterly",
+  "access": "Open",
+  "url": "https://doi.org/10.3790/aeq.58.2.93",
+  "topic": "Employment & development",
+  "source": "Crossref",
+  "external": "10.3790/aeq.58.2.93",
+  "retrieved": "2026-12-27T16:29:05Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.3790/aeq.58.2.93",
+    "retrieved": "2026-12-27T16:29:05Z",
+    "query": "https://api.crossref.org/works?query.title=vocational+training+employment&rows=12&filter=type%3Ajournal-article"
+   },
+   {
+    "provider": "OpenAlex",
+    "identifier": "https://openalex.org/W2050446554",
+    "retrieved": "2026-12-27T16:29:10Z",
+    "query": "https://api.openalex.org/works?filter=title.search%3Avocational+training+employment%2Ctype%3Aarticle&per_page=12"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-4643b6ac9222165ae99f",
+  "title": "Impact of vocational training on older workers’ employment",
+  "doi": "10.1051/shsconf/20208700020",
+  "authors": "E.S. Lapshova; V.V. Levchenko",
+  "year": 2020,
+  "format": "journal-article",
+  "venue": "SHS Web of Conferences",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1051/shsconf/20208700020",
+  "topic": "Employment & development",
+  "source": "Crossref",
+  "external": "10.1051/shsconf/20208700020",
+  "retrieved": "2026-12-27T16:29:05Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.1051/shsconf/20208700020",
+    "retrieved": "2026-12-27T16:29:05Z",
+    "query": "https://api.crossref.org/works?query.title=vocational+training+employment&rows=12&filter=type%3Ajournal-article"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-28c8b145688970d933ad",
+  "title": "The Effectiveness of Vocational Training Programs on Employment Outcomes",
+  "doi": "10.60079/acsr.v1i2.344",
+  "authors": "Duta Mustajab; Andri Irawan",
+  "year": 2023,
+  "format": "journal-article",
+  "venue": "Advances in Community Services Research",
+  "access": "Open",
+  "url": "https://doi.org/10.60079/acsr.v1i2.344",
+  "topic": "Employment & development",
+  "source": "Crossref",
+  "external": "10.60079/acsr.v1i2.344",
+  "retrieved": "2026-12-27T16:29:05Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.60079/acsr.v1i2.344",
+    "retrieved": "2026-12-27T16:29:05Z",
+    "query": "https://api.crossref.org/works?query.title=vocational+training+employment&rows=12&filter=type%3Ajournal-article"
+   },
+   {
+    "provider": "OpenAlex",
+    "identifier": "https://openalex.org/W4400224167",
+    "retrieved": "2026-12-27T16:29:10Z",
+    "query": "https://api.openalex.org/works?filter=title.search%3Avocational+training+employment%2Ctype%3Aarticle&per_page=12"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-c137146d8b798b6600c9",
+  "title": "Supporting Youth Employment through Vocational Training Programs in Nepal",
+  "doi": "10.3126/jtd.v5i0.33889",
+  "authors": "Kushmakar Bhatta",
+  "year": 2020,
+  "format": "journal-article",
+  "venue": "Journal of Training and Development",
+  "access": "Unknown",
+  "url": "https://doi.org/10.3126/jtd.v5i0.33889",
+  "topic": "Employment & development",
+  "source": "Crossref",
+  "external": "10.3126/jtd.v5i0.33889",
+  "retrieved": "2026-12-27T16:29:05Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.3126/jtd.v5i0.33889",
+    "retrieved": "2026-12-27T16:29:05Z",
+    "query": "https://api.crossref.org/works?query.title=vocational+training+employment&rows=12&filter=type%3Ajournal-article"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-d0f21379989e5bd23875",
+  "title": "Building Employment Training Partnerships Between Vocational Rehabilitation and Community Colleges",
+  "doi": "10.1177/0034355208323946",
+  "authors": "Lauren E. Lindstrom; K. Brigid Flannery; Michael R. Benz; Brandon Olszewski; Roz Slovic",
+  "year": 2009,
+  "format": "journal-article",
+  "venue": "Rehabilitation Counseling Bulletin",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1177/0034355208323946",
+  "topic": "Employment & development",
+  "source": "Crossref",
+  "external": "10.1177/0034355208323946",
+  "retrieved": "2026-12-27T16:29:05Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.1177/0034355208323946",
+    "retrieved": "2026-12-27T16:29:05Z",
+    "query": "https://api.crossref.org/works?query.title=vocational+training+employment&rows=12&filter=type%3Ajournal-article"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-30ce0a9973afe9308ace",
+  "title": "Employment and Vocational Training of the Blind in the USSR",
+  "doi": "10.1177/0145482x6205601004",
+  "authors": "Boris Zimin",
+  "year": 1962,
+  "format": "journal-article",
+  "venue": "Journal of Visual Impairment & Blindness",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1177/0145482x6205601004",
+  "topic": "Employment & development",
+  "source": "Crossref",
+  "external": "10.1177/0145482x6205601004",
+  "retrieved": "2026-12-27T16:29:05Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.1177/0145482x6205601004",
+    "retrieved": "2026-12-27T16:29:05Z",
+    "query": "https://api.crossref.org/works?query.title=vocational+training+employment&rows=12&filter=type%3Ajournal-article"
+   },
+   {
+    "provider": "OpenAlex",
+    "identifier": "https://openalex.org/W3009787877",
+    "retrieved": "2026-12-27T16:29:10Z",
+    "query": "https://api.openalex.org/works?filter=title.search%3Avocational+training+employment%2Ctype%3Aarticle&per_page=12"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-c7277053d673d6b90a9f",
+  "title": "Planning for vocational education, training and employment: a minimalist approach",
+  "doi": "10.1108/01437729710169346",
+  "authors": "Martin Godfrey",
+  "year": 1997,
+  "format": "journal-article",
+  "venue": "International Journal of Manpower",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1108/01437729710169346",
+  "topic": "Employment & development",
+  "source": "Crossref",
+  "external": "10.1108/01437729710169346",
+  "retrieved": "2026-12-27T16:29:05Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.1108/01437729710169346",
+    "retrieved": "2026-12-27T16:29:05Z",
+    "query": "https://api.crossref.org/works?query.title=vocational+training+employment&rows=12&filter=type%3Ajournal-article"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-b665c3c87c97f9a18682",
+  "title": "The Effects Of Vocational Training On Employment Rates In Ntungamo District",
+  "doi": "10.68598/mjamr.205",
+  "authors": "Nabaasa Mark; Dr Friday Christopher",
+  "year": 2026,
+  "format": "journal-article",
+  "venue": "Metropolitan Journal of Academic Multidisciplinary Research",
+  "access": "Unknown",
+  "url": "https://doi.org/10.68598/mjamr.205",
+  "topic": "Employment & development",
+  "source": "Crossref",
+  "external": "10.68598/mjamr.205",
+  "retrieved": "2026-12-27T16:29:05Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.68598/mjamr.205",
+    "retrieved": "2026-12-27T16:29:05Z",
+    "query": "https://api.crossref.org/works?query.title=vocational+training+employment&rows=12&filter=type%3Ajournal-article"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-ea33fafde92d35eedd3a",
+  "title": "An Evaluation of Graduates’ Employment of Courses and Vocational Training Institutions",
+  "doi": "10.23887/jere.v7i1.47594",
+  "authors": "Imam Suseno",
+  "year": 2023,
+  "format": "journal-article",
+  "venue": "Journal of Education Research and Evaluation",
+  "access": "Unknown",
+  "url": "https://doi.org/10.23887/jere.v7i1.47594",
+  "topic": "Employment & development",
+  "source": "Crossref",
+  "external": "10.23887/jere.v7i1.47594",
+  "retrieved": "2026-12-27T16:29:05Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.23887/jere.v7i1.47594",
+    "retrieved": "2026-12-27T16:29:05Z",
+    "query": "https://api.crossref.org/works?query.title=vocational+training+employment&rows=12&filter=type%3Ajournal-article"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-32db3c71135a3b49ef75",
+  "title": "Vocational Training and Career Employment Precariousness in Great Britain, the Netherlands and Sweden",
+  "doi": "10.1177/0001699303046001002",
+  "authors": "Tomas Korpi; Paul M. de Graaf; John Hendrickx; Richard Layte",
+  "year": 2003,
+  "format": "article",
+  "venue": "Acta Sociologica",
+  "access": "Open",
+  "url": "https://doi.org/10.1177/0001699303046001002",
+  "topic": "Employment & development",
+  "source": "OpenAlex",
+  "external": "https://openalex.org/W2159012004",
+  "retrieved": "2026-12-27T16:29:10Z",
+  "verification": "Unverified",
+  "rights": "CC0 metadata only",
+  "provenance": [
+   {
+    "provider": "OpenAlex",
+    "identifier": "https://openalex.org/W2159012004",
+    "retrieved": "2026-12-27T16:29:10Z",
+    "query": "https://api.openalex.org/works?filter=title.search%3Avocational+training+employment%2Ctype%3Aarticle&per_page=12"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-1a634d5bfb12fa47916d",
+  "title": "Impact of vocational education and training on adult skills and employment: An applied multilevel analysis",
+  "doi": "10.1016/j.ijedudev.2018.09.007",
+  "authors": "Su Jung Choi; Jin Chul Jeong; Seoung Nam Kim",
+  "year": 2019,
+  "format": "article",
+  "venue": "International Journal of Educational Development",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1016/j.ijedudev.2018.09.007",
+  "topic": "Employment & development",
+  "source": "OpenAlex",
+  "external": "https://openalex.org/W2920770720",
+  "retrieved": "2026-12-27T16:29:10Z",
+  "verification": "Unverified",
+  "rights": "CC0 metadata only",
+  "provenance": [
+   {
+    "provider": "OpenAlex",
+    "identifier": "https://openalex.org/W2920770720",
+    "retrieved": "2026-12-27T16:29:10Z",
+    "query": "https://api.openalex.org/works?filter=title.search%3Avocational+training+employment%2Ctype%3Aarticle&per_page=12"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-c52074307fe12541021b",
+  "title": "Community Vocational Training: Transition to Employment",
+  "doi": "10.1177/105345129102700112",
+  "authors": "Mary E. Cronin; Kathy Wendling; Deborah C. Lord; Dominick R. Palmisano",
+  "year": 1991,
+  "format": "article",
+  "venue": "Intervention in School and Clinic",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1177/105345129102700112",
+  "topic": "Employment & development",
+  "source": "OpenAlex",
+  "external": "https://openalex.org/W1982309520",
+  "retrieved": "2026-12-27T16:29:10Z",
+  "verification": "Unverified",
+  "rights": "CC0 metadata only",
+  "provenance": [
+   {
+    "provider": "OpenAlex",
+    "identifier": "https://openalex.org/W1982309520",
+    "retrieved": "2026-12-27T16:29:10Z",
+    "query": "https://api.openalex.org/works?filter=title.search%3Avocational+training+employment%2Ctype%3Aarticle&per_page=12"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-2b985e601a083c8f57bc",
+  "title": "Matching Training and Jobs: The Fit Between Vocational Education and Employment in the German Labour Market",
+  "doi": "10.1093/oxfordjournals.esr.a036365",
+  "authors": "James C. Witte; Arne L. Kalleberg",
+  "year": 1995,
+  "format": "article",
+  "venue": "European Sociological Review",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1093/oxfordjournals.esr.a036365",
+  "topic": "Employment & development",
+  "source": "OpenAlex",
+  "external": "https://openalex.org/W2324065024",
+  "retrieved": "2026-12-27T16:29:10Z",
+  "verification": "Unverified",
+  "rights": "CC0 metadata only",
+  "provenance": [
+   {
+    "provider": "OpenAlex",
+    "identifier": "https://openalex.org/W2324065024",
+    "retrieved": "2026-12-27T16:29:10Z",
+    "query": "https://api.openalex.org/works?filter=title.search%3Avocational+training+employment%2Ctype%3Aarticle&per_page=12"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-aed6a565ff16566ab94a",
+  "title": "Role of Education and Vocational Training in Employment in India",
+  "doi": "10.5281/zenodo.21308591",
+  "authors": "Prof. Jyoti Munde; Deepali Maske",
+  "year": 2026,
+  "format": "JournalArticle",
+  "venue": "Zenodo",
+  "access": "Unknown",
+  "url": "https://doi.org/10.5281/zenodo.21308591",
+  "topic": "Employment & development",
+  "source": "DataCite",
+  "external": "10.5281/zenodo.21308591",
+  "retrieved": "2026-12-27T16:29:12Z",
+  "verification": "Unverified",
+  "rights": "CC0 metadata only",
+  "provenance": [
+   {
+    "provider": "DataCite",
+    "identifier": "10.5281/zenodo.21308591",
+    "retrieved": "2026-12-27T16:29:12Z",
+    "query": "https://api.datacite.org/dois?query=titles.title%3A%22vocational+training+employment%22&page%5Bsize%5D=4"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-2fd6d1483e3da429a39f",
+  "title": "Role of Education and Vocational Training in Employment in India",
+  "doi": "10.5281/zenodo.21308592",
+  "authors": "Prof. Jyoti Munde; Deepali Maske",
+  "year": 2026,
+  "format": "JournalArticle",
+  "venue": "Zenodo",
+  "access": "Unknown",
+  "url": "https://doi.org/10.5281/zenodo.21308592",
+  "topic": "Employment & development",
+  "source": "DataCite",
+  "external": "10.5281/zenodo.21308592",
+  "retrieved": "2026-12-27T16:29:12Z",
+  "verification": "Unverified",
+  "rights": "CC0 metadata only",
+  "provenance": [
+   {
+    "provider": "DataCite",
+    "identifier": "10.5281/zenodo.21308592",
+    "retrieved": "2026-12-27T16:29:12Z",
+    "query": "https://api.datacite.org/dois?query=titles.title%3A%22vocational+training+employment%22&page%5Bsize%5D=4"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-fee15e1a6473ba747d27",
+  "title": "Wertschätzung – Kommunikation – Kooperation",
+  "doi": "10.14279/depositonce-5004",
+  "authors": "(:unkn) unknown",
+  "year": 2016,
+  "format": "Book",
+  "venue": "Universitätsverlag der TU Berlin",
+  "access": "Unknown",
+  "url": "https://doi.org/10.14279/depositonce-5004",
+  "topic": "Employment & development",
+  "source": "DataCite",
+  "external": "10.14279/depositonce-5004",
+  "retrieved": "2026-12-27T16:29:12Z",
+  "verification": "Unverified",
+  "rights": "CC0 metadata only",
+  "provenance": [
+   {
+    "provider": "DataCite",
+    "identifier": "10.14279/depositonce-5004",
+    "retrieved": "2026-12-27T16:29:12Z",
+    "query": "https://api.datacite.org/dois?query=titles.title%3A%22vocational+training+employment%22&page%5Bsize%5D=4"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-4a00a06c3f894b0642c5",
+  "title": "Η εξέλιξη της συνεχιζόμενης επαγγελματικής κατάρτισης ως πολιτική απασχόλησης: συστήματα υλοποίησης στο πλαίσιο της συγχρηματοδότησης από το Ευρωπαϊκό Κοινωνικό Ταμείο",
+  "doi": "10.26250/heal.panteion.732",
+  "authors": "Αναγνώστου, Ανδρονίκη Δ.",
+  "year": 2018,
+  "format": "Other",
+  "venue": "Πάντειο Πανεπιστήμιο Κοινωνικών και Πολιτικών Επιστημών",
+  "access": "Unknown",
+  "url": "https://doi.org/10.26250/heal.panteion.732",
+  "topic": "Employment & development",
+  "source": "DataCite",
+  "external": "10.26250/heal.panteion.732",
+  "retrieved": "2026-12-27T16:29:12Z",
+  "verification": "Unverified",
+  "rights": "CC0 metadata only",
+  "provenance": [
+   {
+    "provider": "DataCite",
+    "identifier": "10.26250/heal.panteion.732",
+    "retrieved": "2026-12-27T16:29:12Z",
+    "query": "https://api.datacite.org/dois?query=titles.title%3A%22vocational+training+employment%22&page%5Bsize%5D=4"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-bd089a55c66af417c284",
+  "title": "Can Electronic Procurement Improve Infrastructure Provision? Evidence From Public Works in India and Indonesia",
+  "doi": "10.3386/w20344",
+  "authors": "Sean Lewis-Faupel; Yusuf Neggers; Benjamin Olken; Rohini Pande",
+  "year": 2014,
+  "format": "report",
+  "venue": "National Bureau of Economic Research",
+  "access": "Unknown",
+  "url": "https://doi.org/10.3386/w20344",
+  "topic": "Governance & institutions",
+  "source": "Crossref",
+  "external": "10.3386/w20344",
+  "retrieved": "2026-12-27T16:29:19Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.3386/w20344",
+    "retrieved": "2026-12-27T16:29:19Z",
+    "query": "https://api.crossref.org/works/10.3386/w20344"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-4a57fab009c6fd836b90",
+  "title": "Electronic Procurement im Beschaffungsmarketing",
+  "doi": "10.15358/0340-1650-2001-2-79",
+  "authors": "Udo Koppelmann; Kristina Brodersen; Michael Volkmann",
+  "year": 2001,
+  "format": "journal-article",
+  "venue": "WiSt - Wirtschaftswissenschaftliches Studium",
+  "access": "Unknown",
+  "url": "https://doi.org/10.15358/0340-1650-2001-2-79",
+  "topic": "Governance & institutions",
+  "source": "Crossref",
+  "external": "10.15358/0340-1650-2001-2-79",
+  "retrieved": "2026-12-27T16:29:21Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.15358/0340-1650-2001-2-79",
+    "retrieved": "2026-12-27T16:29:21Z",
+    "query": "https://api.crossref.org/works?query.title=electronic+procurement&rows=12&filter=type%3Ajournal-article"
+   },
+   {
+    "provider": "OpenAlex",
+    "identifier": "https://openalex.org/W2327180716",
+    "retrieved": "2026-12-27T16:29:25Z",
+    "query": "https://api.openalex.org/works?filter=title.search%3Aelectronic+procurement%2Ctype%3Aarticle&per_page=12"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-a037ee3c084ade0cf1ee",
+  "title": "Better Procurement by Comparing the Behavior of Electronic and Non-Electronic Procurement",
+  "doi": "10.5296/csbm.v3i2.10368",
+  "authors": "Galih Wibowo",
+  "year": 2016,
+  "format": "journal-article",
+  "venue": "Case Studies in Business and Management",
+  "access": "Unknown",
+  "url": "https://doi.org/10.5296/csbm.v3i2.10368",
+  "topic": "Governance & institutions",
+  "source": "Crossref",
+  "external": "10.5296/csbm.v3i2.10368",
+  "retrieved": "2026-12-27T16:29:21Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.5296/csbm.v3i2.10368",
+    "retrieved": "2026-12-27T16:29:21Z",
+    "query": "https://api.crossref.org/works?query.title=electronic+procurement&rows=12&filter=type%3Ajournal-article"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-166cd03229122392d92e",
+  "title": "Electronic procurement of construction products",
+  "doi": "10.1504/ijstm.2002.001627",
+  "authors": "O.O. Ugwu; C.J. Anumba; J. M. Kamara; D. Leonard",
+  "year": 2002,
+  "format": "journal-article",
+  "venue": "International Journal of Services Technology and Management",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1504/ijstm.2002.001627",
+  "topic": "Governance & institutions",
+  "source": "Crossref",
+  "external": "10.1504/ijstm.2002.001627",
+  "retrieved": "2026-12-27T16:29:21Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.1504/ijstm.2002.001627",
+    "retrieved": "2026-12-27T16:29:21Z",
+    "query": "https://api.crossref.org/works?query.title=electronic+procurement&rows=12&filter=type%3Ajournal-article"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-9ce6cd0e4b9b1a75a6ae",
+  "title": "The electronic procurement of ideas",
+  "doi": "10.1504/ijeb.2004.004556",
+  "authors": "Paul Beynon-Davies; Michael D. Williams; Ian Owens; Rebecca Hill",
+  "year": 2004,
+  "format": "journal-article",
+  "venue": "International Journal of Electronic Business",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1504/ijeb.2004.004556",
+  "topic": "Governance & institutions",
+  "source": "Crossref",
+  "external": "10.1504/ijeb.2004.004556",
+  "retrieved": "2026-12-27T16:29:21Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.1504/ijeb.2004.004556",
+    "retrieved": "2026-12-27T16:29:21Z",
+    "query": "https://api.crossref.org/works?query.title=electronic+procurement&rows=12&filter=type%3Ajournal-article"
+   },
+   {
+    "provider": "OpenAlex",
+    "identifier": "https://openalex.org/W2009571398",
+    "retrieved": "2026-12-27T16:29:25Z",
+    "query": "https://api.openalex.org/works?filter=title.search%3Aelectronic+procurement%2Ctype%3Aarticle&per_page=12"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-655a4944c4ae151bd0f3",
+  "title": "Electronic Person as a Public Procurement Entity",
+  "doi": "10.32084/tkp.9509",
+  "authors": "Janusz Niczyporuk",
+  "year": 2025,
+  "format": "journal-article",
+  "venue": "Teka Komisji Prawniczej PAN Oddział w Lublinie",
+  "access": "Unknown",
+  "url": "https://doi.org/10.32084/tkp.9509",
+  "topic": "Governance & institutions",
+  "source": "Crossref",
+  "external": "10.32084/tkp.9509",
+  "retrieved": "2026-12-27T16:29:21Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.32084/tkp.9509",
+    "retrieved": "2026-12-27T16:29:21Z",
+    "query": "https://api.crossref.org/works?query.title=electronic+procurement&rows=12&filter=type%3Ajournal-article"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-c3ff073ffb14907a393d",
+  "title": "IMPLEMENTATION OF E-PROCUREMENT IN ELECTRONIC PROCUREMENT SERVICES BOYOLALI DISTRICT",
+  "doi": "10.24034/icobuss.v3i1.439",
+  "authors": "Aprilia Nur Fadilah; Anisa Gili Putri; Satria Adi Nugroho; Totok Susilo Pamuji Nugroho",
+  "year": 2024,
+  "format": "journal-article",
+  "venue": "International Conference of Business and Social Sciences",
+  "access": "Unknown",
+  "url": "https://doi.org/10.24034/icobuss.v3i1.439",
+  "topic": "Governance & institutions",
+  "source": "Crossref",
+  "external": "10.24034/icobuss.v3i1.439",
+  "retrieved": "2026-12-27T16:29:21Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.24034/icobuss.v3i1.439",
+    "retrieved": "2026-12-27T16:29:21Z",
+    "query": "https://api.crossref.org/works?query.title=electronic+procurement&rows=12&filter=type%3Ajournal-article"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-1690a864c10e65779f67",
+  "title": "Electronic procurement adoption and procurement performance: does institutional quality matter?",
+  "doi": "10.1108/bpmj-02-2024-0106",
+  "authors": "Isaac Tetteh Charnor; Evelyn Kukuwa Quartey",
+  "year": 2024,
+  "format": "journal-article",
+  "venue": "Business Process Management Journal",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1108/bpmj-02-2024-0106",
+  "topic": "Governance & institutions",
+  "source": "Crossref",
+  "external": "10.1108/bpmj-02-2024-0106",
+  "retrieved": "2026-12-27T16:29:21Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.1108/bpmj-02-2024-0106",
+    "retrieved": "2026-12-27T16:29:21Z",
+    "query": "https://api.crossref.org/works?query.title=electronic+procurement&rows=12&filter=type%3Ajournal-article"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-673c8a8f18c6182bdfce",
+  "title": "Auction-Based Mechanisms for Electronic Procurement",
+  "doi": "10.1109/tase.2006.885126",
+  "authors": "T. S. Chandrashekar; Y. Narahari; Charles H. Rosa; Devadatta M. Kulkarni; Jeffrey D. Tew; Pankaj Dayama",
+  "year": 2007,
+  "format": "journal-article",
+  "venue": "IEEE Transactions on Automation Science and Engineering",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1109/tase.2006.885126",
+  "topic": "Governance & institutions",
+  "source": "Crossref",
+  "external": "10.1109/tase.2006.885126",
+  "retrieved": "2026-12-27T16:29:21Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.1109/tase.2006.885126",
+    "retrieved": "2026-12-27T16:29:21Z",
+    "query": "https://api.crossref.org/works?query.title=electronic+procurement&rows=12&filter=type%3Ajournal-article"
+   },
+   {
+    "provider": "OpenAlex",
+    "identifier": "https://openalex.org/W2117349368",
+    "retrieved": "2026-12-27T16:29:25Z",
+    "query": "https://api.openalex.org/works?filter=title.search%3Aelectronic+procurement%2Ctype%3Aarticle&per_page=12"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-243fc737950e1c2a196b",
+  "title": "Electronic Procurement in der öffentlichen Verwaltung",
+  "doi": "10.5771/0947-9856-2009-4-207",
+  "authors": "Bernd W. Wirtz; Sebastian Lütje; Paul Gerhardt Schierz",
+  "year": 2009,
+  "format": "journal-article",
+  "venue": "Verwaltung & Management",
+  "access": "Unknown",
+  "url": "https://doi.org/10.5771/0947-9856-2009-4-207",
+  "topic": "Governance & institutions",
+  "source": "Crossref",
+  "external": "10.5771/0947-9856-2009-4-207",
+  "retrieved": "2026-12-27T16:29:21Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.5771/0947-9856-2009-4-207",
+    "retrieved": "2026-12-27T16:29:21Z",
+    "query": "https://api.crossref.org/works?query.title=electronic+procurement&rows=12&filter=type%3Ajournal-article"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-da33f596bad5e008bafa",
+  "title": "Do Electronic Marketplaces Improve Procurement Performance?",
+  "doi": "10.1080/16258312.2012.11517297",
+  "authors": "Oihab Allal-Chérif; Mohamed Zied Babai",
+  "year": 2012,
+  "format": "journal-article",
+  "venue": "Supply Chain Forum: An International Journal",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1080/16258312.2012.11517297",
+  "topic": "Governance & institutions",
+  "source": "Crossref",
+  "external": "10.1080/16258312.2012.11517297",
+  "retrieved": "2026-12-27T16:29:21Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.1080/16258312.2012.11517297",
+    "retrieved": "2026-12-27T16:29:21Z",
+    "query": "https://api.crossref.org/works?query.title=electronic+procurement&rows=12&filter=type%3Ajournal-article"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-09012cf4633fa7cd54e9",
+  "title": "The Adoption of Electronic Procurement in Singapore",
+  "doi": "10.1023/a:1013388018056",
+  "authors": "Chia Boon Kheng; Suliman Hawamdeh",
+  "year": 2002,
+  "format": "article",
+  "venue": "Electronic Commerce Research",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1023/a:1013388018056",
+  "topic": "Governance & institutions",
+  "source": "OpenAlex",
+  "external": "https://openalex.org/W1502666275",
+  "retrieved": "2026-12-27T16:29:25Z",
+  "verification": "Unverified",
+  "rights": "CC0 metadata only",
+  "provenance": [
+   {
+    "provider": "OpenAlex",
+    "identifier": "https://openalex.org/W1502666275",
+    "retrieved": "2026-12-27T16:29:25Z",
+    "query": "https://api.openalex.org/works?filter=title.search%3Aelectronic+procurement%2Ctype%3Aarticle&per_page=12"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-6a776ce624f8accda2fd",
+  "title": "A conceptual model for assessing the impact of electronic procurement",
+  "doi": "10.1016/s0969-7012(01)00015-6",
+  "authors": "Luitzen de Boer; J.H.A. Harink; Govert Heijboer",
+  "year": 2002,
+  "format": "article",
+  "venue": "European Journal of Purchasing & Supply Management",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1016/s0969-7012(01)00015-6",
+  "topic": "Governance & institutions",
+  "source": "OpenAlex",
+  "external": "https://openalex.org/W1973008688",
+  "retrieved": "2026-12-27T16:29:25Z",
+  "verification": "Unverified",
+  "rights": "CC0 metadata only",
+  "provenance": [
+   {
+    "provider": "OpenAlex",
+    "identifier": "https://openalex.org/W1973008688",
+    "retrieved": "2026-12-27T16:29:25Z",
+    "query": "https://api.openalex.org/works?filter=title.search%3Aelectronic+procurement%2Ctype%3Aarticle&per_page=12"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-90aa6a1cc4add399bfb3",
+  "title": "Organizational Assimilation of Electronic Procurement Innovations",
+  "doi": "10.2753/mis0742-1222260110",
+  "authors": "Arun Rai; Paul Brown; Xinlin Tang",
+  "year": 2009,
+  "format": "article",
+  "venue": "Journal of Management Information Systems",
+  "access": "Unknown",
+  "url": "https://doi.org/10.2753/mis0742-1222260110",
+  "topic": "Governance & institutions",
+  "source": "OpenAlex",
+  "external": "https://openalex.org/W2057541993",
+  "retrieved": "2026-12-27T16:29:25Z",
+  "verification": "Unverified",
+  "rights": "CC0 metadata only",
+  "provenance": [
+   {
+    "provider": "OpenAlex",
+    "identifier": "https://openalex.org/W2057541993",
+    "retrieved": "2026-12-27T16:29:25Z",
+    "query": "https://api.openalex.org/works?filter=title.search%3Aelectronic+procurement%2Ctype%3Aarticle&per_page=12"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-c1b26bfb9a12d7f9a0bd",
+  "title": "Multiattribute electronic procurement using goal programming",
+  "doi": "10.1016/j.ejor.2006.01.010",
+  "authors": "Sampath Kameshwaran; Yadati Narahari; Charles H. Rosa; Amey Kulkarni; Jeffrey David Tew",
+  "year": 2006,
+  "format": "article",
+  "venue": "European Journal of Operational Research",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1016/j.ejor.2006.01.010",
+  "topic": "Governance & institutions",
+  "source": "OpenAlex",
+  "external": "https://openalex.org/W1996233888",
+  "retrieved": "2026-12-27T16:29:25Z",
+  "verification": "Unverified",
+  "rights": "CC0 metadata only",
+  "provenance": [
+   {
+    "provider": "OpenAlex",
+    "identifier": "https://openalex.org/W1996233888",
+    "retrieved": "2026-12-27T16:29:25Z",
+    "query": "https://api.openalex.org/works?filter=title.search%3Aelectronic+procurement%2Ctype%3Aarticle&per_page=12"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-ed0a9e27f04215ffccf0",
+  "title": "USAGE AND PERFORMANCE IMPACT OF ELECTRONIC PROCUREMENT",
+  "doi": "10.1002/j.2158-1592.2009.tb00115.x",
+  "authors": "Thompson S.H. Teo; Kee‐hung Lai",
+  "year": 2009,
+  "format": "article",
+  "venue": "Journal of Business Logistics",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1002/j.2158-1592.2009.tb00115.x",
+  "topic": "Governance & institutions",
+  "source": "OpenAlex",
+  "external": "https://openalex.org/W2170329670",
+  "retrieved": "2026-12-27T16:29:25Z",
+  "verification": "Unverified",
+  "rights": "CC0 metadata only",
+  "provenance": [
+   {
+    "provider": "OpenAlex",
+    "identifier": "https://openalex.org/W2170329670",
+    "retrieved": "2026-12-27T16:29:25Z",
+    "query": "https://api.openalex.org/works?filter=title.search%3Aelectronic+procurement%2Ctype%3Aarticle&per_page=12"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-ea4ef6e58761a69af467",
+  "title": "Institutional responses to electronic procurement in the public sector",
+  "doi": "10.1108/ijpsm-04-2012-0048",
+  "authors": "Neil Francis Doherty; Danny J. McConnell; Fiona Ellis‐Chadwick",
+  "year": 2013,
+  "format": "article",
+  "venue": "International Journal of Public Sector Management",
+  "access": "Open",
+  "url": "https://doi.org/10.1108/ijpsm-04-2012-0048",
+  "topic": "Governance & institutions",
+  "source": "OpenAlex",
+  "external": "https://openalex.org/W2072482067",
+  "retrieved": "2026-12-27T16:29:25Z",
+  "verification": "Unverified",
+  "rights": "CC0 metadata only",
+  "provenance": [
+   {
+    "provider": "OpenAlex",
+    "identifier": "https://openalex.org/W2072482067",
+    "retrieved": "2026-12-27T16:29:25Z",
+    "query": "https://api.openalex.org/works?filter=title.search%3Aelectronic+procurement%2Ctype%3Aarticle&per_page=12"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-33d2ef4f927d3f2e6b0e",
+  "title": "RED FLAGS AND AI-ASSISTED MONITORING IN ELECTRONIC PUBLIC PROCUREMENT: A CONCEPTUAL FRAMEWORK FOR UZBEKISTAN",
+  "doi": "10.5281/zenodo.24097508",
+  "authors": "Tajibaev, Jetkerbay Ubaykhanovich",
+  "year": 2026,
+  "format": "JournalArticle",
+  "venue": "Tashkent State University of Economics",
+  "access": "Unknown",
+  "url": "https://doi.org/10.5281/zenodo.24097508",
+  "topic": "Governance & institutions",
+  "source": "DataCite",
+  "external": "10.5281/zenodo.24097508",
+  "retrieved": "2026-12-27T16:29:26Z",
+  "verification": "Unverified",
+  "rights": "CC0 metadata only",
+  "provenance": [
+   {
+    "provider": "DataCite",
+    "identifier": "10.5281/zenodo.24097508",
+    "retrieved": "2026-12-27T16:29:26Z",
+    "query": "https://api.datacite.org/dois?query=titles.title%3A%22electronic+procurement%22&page%5Bsize%5D=4"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-e623dd689110c023176e",
+  "title": "RED FLAGS AND AI-ASSISTED MONITORING IN ELECTRONIC PUBLIC PROCUREMENT: A CONCEPTUAL FRAMEWORK FOR UZBEKISTAN",
+  "doi": "10.5281/zenodo.24097506",
+  "authors": "Tajibaev, Jetkerbay Ubaykhanovich",
+  "year": 2026,
+  "format": "JournalArticle",
+  "venue": "Tashkent State University of Economics",
+  "access": "Unknown",
+  "url": "https://doi.org/10.5281/zenodo.24097506",
+  "topic": "Governance & institutions",
+  "source": "DataCite",
+  "external": "10.5281/zenodo.24097506",
+  "retrieved": "2026-12-27T16:29:26Z",
+  "verification": "Unverified",
+  "rights": "CC0 metadata only",
+  "provenance": [
+   {
+    "provider": "DataCite",
+    "identifier": "10.5281/zenodo.24097506",
+    "retrieved": "2026-12-27T16:29:26Z",
+    "query": "https://api.datacite.org/dois?query=titles.title%3A%22electronic+procurement%22&page%5Bsize%5D=4"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-d5c2b5e27c4ad7ead302",
+  "title": "Electronic public procurement in Ukraine",
+  "doi": "10.5281/zenodo.23833002",
+  "authors": "Tkachenko N.; Hurdzhyian K.",
+  "year": 2018,
+  "format": "BookChapter",
+  "venue": "Zenodo",
+  "access": "Unknown",
+  "url": "https://doi.org/10.5281/zenodo.23833002",
+  "topic": "Governance & institutions",
+  "source": "DataCite",
+  "external": "10.5281/zenodo.23833002",
+  "retrieved": "2026-12-27T16:29:26Z",
+  "verification": "Unverified",
+  "rights": "CC0 metadata only",
+  "provenance": [
+   {
+    "provider": "DataCite",
+    "identifier": "10.5281/zenodo.23833002",
+    "retrieved": "2026-12-27T16:29:26Z",
+    "query": "https://api.datacite.org/dois?query=titles.title%3A%22electronic+procurement%22&page%5Bsize%5D=4"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-c51dffc0464620fdd956",
+  "title": "Electronic public procurement in Ukraine",
+  "doi": "10.5281/zenodo.23833003",
+  "authors": "Tkachenko N.; Hurdzhyian K.",
+  "year": 2018,
+  "format": "BookChapter",
+  "venue": "Zenodo",
+  "access": "Unknown",
+  "url": "https://doi.org/10.5281/zenodo.23833003",
+  "topic": "Governance & institutions",
+  "source": "DataCite",
+  "external": "10.5281/zenodo.23833003",
+  "retrieved": "2026-12-27T16:29:26Z",
+  "verification": "Unverified",
+  "rights": "CC0 metadata only",
+  "provenance": [
+   {
+    "provider": "DataCite",
+    "identifier": "10.5281/zenodo.23833003",
+    "retrieved": "2026-12-27T16:29:26Z",
+    "query": "https://api.datacite.org/dois?query=titles.title%3A%22electronic+procurement%22&page%5Bsize%5D=4"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-a625d83741cd6438c434",
+  "title": "General Equilibrium Effects of Cash Transfers: Experimental Evidence from Kenya",
+  "doi": "10.3386/w26600",
+  "authors": "Dennis Egger; Johannes Haushofer; Edward Miguel; Paul Niehaus; Michael Walker",
+  "year": 2019,
+  "format": "report",
+  "venue": "National Bureau of Economic Research",
+  "access": "Unknown",
+  "url": "https://doi.org/10.3386/w26600",
+  "topic": "Social protection",
+  "source": "Crossref",
+  "external": "10.3386/w26600",
+  "retrieved": "2026-12-27T16:29:38Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.3386/w26600",
+    "retrieved": "2026-12-27T16:29:38Z",
+    "query": "https://api.crossref.org/works/10.3386/w26600"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-9beb59a7c317642fa3b8",
+  "title": "Unconditional cash transfers reduce homelessness",
+  "doi": "10.1073/pnas.2222103120",
+  "authors": "Ryan Dwyer; Anita Palepu; Claire Williams; Daniel Daly-Grafstein; Jiaying Zhao",
+  "year": 2023,
+  "format": "journal-article",
+  "venue": "Proceedings of the National Academy of Sciences",
+  "access": "Open",
+  "url": "https://doi.org/10.1073/pnas.2222103120",
+  "topic": "Social protection",
+  "source": "Crossref",
+  "external": "10.1073/pnas.2222103120",
+  "retrieved": "2026-12-27T16:29:40Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.1073/pnas.2222103120",
+    "retrieved": "2026-12-27T16:29:40Z",
+    "query": "https://api.crossref.org/works?query.title=unconditional+cash+transfers&rows=12&filter=type%3Ajournal-article"
+   },
+   {
+    "provider": "OpenAlex",
+    "identifier": "https://openalex.org/W4386249627",
+    "retrieved": "2026-12-27T16:29:44Z",
+    "query": "https://api.openalex.org/works?filter=title.search%3Aunconditional+cash+transfers%2Ctype%3Aarticle&per_page=12"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-233ed19362a7c1578e42",
+  "title": "Unconditional cash transfers to reduce homelessness?",
+  "doi": "10.51684/firs.131878",
+  "authors": "Justin Morgenstern",
+  "year": 2023,
+  "format": "journal-article",
+  "venue": "First10EM blog",
+  "access": "Unknown",
+  "url": "https://doi.org/10.51684/firs.131878",
+  "topic": "Social protection",
+  "source": "Crossref",
+  "external": "10.51684/firs.131878",
+  "retrieved": "2026-12-27T16:29:40Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.51684/firs.131878",
+    "retrieved": "2026-12-27T16:29:40Z",
+    "query": "https://api.crossref.org/works?query.title=unconditional+cash+transfers&rows=12&filter=type%3Ajournal-article"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-2640d26a1193958aa677",
+  "title": "Unconditional cash transfers and parental obesity",
+  "doi": "10.1016/j.socscimed.2019.01.043",
+  "authors": "Laetitia Lebihan; Charles-Olivier Mao Takongmo",
+  "year": 2019,
+  "format": "journal-article",
+  "venue": "Social Science & Medicine",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1016/j.socscimed.2019.01.043",
+  "topic": "Social protection",
+  "source": "Crossref",
+  "external": "10.1016/j.socscimed.2019.01.043",
+  "retrieved": "2026-12-27T16:29:40Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.1016/j.socscimed.2019.01.043",
+    "retrieved": "2026-12-27T16:29:40Z",
+    "query": "https://api.crossref.org/works?query.title=unconditional+cash+transfers&rows=12&filter=type%3Ajournal-article"
+   },
+   {
+    "provider": "OpenAlex",
+    "identifier": "https://openalex.org/W2914873285",
+    "retrieved": "2026-12-27T16:29:44Z",
+    "query": "https://api.openalex.org/works?filter=title.search%3Aunconditional+cash+transfers%2Ctype%3Aarticle&per_page=12"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-322dee31236eb0007008",
+  "title": "Unconditional cash transfers & voter turnout",
+  "doi": "10.1111/ecin.13287",
+  "authors": "Alexander James; Nathaly M. Rivera; Brock Smith",
+  "year": 2025,
+  "format": "journal-article",
+  "venue": "Economic Inquiry",
+  "access": "Open",
+  "url": "https://doi.org/10.1111/ecin.13287",
+  "topic": "Social protection",
+  "source": "Crossref",
+  "external": "10.1111/ecin.13287",
+  "retrieved": "2026-12-27T16:29:40Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.1111/ecin.13287",
+    "retrieved": "2026-12-27T16:29:40Z",
+    "query": "https://api.crossref.org/works?query.title=unconditional+cash+transfers&rows=12&filter=type%3Ajournal-article"
+   },
+   {
+    "provider": "OpenAlex",
+    "identifier": "https://openalex.org/W4408748749",
+    "retrieved": "2026-12-27T16:29:44Z",
+    "query": "https://api.openalex.org/works?filter=title.search%3Aunconditional+cash+transfers%2Ctype%3Aarticle&per_page=12"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-b142a803e6098c22abda",
+  "title": "Unconditional cash transfers, health and savings",
+  "doi": "10.1016/j.ehb.2024.101373",
+  "authors": "Sefa Awaworyi Churchill; Nasir Iqbal; Saima Nawaz; Siew Ling Yew",
+  "year": 2024,
+  "format": "journal-article",
+  "venue": "Economics & Human Biology",
+  "access": "Open",
+  "url": "https://doi.org/10.1016/j.ehb.2024.101373",
+  "topic": "Social protection",
+  "source": "Crossref",
+  "external": "10.1016/j.ehb.2024.101373",
+  "retrieved": "2026-12-27T16:29:40Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.1016/j.ehb.2024.101373",
+    "retrieved": "2026-12-27T16:29:40Z",
+    "query": "https://api.crossref.org/works?query.title=unconditional+cash+transfers&rows=12&filter=type%3Ajournal-article"
+   },
+   {
+    "provider": "OpenAlex",
+    "identifier": "https://openalex.org/W4392859475",
+    "retrieved": "2026-12-27T16:29:44Z",
+    "query": "https://api.openalex.org/works?filter=title.search%3Aunconditional+cash+transfers%2Ctype%3Aarticle&per_page=12"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-8066c0abfdeedeaa5bfb",
+  "title": "Unconditional Cash Transfers and Early Child Maltreatment",
+  "doi": "10.1177/10775595261493431",
+  "authors": "Joseph P. Ryan; Jason Baron; Zia Qi; Brian Perron; Bryan Victor",
+  "year": 2026,
+  "format": "journal-article",
+  "venue": "Child Maltreatment",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1177/10775595261493431",
+  "topic": "Social protection",
+  "source": "Crossref",
+  "external": "10.1177/10775595261493431",
+  "retrieved": "2026-12-27T16:29:40Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.1177/10775595261493431",
+    "retrieved": "2026-12-27T16:29:40Z",
+    "query": "https://api.crossref.org/works?query.title=unconditional+cash+transfers&rows=12&filter=type%3Ajournal-article"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-9e62e3757f864e67d902",
+  "title": "Conditional and Unconditional Cash Transfers: Implications for Gender",
+  "doi": "10.1515/bis-2018-0005",
+  "authors": "Karine Levasseur; Stephanie Paterson; Nathalia Carvalho Moreira",
+  "year": 2018,
+  "format": "journal-article",
+  "venue": "Basic Income Studies",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1515/bis-2018-0005",
+  "topic": "Social protection",
+  "source": "Crossref",
+  "external": "10.1515/bis-2018-0005",
+  "retrieved": "2026-12-27T16:29:40Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.1515/bis-2018-0005",
+    "retrieved": "2026-12-27T16:29:40Z",
+    "query": "https://api.crossref.org/works?query.title=unconditional+cash+transfers&rows=12&filter=type%3Ajournal-article"
+   },
+   {
+    "provider": "OpenAlex",
+    "identifier": "https://openalex.org/W2883339876",
+    "retrieved": "2026-12-27T16:29:44Z",
+    "query": "https://api.openalex.org/works?filter=title.search%3Aunconditional+cash+transfers%2Ctype%3Aarticle&per_page=12"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-f42678f3fa729ed8baa7",
+  "title": "Unconditional Cash Transfers: Narratives, Evidence, and Possible Futures",
+  "doi": "10.1086/743792",
+  "authors": "Judith L. Perrigo; Margaret M. C. Thomas",
+  "year": 2026,
+  "format": "journal-article",
+  "venue": "Social Service Review",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1086/743792",
+  "topic": "Social protection",
+  "source": "Crossref",
+  "external": "10.1086/743792",
+  "retrieved": "2026-12-27T16:29:40Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.1086/743792",
+    "retrieved": "2026-12-27T16:29:40Z",
+    "query": "https://api.crossref.org/works?query.title=unconditional+cash+transfers&rows=12&filter=type%3Ajournal-article"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-29bf35f0fcf84069541c",
+  "title": "Unconditional cash transfers and energy poverty in South Africa",
+  "doi": "10.1016/j.eneco.2025.108782",
+  "authors": "Josephine Ofori Adofo; Isaac Koomson",
+  "year": 2025,
+  "format": "journal-article",
+  "venue": "Energy Economics",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1016/j.eneco.2025.108782",
+  "topic": "Social protection",
+  "source": "Crossref",
+  "external": "10.1016/j.eneco.2025.108782",
+  "retrieved": "2026-12-27T16:29:40Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.1016/j.eneco.2025.108782",
+    "retrieved": "2026-12-27T16:29:40Z",
+    "query": "https://api.crossref.org/works?query.title=unconditional+cash+transfers&rows=12&filter=type%3Ajournal-article"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-1530d9668da397a94d72",
+  "title": "No strong effect of unconditional cash transfers on cognition",
+  "doi": "10.24072/pci.rr.100257",
+  "authors": "Chris Chambers",
+  "year": 2022,
+  "format": "journal-article",
+  "venue": "Peer Community in Registered Reports",
+  "access": "Unknown",
+  "url": "https://doi.org/10.24072/pci.rr.100257",
+  "topic": "Social protection",
+  "source": "Crossref",
+  "external": "10.24072/pci.rr.100257",
+  "retrieved": "2026-12-27T16:29:40Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.24072/pci.rr.100257",
+    "retrieved": "2026-12-27T16:29:40Z",
+    "query": "https://api.crossref.org/works?query.title=unconditional+cash+transfers&rows=12&filter=type%3Ajournal-article"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-e079d9c7237795c9b184",
+  "title": "Unconditional cash transfers and child schooling: a meta-analysis",
+  "doi": "10.1007/s00181-024-02647-3",
+  "authors": "Zhi Zheng Chong; Siew Yee Lau",
+  "year": 2024,
+  "format": "journal-article",
+  "venue": "Empirical Economics",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1007/s00181-024-02647-3",
+  "topic": "Social protection",
+  "source": "Crossref",
+  "external": "10.1007/s00181-024-02647-3",
+  "retrieved": "2026-12-27T16:29:40Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.1007/s00181-024-02647-3",
+    "retrieved": "2026-12-27T16:29:40Z",
+    "query": "https://api.crossref.org/works?query.title=unconditional+cash+transfers&rows=12&filter=type%3Ajournal-article"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-02625020710fed6cdcf1",
+  "title": "Unconditional cash transfers and women’s labor supply in Pakistan",
+  "doi": "10.1080/19439342.2022.2029539",
+  "authors": "Hadia Majid; Syeda Warda Riaz",
+  "year": 2022,
+  "format": "journal-article",
+  "venue": "Journal of Development Effectiveness",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1080/19439342.2022.2029539",
+  "topic": "Social protection",
+  "source": "Crossref",
+  "external": "10.1080/19439342.2022.2029539",
+  "retrieved": "2026-12-27T16:29:40Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.1080/19439342.2022.2029539",
+    "retrieved": "2026-12-27T16:29:40Z",
+    "query": "https://api.crossref.org/works?query.title=unconditional+cash+transfers&rows=12&filter=type%3Ajournal-article"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-b9f19b0698f35866c9d0",
+  "title": "The Short-term Impact of Unconditional Cash Transfers to the Poor: Experimental Evidence from Kenya",
+  "doi": "10.1093/qje/qjw025",
+  "authors": "Johannes Haushofer; Jeremy Shapiro",
+  "year": 2016,
+  "format": "article",
+  "venue": "The Quarterly Journal of Economics",
+  "access": "Open",
+  "url": "https://doi.org/10.1093/qje/qjw025",
+  "topic": "Social protection",
+  "source": "OpenAlex",
+  "external": "https://openalex.org/W2477177347",
+  "retrieved": "2026-12-27T16:29:44Z",
+  "verification": "Unverified",
+  "rights": "CC0 metadata only",
+  "provenance": [
+   {
+    "provider": "OpenAlex",
+    "identifier": "https://openalex.org/W2477177347",
+    "retrieved": "2026-12-27T16:29:44Z",
+    "query": "https://api.openalex.org/works?filter=title.search%3Aunconditional+cash+transfers%2Ctype%3Aarticle&per_page=12"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-89719b331c39f17263d8",
+  "title": "The short-lived effects of unconditional cash transfers to refugees",
+  "doi": "10.1016/j.jdeveco.2022.102942",
+  "authors": "Onur Altındağ; Stephen D. O’Connell",
+  "year": 2022,
+  "format": "article",
+  "venue": "Journal of Development Economics",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1016/j.jdeveco.2022.102942",
+  "topic": "Social protection",
+  "source": "OpenAlex",
+  "external": "https://openalex.org/W4288760195",
+  "retrieved": "2026-12-27T16:29:44Z",
+  "verification": "Unverified",
+  "rights": "CC0 metadata only",
+  "provenance": [
+   {
+    "provider": "OpenAlex",
+    "identifier": "https://openalex.org/W4288760195",
+    "retrieved": "2026-12-27T16:29:44Z",
+    "query": "https://api.openalex.org/works?filter=title.search%3Aunconditional+cash+transfers%2Ctype%3Aarticle&per_page=12"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-8034c6d1af3441c97d3b",
+  "title": "Government of Malawi's unconditional cash transfer improves youth mental health",
+  "doi": "10.1016/j.socscimed.2019.01.037",
+  "authors": "Gustavo Ángeles; Jacobus de Hoop; Sudhanshu Handa; Kelly Kilburn; Annamaria Milazzo; Amber Peterman",
+  "year": 2019,
+  "format": "article",
+  "venue": "Social Science & Medicine",
+  "access": "Open",
+  "url": "https://doi.org/10.1016/j.socscimed.2019.01.037",
+  "topic": "Social protection",
+  "source": "OpenAlex",
+  "external": "https://openalex.org/W2913478111",
+  "retrieved": "2026-12-27T16:29:44Z",
+  "verification": "Unverified",
+  "rights": "CC0 metadata only",
+  "provenance": [
+   {
+    "provider": "OpenAlex",
+    "identifier": "https://openalex.org/W2913478111",
+    "retrieved": "2026-12-27T16:29:44Z",
+    "query": "https://api.openalex.org/works?filter=title.search%3Aunconditional+cash+transfers%2Ctype%3Aarticle&per_page=12"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-607dc3a2171c0f2c7e41",
+  "title": "Young Adult Obesity and Household Income: Effects of Unconditional Cash Transfers",
+  "doi": "10.1257/app.5.2.1",
+  "authors": "Randall Akee; Emilia Simeonova; William E. Copeland Jr.; Adrian C. Angold; E. Jane Costello",
+  "year": 2013,
+  "format": "article",
+  "venue": "American Economic Journal: Applied Economics",
+  "access": "Open",
+  "url": "https://doi.org/10.1257/app.5.2.1",
+  "topic": "Social protection",
+  "source": "OpenAlex",
+  "external": "https://openalex.org/W2170297571",
+  "retrieved": "2026-12-27T16:29:44Z",
+  "verification": "Unverified",
+  "rights": "CC0 metadata only",
+  "provenance": [
+   {
+    "provider": "OpenAlex",
+    "identifier": "https://openalex.org/W2170297571",
+    "retrieved": "2026-12-27T16:29:44Z",
+    "query": "https://api.openalex.org/works?filter=title.search%3Aunconditional+cash+transfers%2Ctype%3Aarticle&per_page=12"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-4ed9ad0ddb1a0d1a2308",
+  "title": "Unconditional cash transfers, child labour and education: theory and evidence",
+  "doi": "10.1016/j.jebo.2021.04.012",
+  "authors": "Sefa Awaworyi Churchill; Nasir Iqbal; Saima Nawaz; Siew Ling Yew",
+  "year": 2021,
+  "format": "article",
+  "venue": "Journal of Economic Behavior & Organization",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1016/j.jebo.2021.04.012",
+  "topic": "Social protection",
+  "source": "OpenAlex",
+  "external": "https://openalex.org/W3159619700",
+  "retrieved": "2026-12-27T16:29:44Z",
+  "verification": "Unverified",
+  "rights": "CC0 metadata only",
+  "provenance": [
+   {
+    "provider": "OpenAlex",
+    "identifier": "https://openalex.org/W3159619700",
+    "retrieved": "2026-12-27T16:29:44Z",
+    "query": "https://api.openalex.org/works?filter=title.search%3Aunconditional+cash+transfers%2Ctype%3Aarticle&per_page=12"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-1eb2c1c505a766bf4b42",
+  "title": "Measuring the impact of unconditional cash transfers on consumption and poverty in Rwanda",
+  "doi": "10.1016/j.wdp.2021.100341",
+  "authors": "Dominique Habimana; Jonathan Haughton; Joseph Nkurunziza; Dominique Marie-Annick Haughton",
+  "year": 2021,
+  "format": "article",
+  "venue": "World Development Perspectives",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1016/j.wdp.2021.100341",
+  "topic": "Social protection",
+  "source": "OpenAlex",
+  "external": "https://openalex.org/W3185715109",
+  "retrieved": "2026-12-27T16:29:44Z",
+  "verification": "Unverified",
+  "rights": "CC0 metadata only",
+  "provenance": [
+   {
+    "provider": "OpenAlex",
+    "identifier": "https://openalex.org/W3185715109",
+    "retrieved": "2026-12-27T16:29:44Z",
+    "query": "https://api.openalex.org/works?filter=title.search%3Aunconditional+cash+transfers%2Ctype%3Aarticle&per_page=12"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-451e9a25fe0a8f10a209",
+  "title": "Data for the journal article - The Paradox of Unconditional Cash Transfers to Women: Financial Agency, Productive Investment, Welfare Paternalism and Electoral Politics in India",
+  "doi": "10.5281/zenodo.25593531",
+  "authors": "Achoth Nikhil",
+  "year": 2026,
+  "format": "Dataset",
+  "venue": "Zenodo",
+  "access": "Unknown",
+  "url": "https://doi.org/10.5281/zenodo.25593531",
+  "topic": "Social protection",
+  "source": "DataCite",
+  "external": "10.5281/zenodo.25593531",
+  "retrieved": "2026-12-27T16:29:46Z",
+  "verification": "Unverified",
+  "rights": "CC0 metadata only",
+  "provenance": [
+   {
+    "provider": "DataCite",
+    "identifier": "10.5281/zenodo.25593531",
+    "retrieved": "2026-12-27T16:29:46Z",
+    "query": "https://api.datacite.org/dois?query=titles.title%3A%22unconditional+cash+transfers%22&page%5Bsize%5D=4"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-612d4da61b65508db2a7",
+  "title": "Data for the journal article - The Paradox of Unconditional Cash Transfers to Women: Financial Agency, Productive Investment, Welfare Paternalism and Electoral Politics in India",
+  "doi": "10.5281/zenodo.25593530",
+  "authors": "Achoth Nikhil",
+  "year": 2026,
+  "format": "Dataset",
+  "venue": "Zenodo",
+  "access": "Unknown",
+  "url": "https://doi.org/10.5281/zenodo.25593530",
+  "topic": "Social protection",
+  "source": "DataCite",
+  "external": "10.5281/zenodo.25593530",
+  "retrieved": "2026-12-27T16:29:46Z",
+  "verification": "Unverified",
+  "rights": "CC0 metadata only",
+  "provenance": [
+   {
+    "provider": "DataCite",
+    "identifier": "10.5281/zenodo.25593530",
+    "retrieved": "2026-12-27T16:29:46Z",
+    "query": "https://api.datacite.org/dois?query=titles.title%3A%22unconditional+cash+transfers%22&page%5Bsize%5D=4"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-541c945ea9f10c103e99",
+  "title": "Measuring the effects of unconditional cash transfers, public works and microcredit programs in Rwanda",
+  "doi": "10.5281/zenodo.25288277",
+  "authors": "Dominique, Habimana; Haughton, Jonathan; Dominique, Haughton",
+  "year": 2023,
+  "format": "Book",
+  "venue": "Zenodo",
+  "access": "Unknown",
+  "url": "https://doi.org/10.5281/zenodo.25288277",
+  "topic": "Social protection",
+  "source": "DataCite",
+  "external": "10.5281/zenodo.25288277",
+  "retrieved": "2026-12-27T16:29:46Z",
+  "verification": "Unverified",
+  "rights": "CC0 metadata only",
+  "provenance": [
+   {
+    "provider": "DataCite",
+    "identifier": "10.5281/zenodo.25288277",
+    "retrieved": "2026-12-27T16:29:46Z",
+    "query": "https://api.datacite.org/dois?query=titles.title%3A%22unconditional+cash+transfers%22&page%5Bsize%5D=4"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-0b893c2d24b9ff546ef0",
+  "title": "Measuring the effects of unconditional cash transfers, public works and microcredit programs in Rwanda",
+  "doi": "10.5281/zenodo.25288278",
+  "authors": "Dominique, Habimana; Haughton, Jonathan; Dominique, Haughton",
+  "year": 2023,
+  "format": "Book",
+  "venue": "Zenodo",
+  "access": "Unknown",
+  "url": "https://doi.org/10.5281/zenodo.25288278",
+  "topic": "Social protection",
+  "source": "DataCite",
+  "external": "10.5281/zenodo.25288278",
+  "retrieved": "2026-12-27T16:29:46Z",
+  "verification": "Unverified",
+  "rights": "CC0 metadata only",
+  "provenance": [
+   {
+    "provider": "DataCite",
+    "identifier": "10.5281/zenodo.25288278",
+    "retrieved": "2026-12-27T16:29:46Z",
+    "query": "https://api.datacite.org/dois?query=titles.title%3A%22unconditional+cash+transfers%22&page%5Bsize%5D=4"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-83074c76cb58cd258ca4",
+  "title": "Remedying Education: Evidence from Two Randomized Experiments in India",
+  "doi": "10.3386/w11904",
+  "authors": "Abhijit Banerjee; Shawn Cole; Esther Duflo; Leigh Linden",
+  "year": 2005,
+  "format": "report",
+  "venue": "National Bureau of Economic Research",
+  "access": "Unknown",
+  "url": "https://doi.org/10.3386/w11904",
+  "topic": "Education",
+  "source": "Crossref",
+  "external": "10.3386/w11904",
+  "retrieved": "2026-12-27T16:30:02Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.3386/w11904",
+    "retrieved": "2026-12-27T16:30:02Z",
+    "query": "https://api.crossref.org/works/10.3386/w11904"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-308ebea946ad6b5ae758",
+  "title": "Remedial Education",
+  "doi": "10.3368/jhr.0320-10801r2",
+  "authors": "Horacio Alvarez Marinelli; Samuel Berlinski; Matias Busso",
+  "year": 2021,
+  "format": "journal-article",
+  "venue": "Journal of Human Resources",
+  "access": "Unknown",
+  "url": "https://doi.org/10.3368/jhr.0320-10801r2",
+  "topic": "Education",
+  "source": "Crossref",
+  "external": "10.3368/jhr.0320-10801r2",
+  "retrieved": "2026-12-27T16:30:04Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.3368/jhr.0320-10801r2",
+    "retrieved": "2026-12-27T16:30:04Z",
+    "query": "https://api.crossref.org/works?query.title=remedial+education&rows=12&filter=type%3Ajournal-article"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-122b2f5ce9fb63d9bd18",
+  "title": "Redefining Remedial Education",
+  "doi": "10.1080/02674648766780361",
+  "authors": "Jean Garnett",
+  "year": 1987,
+  "format": "journal-article",
+  "venue": "Disability, Handicap & Society",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1080/02674648766780361",
+  "topic": "Education",
+  "source": "Crossref",
+  "external": "10.1080/02674648766780361",
+  "retrieved": "2026-12-27T16:30:04Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.1080/02674648766780361",
+    "retrieved": "2026-12-27T16:30:04Z",
+    "query": "https://api.crossref.org/works?query.title=remedial+education&rows=12&filter=type%3Ajournal-article"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-360ad2f180a24fd46606",
+  "title": "Remedial Medical Education",
+  "doi": "10.1001/archinte.1994.00420030074007",
+  "authors": "Fred Rosner",
+  "year": 1994,
+  "format": "journal-article",
+  "venue": "Archives of Internal Medicine",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1001/archinte.1994.00420030074007",
+  "topic": "Education",
+  "source": "Crossref",
+  "external": "10.1001/archinte.1994.00420030074007",
+  "retrieved": "2026-12-27T16:30:04Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.1001/archinte.1994.00420030074007",
+    "retrieved": "2026-12-27T16:30:04Z",
+    "query": "https://api.crossref.org/works?query.title=remedial+education&rows=12&filter=type%3Ajournal-article"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-c27fb0864752fbb1e139",
+  "title": "Myths in Remedial Education",
+  "doi": "10.1177/002221946900200405",
+  "authors": "Norman E. Silberberg; Margaret C. Silberberg",
+  "year": 1969,
+  "format": "journal-article",
+  "venue": "Journal of Learning Disabilities",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1177/002221946900200405",
+  "topic": "Education",
+  "source": "Crossref",
+  "external": "10.1177/002221946900200405",
+  "retrieved": "2026-12-27T16:30:04Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.1177/002221946900200405",
+    "retrieved": "2026-12-27T16:30:04Z",
+    "query": "https://api.crossref.org/works?query.title=remedial+education&rows=12&filter=type%3Ajournal-article"
+   },
+   {
+    "provider": "OpenAlex",
+    "identifier": "https://openalex.org/W2088435459",
+    "retrieved": "2026-12-27T16:30:09Z",
+    "query": "https://api.openalex.org/works?filter=title.search%3Aremedial+education%2Ctype%3Aarticle&per_page=12"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-6c79d298c1a43716ebab",
+  "title": "Psychoanalysis as Remedial Education",
+  "doi": "10.1037/030680",
+  "authors": "Daniel B. Wile",
+  "year": 1989,
+  "format": "journal-article",
+  "venue": "Contemporary Psychology: A Journal of Reviews",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1037/030680",
+  "topic": "Education",
+  "source": "Crossref",
+  "external": "10.1037/030680",
+  "retrieved": "2026-12-27T16:30:04Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.1037/030680",
+    "retrieved": "2026-12-27T16:30:04Z",
+    "query": "https://api.crossref.org/works?query.title=remedial+education&rows=12&filter=type%3Ajournal-article"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-162f731c8a1902f3e7a3",
+  "title": "Catching Up: Remedial Education",
+  "doi": "10.1080/00221546.1974.11776959",
+  "authors": "Dorothy M. Knoell",
+  "year": 1974,
+  "format": "journal-article",
+  "venue": "The Journal of Higher Education",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1080/00221546.1974.11776959",
+  "topic": "Education",
+  "source": "Crossref",
+  "external": "10.1080/00221546.1974.11776959",
+  "retrieved": "2026-12-27T16:30:04Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.1080/00221546.1974.11776959",
+    "retrieved": "2026-12-27T16:30:04Z",
+    "query": "https://api.crossref.org/works?query.title=remedial+education&rows=12&filter=type%3Ajournal-article"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-3bfdd9093d834a6a64fc",
+  "title": "Remedial Education As Ideological Battleground: Emerging Remedial Education Policies in the Community College",
+  "doi": "10.3102/01623737019003284",
+  "authors": "Kathleen M. Shaw",
+  "year": 1997,
+  "format": "journal-article",
+  "venue": "Educational Evaluation and Policy Analysis",
+  "access": "Unknown",
+  "url": "https://doi.org/10.3102/01623737019003284",
+  "topic": "Education",
+  "source": "Crossref",
+  "external": "10.3102/01623737019003284",
+  "retrieved": "2026-12-27T16:30:04Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.3102/01623737019003284",
+    "retrieved": "2026-12-27T16:30:04Z",
+    "query": "https://api.crossref.org/works?query.title=remedial+education&rows=12&filter=type%3Ajournal-article"
+   },
+   {
+    "provider": "OpenAlex",
+    "identifier": "https://openalex.org/W2170871478",
+    "retrieved": "2026-12-27T16:30:09Z",
+    "query": "https://api.openalex.org/works?filter=title.search%3Aremedial+education%2Ctype%3Aarticle&per_page=12"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-0a0ff9181768ab6354e6",
+  "title": "REMEDIAL EDUCATION TEACHER’S KNOWLEDGE TOWARDS INCLUSIVE EDUCATION",
+  "doi": "10.59055/se.v2i1.12",
+  "authors": "Jennifer Elanie Jaikin; Mohd Norazmi Nordin",
+  "year": 2024,
+  "format": "journal-article",
+  "venue": "Special Education [SE]",
+  "access": "Unknown",
+  "url": "https://doi.org/10.59055/se.v2i1.12",
+  "topic": "Education",
+  "source": "Crossref",
+  "external": "10.59055/se.v2i1.12",
+  "retrieved": "2026-12-27T16:30:04Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.59055/se.v2i1.12",
+    "retrieved": "2026-12-27T16:30:04Z",
+    "query": "https://api.crossref.org/works?query.title=remedial+education&rows=12&filter=type%3Ajournal-article"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-e50bbe2d7312531e0847",
+  "title": "Developmental and Remedial Education in Postsecondary Education",
+  "doi": "10.1002/he.10806",
+  "authors": "Hunter R. Boylan; Barbara S. Bonham; Stephen R. White",
+  "year": 1999,
+  "format": "journal-article",
+  "venue": "New Directions for Higher Education",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1002/he.10806",
+  "topic": "Education",
+  "source": "Crossref",
+  "external": "10.1002/he.10806",
+  "retrieved": "2026-12-27T16:30:04Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.1002/he.10806",
+    "retrieved": "2026-12-27T16:30:04Z",
+    "query": "https://api.crossref.org/works?query.title=remedial+education&rows=12&filter=type%3Ajournal-article"
+   },
+   {
+    "provider": "OpenAlex",
+    "identifier": "https://openalex.org/W2065810031",
+    "retrieved": "2026-12-27T16:30:09Z",
+    "query": "https://api.openalex.org/works?filter=title.search%3Aremedial+education%2Ctype%3Aarticle&per_page=12"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-af546f4e169d511c04a6",
+  "title": "REMEDIAL LEARNING IN PRIMARY EDUCATION",
+  "doi": "10.29081/stined.2026.1.10",
+  "authors": "Loredana-Maria IAMANDI",
+  "year": 2026,
+  "format": "journal-article",
+  "venue": "STUDII ŞI INOVAȚII ÎN EDUCAȚIE",
+  "access": "Unknown",
+  "url": "https://doi.org/10.29081/stined.2026.1.10",
+  "topic": "Education",
+  "source": "Crossref",
+  "external": "10.29081/stined.2026.1.10",
+  "retrieved": "2026-12-27T16:30:04Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.29081/stined.2026.1.10",
+    "retrieved": "2026-12-27T16:30:04Z",
+    "query": "https://api.crossref.org/works?query.title=remedial+education&rows=12&filter=type%3Ajournal-article"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-e3b0604d65d34b6f5099",
+  "title": "Remedial Education and Adult Literacy",
+  "doi": "10.1177/147476857902100311",
+  "authors": "Malcolm Bain; Frank J. O'hagan",
+  "year": 1978,
+  "format": "journal-article",
+  "venue": "Forum: For comprehensive education",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1177/147476857902100311",
+  "topic": "Education",
+  "source": "Crossref",
+  "external": "10.1177/147476857902100311",
+  "retrieved": "2026-12-27T16:30:04Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.1177/147476857902100311",
+    "retrieved": "2026-12-27T16:30:04Z",
+    "query": "https://api.crossref.org/works?query.title=remedial+education&rows=12&filter=type%3Ajournal-article"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-611c205f1298eb02b8a5",
+  "title": "Remedial Education and Student Attrition",
+  "doi": "10.1177/009155219902700203",
+  "authors": "Jeff E. Hoyt",
+  "year": 1999,
+  "format": "article",
+  "venue": "Community College Review",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1177/009155219902700203",
+  "topic": "Education",
+  "source": "OpenAlex",
+  "external": "https://openalex.org/W1991911677",
+  "retrieved": "2026-12-27T16:30:09Z",
+  "verification": "Unverified",
+  "rights": "CC0 metadata only",
+  "provenance": [
+   {
+    "provider": "OpenAlex",
+    "identifier": "https://openalex.org/W1991911677",
+    "retrieved": "2026-12-27T16:30:09Z",
+    "query": "https://api.openalex.org/works?filter=title.search%3Aremedial+education%2Ctype%3Aarticle&per_page=12"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-b9b423154ce8c85b50e9",
+  "title": "Remedial Education and Student Achievement: A Regression-Discontinuity Analysis",
+  "doi": "10.1162/003465304323023778",
+  "authors": "Brian Aaron Jacob; Lars John Lefgren",
+  "year": 2004,
+  "format": "article",
+  "venue": "The Review of Economics and Statistics",
+  "access": "Open",
+  "url": "https://doi.org/10.1162/003465304323023778",
+  "topic": "Education",
+  "source": "OpenAlex",
+  "external": "https://openalex.org/W3100522150",
+  "retrieved": "2026-12-27T16:30:09Z",
+  "verification": "Unverified",
+  "rights": "CC0 metadata only",
+  "provenance": [
+   {
+    "provider": "OpenAlex",
+    "identifier": "https://openalex.org/W3100522150",
+    "retrieved": "2026-12-27T16:30:09Z",
+    "query": "https://api.openalex.org/works?filter=title.search%3Aremedial+education%2Ctype%3Aarticle&per_page=12"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-b4cec07b23d31c058ed6",
+  "title": "Remedial Education in Colleges and Universities: What's Really Going On?",
+  "doi": "10.1353/rhe.2000.0023",
+  "authors": "Jamie P. Merisotis; Ronald A. Phipps",
+  "year": 2000,
+  "format": "article",
+  "venue": "Review of higher education/The review of higher education",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1353/rhe.2000.0023",
+  "topic": "Education",
+  "source": "OpenAlex",
+  "external": "https://openalex.org/W2012554552",
+  "retrieved": "2026-12-27T16:30:09Z",
+  "verification": "Unverified",
+  "rights": "CC0 metadata only",
+  "provenance": [
+   {
+    "provider": "OpenAlex",
+    "identifier": "https://openalex.org/W2012554552",
+    "retrieved": "2026-12-27T16:30:09Z",
+    "query": "https://api.openalex.org/works?filter=title.search%3Aremedial+education%2Ctype%3Aarticle&per_page=12"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-0e4642d1c3afd351db50",
+  "title": "Remedial Education in the States",
+  "doi": "10.1177/009155218401200303",
+  "authors": "William E. Piland; David R. Pierce",
+  "year": 1984,
+  "format": "article",
+  "venue": "Community College Review",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1177/009155218401200303",
+  "topic": "Education",
+  "source": "OpenAlex",
+  "external": "https://openalex.org/W2044159746",
+  "retrieved": "2026-12-27T16:30:09Z",
+  "verification": "Unverified",
+  "rights": "CC0 metadata only",
+  "provenance": [
+   {
+    "provider": "OpenAlex",
+    "identifier": "https://openalex.org/W2044159746",
+    "retrieved": "2026-12-27T16:30:09Z",
+    "query": "https://api.openalex.org/works?filter=title.search%3Aremedial+education%2Ctype%3Aarticle&per_page=12"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-395f2a1b299119adecf1",
+  "title": "Tech-Enabled Remedial Education in Backward Districts",
+  "doi": "10.5281/zenodo.25071647",
+  "authors": "Krishnan, Kavita",
+  "year": 2018,
+  "format": "JournalArticle",
+  "venue": "ResaGate Global",
+  "access": "Unknown",
+  "url": "https://doi.org/10.5281/zenodo.25071647",
+  "topic": "Education",
+  "source": "DataCite",
+  "external": "10.5281/zenodo.25071647",
+  "retrieved": "2026-12-27T16:30:11Z",
+  "verification": "Unverified",
+  "rights": "CC0 metadata only",
+  "provenance": [
+   {
+    "provider": "DataCite",
+    "identifier": "10.5281/zenodo.25071647",
+    "retrieved": "2026-12-27T16:30:11Z",
+    "query": "https://api.datacite.org/dois?query=titles.title%3A%22remedial+education%22&page%5Bsize%5D=4"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-83deab23cc0cac280037",
+  "title": "Tech-Enabled Remedial Education in Backward Districts",
+  "doi": "10.5281/zenodo.25071649",
+  "authors": "Krishnan, Kavita",
+  "year": 2018,
+  "format": "JournalArticle",
+  "venue": "ResaGate Global",
+  "access": "Unknown",
+  "url": "https://doi.org/10.5281/zenodo.25071649",
+  "topic": "Education",
+  "source": "DataCite",
+  "external": "10.5281/zenodo.25071649",
+  "retrieved": "2026-12-27T16:30:11Z",
+  "verification": "Unverified",
+  "rights": "CC0 metadata only",
+  "provenance": [
+   {
+    "provider": "DataCite",
+    "identifier": "10.5281/zenodo.25071649",
+    "retrieved": "2026-12-27T16:30:11Z",
+    "query": "https://api.datacite.org/dois?query=titles.title%3A%22remedial+education%22&page%5Bsize%5D=4"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-14d39be7b5057d85abca",
+  "title": "Teaching at the Low Level. Evidence on Direct Effects, Spillovers, and Parental Engagement in Remedial Education in El Salvador",
+  "doi": "10.48620/94608",
+  "authors": "Coccia, Carla; Prater, Miriam; Mosimann, Jenny",
+  "year": 2026,
+  "format": "Text",
+  "venue": "University of Bern",
+  "access": "Unknown",
+  "url": "https://doi.org/10.48620/94608",
+  "topic": "Education",
+  "source": "DataCite",
+  "external": "10.48620/94608",
+  "retrieved": "2026-12-27T16:30:11Z",
+  "verification": "Unverified",
+  "rights": "CC0 metadata only",
+  "provenance": [
+   {
+    "provider": "DataCite",
+    "identifier": "10.48620/94608",
+    "retrieved": "2026-12-27T16:30:11Z",
+    "query": "https://api.datacite.org/dois?query=titles.title%3A%22remedial+education%22&page%5Bsize%5D=4"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-6be877c6a9474a0dd085",
+  "title": "Heilpädagogische Entwicklungsförderung von Kindern mit psychosozialen Auffälligkeiten",
+  "doi": "10.23668/psycharchives.11546",
+  "authors": "Dülks, Regine",
+  "year": 2003,
+  "format": "JournalArticle",
+  "venue": "Leibniz Institute for Psychology (ZPID)",
+  "access": "Unknown",
+  "url": "https://doi.org/10.23668/psycharchives.11546",
+  "topic": "Education",
+  "source": "DataCite",
+  "external": "10.23668/psycharchives.11546",
+  "retrieved": "2026-12-27T16:30:11Z",
+  "verification": "Unverified",
+  "rights": "CC0 metadata only",
+  "provenance": [
+   {
+    "provider": "DataCite",
+    "identifier": "10.23668/psycharchives.11546",
+    "retrieved": "2026-12-27T16:30:11Z",
+    "query": "https://api.datacite.org/dois?query=titles.title%3A%22remedial+education%22&page%5Bsize%5D=4"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-91e760a0eb7cdd502e6d",
+  "title": "Exporting and Firm Performance: Evidence from a Randomized Trial",
+  "doi": "10.3386/w20690",
+  "authors": "David Atkin; Amit Khandelwal; Adam Osman",
+  "year": 2014,
+  "format": "report",
+  "venue": "National Bureau of Economic Research",
+  "access": "Unknown",
+  "url": "https://doi.org/10.3386/w20690",
+  "topic": "Trade & industry",
+  "source": "Crossref",
+  "external": "10.3386/w20690",
+  "retrieved": "2026-12-27T16:30:15Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.3386/w20690",
+    "retrieved": "2026-12-27T16:30:15Z",
+    "query": "https://api.crossref.org/works/10.3386/w20690"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-2e582568a75da9c0a0b3",
+  "title": "Export promotion programmes and the export performance of Ghanaian firms",
+  "doi": "10.1108/imr-10-2015-0219",
+  "authors": "Revti Raman Sharma; Gloria Sraha; Dave Crick",
+  "year": 2018,
+  "format": "journal-article",
+  "venue": "International Marketing Review",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1108/imr-10-2015-0219",
+  "topic": "Trade & industry",
+  "source": "Crossref",
+  "external": "10.1108/imr-10-2015-0219",
+  "retrieved": "2026-12-27T16:30:17Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.1108/imr-10-2015-0219",
+    "retrieved": "2026-12-27T16:30:17Z",
+    "query": "https://api.crossref.org/works?query.title=export+promotion+firms&rows=12&filter=type%3Ajournal-article"
+   },
+   {
+    "provider": "OpenAlex",
+    "identifier": "https://openalex.org/W2806647986",
+    "retrieved": "2026-12-27T16:30:23Z",
+    "query": "https://api.openalex.org/works?filter=title.search%3Aexport+promotion+firms%2Ctype%3Aarticle&per_page=12"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-d1962cbbceb933801c52",
+  "title": "Did Export Promotion Help Firms Weather the Crisis?",
+  "doi": "10.2139/ssrn.2724530",
+  "authors": "Johannes Van Biesebroeck; Jozef Konings; Christian Volpe Martincus",
+  "year": 2016,
+  "format": "journal-article",
+  "venue": "SSRN Electronic Journal",
+  "access": "Unknown",
+  "url": "https://doi.org/10.2139/ssrn.2724530",
+  "topic": "Trade & industry",
+  "source": "Crossref",
+  "external": "10.2139/ssrn.2724530",
+  "retrieved": "2026-12-27T16:30:17Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.2139/ssrn.2724530",
+    "retrieved": "2026-12-27T16:30:17Z",
+    "query": "https://api.crossref.org/works?query.title=export+promotion+firms&rows=12&filter=type%3Ajournal-article"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-846818e27a314290118e",
+  "title": "Did export promotion help firms weather the crisis?",
+  "doi": "10.1093/epolic/eiw014",
+  "authors": "Johannes Van Biesebroeck; Jozef Konings; Christian Volpe Martincus",
+  "year": 2016,
+  "format": "journal-article",
+  "venue": "Economic Policy",
+  "access": "Open",
+  "url": "https://doi.org/10.1093/epolic/eiw014",
+  "topic": "Trade & industry",
+  "source": "Crossref",
+  "external": "10.1093/epolic/eiw014",
+  "retrieved": "2026-12-27T16:30:17Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.1093/epolic/eiw014",
+    "retrieved": "2026-12-27T16:30:17Z",
+    "query": "https://api.crossref.org/works?query.title=export+promotion+firms&rows=12&filter=type%3Ajournal-article"
+   },
+   {
+    "provider": "OpenAlex",
+    "identifier": "https://openalex.org/W3124257051",
+    "retrieved": "2026-12-27T16:30:23Z",
+    "query": "https://api.openalex.org/works?filter=title.search%3Aexport+promotion+firms%2Ctype%3Aarticle&per_page=12"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-d44b39392ed04aa18f64",
+  "title": "Export Promotion With Matchmaking and Grants: Evidence From Portuguese Firms",
+  "doi": "10.1111/twec.70101",
+  "authors": "Paulo Henrique Barbosa; João Amador; Esmeralda Arranhado",
+  "year": 2026,
+  "format": "journal-article",
+  "venue": "The World Economy",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1111/twec.70101",
+  "topic": "Trade & industry",
+  "source": "Crossref",
+  "external": "10.1111/twec.70101",
+  "retrieved": "2026-12-27T16:30:17Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.1111/twec.70101",
+    "retrieved": "2026-12-27T16:30:17Z",
+    "query": "https://api.crossref.org/works?query.title=export+promotion+firms&rows=12&filter=type%3Ajournal-article"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-058d47e2d2f4af0e8286",
+  "title": "Export promotion programs of Malaysian firms: an international marketing perspective",
+  "doi": "10.1016/s0148-2963(00)00223-x",
+  "authors": "Zafar U Ahmed; Osman Mohamed; James P Johnson; Leong Yee Meng",
+  "year": 2002,
+  "format": "journal-article",
+  "venue": "Journal of Business Research",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1016/s0148-2963(00)00223-x",
+  "topic": "Trade & industry",
+  "source": "Crossref",
+  "external": "10.1016/s0148-2963(00)00223-x",
+  "retrieved": "2026-12-27T16:30:17Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.1016/s0148-2963(00)00223-x",
+    "retrieved": "2026-12-27T16:30:17Z",
+    "query": "https://api.crossref.org/works?query.title=export+promotion+firms&rows=12&filter=type%3Ajournal-article"
+   },
+   {
+    "provider": "OpenAlex",
+    "identifier": "https://openalex.org/W2065896992",
+    "retrieved": "2026-12-27T16:30:23Z",
+    "query": "https://api.openalex.org/works?filter=title.search%3Aexport+promotion+firms%2Ctype%3Aarticle&per_page=12"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-515e892cf6ab6a9e93cd",
+  "title": "Impact of government export promotion programs on firms’ commitment, competitive positioning and export performance",
+  "doi": "10.1108/jbim-08-2025-0738",
+  "authors": "Ajay Kumar; Esubalew Melese Moges; Anil Kumar Kashyap",
+  "year": 2026,
+  "format": "journal-article",
+  "venue": "Journal of Business & Industrial Marketing",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1108/jbim-08-2025-0738",
+  "topic": "Trade & industry",
+  "source": "Crossref",
+  "external": "10.1108/jbim-08-2025-0738",
+  "retrieved": "2026-12-27T16:30:17Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.1108/jbim-08-2025-0738",
+    "retrieved": "2026-12-27T16:30:17Z",
+    "query": "https://api.crossref.org/works?query.title=export+promotion+firms&rows=12&filter=type%3Ajournal-article"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-023c767e507d3a211d1d",
+  "title": "Export Controls and Export Promotion",
+  "doi": "10.1111/j.1813-6982.1973.tb00345.x",
+  "authors": "JOZEF SWIDROWSKI",
+  "year": 1973,
+  "format": "journal-article",
+  "venue": "South African Journal of Economics",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1111/j.1813-6982.1973.tb00345.x",
+  "topic": "Trade & industry",
+  "source": "Crossref",
+  "external": "10.1111/j.1813-6982.1973.tb00345.x",
+  "retrieved": "2026-12-27T16:30:17Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.1111/j.1813-6982.1973.tb00345.x",
+    "retrieved": "2026-12-27T16:30:17Z",
+    "query": "https://api.crossref.org/works?query.title=export+promotion+firms&rows=12&filter=type%3Ajournal-article"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-4f410e559fbc1be0c5f5",
+  "title": "Export promotion programmes and export performance",
+  "doi": "10.1108/ribs-03-2017-0021",
+  "authors": "Daniel M. Quaye; Kwame Ntim Sekyere; George Acheampong",
+  "year": 2017,
+  "format": "journal-article",
+  "venue": "Review of International Business and Strategy",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1108/ribs-03-2017-0021",
+  "topic": "Trade & industry",
+  "source": "Crossref",
+  "external": "10.1108/ribs-03-2017-0021",
+  "retrieved": "2026-12-27T16:30:17Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.1108/ribs-03-2017-0021",
+    "retrieved": "2026-12-27T16:30:17Z",
+    "query": "https://api.crossref.org/works?query.title=export+promotion+firms&rows=12&filter=type%3Ajournal-article"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-ff3c521ad0bd95fc1b9f",
+  "title": "Export Promotion Via Official Export Insurance",
+  "doi": "10.1023/a:1008388511974",
+  "authors": "Filip Abraham; Gerda Dewit",
+  "year": 2000,
+  "format": "journal-article",
+  "venue": "Open Economies Review",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1023/a:1008388511974",
+  "topic": "Trade & industry",
+  "source": "Crossref",
+  "external": "10.1023/a:1008388511974",
+  "retrieved": "2026-12-27T16:30:17Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.1023/a:1008388511974",
+    "retrieved": "2026-12-27T16:30:17Z",
+    "query": "https://api.crossref.org/works?query.title=export+promotion+firms&rows=12&filter=type%3Ajournal-article"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-bca9bdc9cccee0ede8e8",
+  "title": "A Study for Improving Export Promotion for SMEs -with reference to export firms in the Daegu·Gyeongbuk province-",
+  "doi": "10.15798/kaici.10.2.200806.189",
+  "authors": "Yong-ki Koh; Bae Jung-Han",
+  "year": 2008,
+  "format": "journal-article",
+  "venue": "International Commerce and Information Review",
+  "access": "Unknown",
+  "url": "https://doi.org/10.15798/kaici.10.2.200806.189",
+  "topic": "Trade & industry",
+  "source": "Crossref",
+  "external": "10.15798/kaici.10.2.200806.189",
+  "retrieved": "2026-12-27T16:30:17Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.15798/kaici.10.2.200806.189",
+    "retrieved": "2026-12-27T16:30:17Z",
+    "query": "https://api.crossref.org/works?query.title=export+promotion+firms&rows=12&filter=type%3Ajournal-article"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-4c8512720fa7ccbe5c20",
+  "title": "Services export promotion and productivity: Evidence from China's ICT services firms",
+  "doi": "10.1111/asej.70025",
+  "authors": "Yan Zhang; Hongxu Yang; Yihong Tang; Christopher Findlay",
+  "year": 2026,
+  "format": "journal-article",
+  "venue": "Asian Economic Journal",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1111/asej.70025",
+  "topic": "Trade & industry",
+  "source": "Crossref",
+  "external": "10.1111/asej.70025",
+  "retrieved": "2026-12-27T16:30:17Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.1111/asej.70025",
+    "retrieved": "2026-12-27T16:30:17Z",
+    "query": "https://api.crossref.org/works?query.title=export+promotion+firms&rows=12&filter=type%3Ajournal-article"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-944b1f38d4e7bb43a897",
+  "title": "THE BORN GLOBAL FIRMS IN BRAZIL AND THE ROLE OF EXPORT- PROMOTION PROGRAMS",
+  "doi": "10.14210/alcance.v25n1(jan/abr).p003-019",
+  "authors": "Marcelo André Machado; Viviane Bischoff",
+  "year": 2018,
+  "format": "journal-article",
+  "venue": "Revista Alcance",
+  "access": "Unknown",
+  "url": "https://doi.org/10.14210/alcance.v25n1(jan/abr).p003-019",
+  "topic": "Trade & industry",
+  "source": "Crossref",
+  "external": "10.14210/alcance.v25n1(jan/abr).p003-019",
+  "retrieved": "2026-12-27T16:30:17Z",
+  "verification": "Unverified",
+  "rights": "Bibliographic facts only",
+  "provenance": [
+   {
+    "provider": "Crossref",
+    "identifier": "10.14210/alcance.v25n1(jan/abr).p003-019",
+    "retrieved": "2026-12-27T16:30:17Z",
+    "query": "https://api.crossref.org/works?query.title=export+promotion+firms&rows=12&filter=type%3Ajournal-article"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-616be438bc80e12b708c",
+  "title": "Mediated effects of export promotion programs on firm export performance",
+  "doi": "10.1108/13555850610658255",
+  "authors": "A.K. Shamsuddoha; Md. Yunus Ali",
+  "year": 2006,
+  "format": "article",
+  "venue": "Asia Pacific Journal of Marketing and Logistics",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1108/13555850610658255",
+  "topic": "Trade & industry",
+  "source": "OpenAlex",
+  "external": "https://openalex.org/W2028907325",
+  "retrieved": "2026-12-27T16:30:23Z",
+  "verification": "Unverified",
+  "rights": "CC0 metadata only",
+  "provenance": [
+   {
+    "provider": "OpenAlex",
+    "identifier": "https://openalex.org/W2028907325",
+    "retrieved": "2026-12-27T16:30:23Z",
+    "query": "https://api.openalex.org/works?filter=title.search%3Aexport+promotion+firms%2Ctype%3Aarticle&per_page=12"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-2513b7a7aaf5819ce3ab",
+  "title": "The Effect of Export Promotion on Firm-Level Performance",
+  "doi": "10.1257/pol.20150410",
+  "authors": "Jakob Roland Munch; Georg Schaur",
+  "year": 2018,
+  "format": "article",
+  "venue": "American Economic Journal: Economic Policy",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1257/pol.20150410",
+  "topic": "Trade & industry",
+  "source": "OpenAlex",
+  "external": "https://openalex.org/W2547628661",
+  "retrieved": "2026-12-27T16:30:23Z",
+  "verification": "Unverified",
+  "rights": "CC0 metadata only",
+  "provenance": [
+   {
+    "provider": "OpenAlex",
+    "identifier": "https://openalex.org/W2547628661",
+    "retrieved": "2026-12-27T16:30:23Z",
+    "query": "https://api.openalex.org/works?filter=title.search%3Aexport+promotion+firms%2Ctype%3Aarticle&per_page=12"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-ea4a57b63b1ab3ddfe83",
+  "title": "Export promotion and firm entry into and survival in export markets",
+  "doi": "10.1080/02255189.2016.1131671",
+  "authors": "Daniel Lederman; Marcelo Olarreaga; Lucas Zavala",
+  "year": 2016,
+  "format": "article",
+  "venue": "Canadian Journal of Development Studies/Revue canadienne d études du développement",
+  "access": "Open",
+  "url": "https://doi.org/10.1080/02255189.2016.1131671",
+  "topic": "Trade & industry",
+  "source": "OpenAlex",
+  "external": "https://openalex.org/W1952236819",
+  "retrieved": "2026-12-27T16:30:23Z",
+  "verification": "Unverified",
+  "rights": "CC0 metadata only",
+  "provenance": [
+   {
+    "provider": "OpenAlex",
+    "identifier": "https://openalex.org/W1952236819",
+    "retrieved": "2026-12-27T16:30:23Z",
+    "query": "https://api.openalex.org/works?filter=title.search%3Aexport+promotion+firms%2Ctype%3Aarticle&per_page=12"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-aebe0e3d27d4959753c0",
+  "title": "Is export promotion effective in developing countries? Firm-level evidence on the intensive and the extensive margins of exports",
+  "doi": "10.1016/j.jinteco.2008.05.002",
+  "authors": "Christian Volpe Martincus; Jerónimo Carballo",
+  "year": 2008,
+  "format": "article",
+  "venue": "Journal of International Economics",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1016/j.jinteco.2008.05.002",
+  "topic": "Trade & industry",
+  "source": "OpenAlex",
+  "external": "https://openalex.org/W2042669628",
+  "retrieved": "2026-12-27T16:30:23Z",
+  "verification": "Unverified",
+  "rights": "CC0 metadata only",
+  "provenance": [
+   {
+    "provider": "OpenAlex",
+    "identifier": "https://openalex.org/W2042669628",
+    "retrieved": "2026-12-27T16:30:23Z",
+    "query": "https://api.openalex.org/works?filter=title.search%3Aexport+promotion+firms%2Ctype%3Aarticle&per_page=12"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-a23f5f61a07a24722f82",
+  "title": "Are Exporting Firms Modifying Their Product, Pricing and Promotion Policies?",
+  "doi": "10.1108/eum0000000001527",
+  "authors": "Bruce Seifert; John B. Ford",
+  "year": 1989,
+  "format": "article",
+  "venue": "International Marketing Review",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1108/eum0000000001527",
+  "topic": "Trade & industry",
+  "source": "OpenAlex",
+  "external": "https://openalex.org/W1995081145",
+  "retrieved": "2026-12-27T16:30:23Z",
+  "verification": "Unverified",
+  "rights": "CC0 metadata only",
+  "provenance": [
+   {
+    "provider": "OpenAlex",
+    "identifier": "https://openalex.org/W1995081145",
+    "retrieved": "2026-12-27T16:30:23Z",
+    "query": "https://api.openalex.org/works?filter=title.search%3Aexport+promotion+firms%2Ctype%3Aarticle&per_page=12"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-e0fd59b87a4870ada2ca",
+  "title": "Impact of export promotion programs on firm competencies, strategies and performance: The case of Canadian high‐technology SMEs",
+  "doi": "10.1108/02651330410547153",
+  "authors": "June N. P. Francis; Colleen Collins‐Dodd",
+  "year": 2004,
+  "format": "article",
+  "venue": "International Marketing Review",
+  "access": "Open",
+  "url": "https://doi.org/10.1108/02651330410547153",
+  "topic": "Trade & industry",
+  "source": "OpenAlex",
+  "external": "https://openalex.org/W2081409143",
+  "retrieved": "2026-12-27T16:30:23Z",
+  "verification": "Unverified",
+  "rights": "CC0 metadata only",
+  "provenance": [
+   {
+    "provider": "OpenAlex",
+    "identifier": "https://openalex.org/W2081409143",
+    "retrieved": "2026-12-27T16:30:23Z",
+    "query": "https://api.openalex.org/works?filter=title.search%3Aexport+promotion+firms%2Ctype%3Aarticle&per_page=12"
+   }
+  ]
+ },
+ {
+  "kind": "Publication",
+  "id": "pub-8708d5a11cc1218a67b6",
+  "title": "State Export Promotion and Firm-level Employment",
+  "doi": "10.1177/1091142116682828",
+  "authors": "Andrew J. Cassey; Spencer Cohen",
+  "year": 2016,
+  "format": "article",
+  "venue": "Public Finance Review",
+  "access": "Unknown",
+  "url": "https://doi.org/10.1177/1091142116682828",
+  "topic": "Trade & industry",
+  "source": "OpenAlex",
+  "external": "https://openalex.org/W2674712043",
+  "retrieved": "2026-12-27T16:30:23Z",
+  "verification": "Unverified",
+  "rights": "CC0 metadata only",
+  "provenance": [
+   {
+    "provider": "OpenAlex",
+    "identifier": "https://openalex.org/W2674712043",
+    "retrieved": "2026-12-27T16:30:23Z",
+    "query": "https://api.openalex.org/works?filter=title.search%3Aexport+promotion+firms%2Ctype%3Aarticle&per_page=12"
+   }
+  ]
+ }
+]

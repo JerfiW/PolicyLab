@@ -1,0 +1,102 @@
+[
+  {
+    "input": {
+      "eligible": 12000,
+      "uptake": 75,
+      "amount": 120,
+      "months": 10,
+      "frequency": 1,
+      "overhead": 5,
+      "fixed": 60000
+    },
+    "budget": 12000000,
+    "expected": {
+      "participants": 9000,
+      "direct": 10800000,
+      "admin": 600000,
+      "cost": 11400000,
+      "remaining": 600000,
+      "ceiling": 126.34920634920636
+    }
+  },
+  {
+    "input": {
+      "eligible": 12000,
+      "uptake": 90,
+      "amount": 120,
+      "months": 10,
+      "frequency": 1,
+      "overhead": 5,
+      "fixed": 60000
+    },
+    "budget": 12000000,
+    "expected": {
+      "participants": 10800,
+      "direct": 12960000,
+      "admin": 708000,
+      "cost": 13668000,
+      "remaining": -1668000,
+      "ceiling": 105.29100529100529
+    }
+  },
+  {
+    "input": {
+      "eligible": 125,
+      "uptake": 50,
+      "amount": 8,
+      "months": 3,
+      "frequency": 2,
+      "overhead": 20,
+      "fixed": 90
+    },
+    "budget": 3690,
+    "expected": {
+      "participants": 62.5,
+      "direct": 3000,
+      "admin": 690,
+      "cost": 3690,
+      "remaining": 0,
+      "ceiling": 8
+    }
+  },
+  {
+    "input": {
+      "eligible": 0,
+      "uptake": 100,
+      "amount": 5,
+      "months": 12,
+      "frequency": 4,
+      "overhead": 1,
+      "fixed": 12
+    },
+    "budget": 90,
+    "expected": {
+      "participants": 0,
+      "direct": 0,
+      "admin": 12,
+      "cost": 12,
+      "remaining": 78,
+      "ceiling": null
+    }
+  },
+  {
+    "input": {
+      "eligible": 10,
+      "uptake": 10,
+      "amount": 0,
+      "months": 1,
+      "frequency": 1,
+      "overhead": 0,
+      "fixed": 10
+    },
+    "budget": 1,
+    "expected": {
+      "participants": 1,
+      "direct": 0,
+      "admin": 10,
+      "cost": 10,
+      "remaining": -9,
+      "ceiling": null
+    }
+  }
+]

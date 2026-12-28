@@ -1,0 +1,90 @@
+{
+  "version": "3.1",
+  "provider": "Crossref",
+  "question": "Which journal articles have titles related to each policy instrument?",
+  "filter": "type:journal-article,from-pub-date:1990-01-01,until-pub-date:2025-12-31",
+  "rows": 200,
+  "pages": 2,
+  "domains": [
+    [
+      "Governance and institutions",
+      "open contracting",
+      "electronic procurement",
+      "participatory budgeting",
+      "election monitoring",
+      "corruption audits"
+    ],
+    [
+      "Employment and labour markets",
+      "wage subsidies",
+      "vocational training",
+      "job search assistance",
+      "minimum wage",
+      "unemployment insurance"
+    ],
+    [
+      "Economics and fiscal policy",
+      "earned income tax credit",
+      "tax enforcement",
+      "income taxation",
+      "fiscal stimulus",
+      "property taxation"
+    ],
+    [
+      "Trade and industrial policy",
+      "trade facilitation",
+      "export promotion",
+      "industrial subsidies",
+      "import tariffs",
+      "special economic zones"
+    ],
+    [
+      "Social protection and poverty reduction",
+      "conditional cash transfers",
+      "unconditional cash transfers",
+      "food stamps",
+      "social pensions",
+      "public works programmes"
+    ],
+    [
+      "Education",
+      "remedial education",
+      "computer assisted learning",
+      "school meals",
+      "class size reduction",
+      "teacher incentives"
+    ],
+    [
+      "Housing and urban development",
+      "housing vouchers",
+      "social housing",
+      "rent control",
+      "slum upgrading",
+      "eviction prevention"
+    ],
+    [
+      "International development",
+      "microcredit",
+      "foreign aid",
+      "rural electrification",
+      "agricultural extension",
+      "community driven development"
+    ],
+    [
+      "Environment and climate policy",
+      "carbon tax",
+      "emissions trading",
+      "renewable energy subsidies",
+      "energy efficiency standards",
+      "payments for ecosystem services"
+    ],
+    [
+      "Public health and public services",
+      "health insurance expansion",
+      "vaccination campaigns",
+      "water chlorination",
+      "sanitation subsidies",
+      "smoking bans"
+    ]
+  ]
+}

@@ -1,0 +1,805 @@
+.bins i {
+  width: auto;
+  margin: 0;
+}
+.bins button {
+  min-height: 34px;
+}
+.bins small {
+  font-size: 11px;
+}
+.discovery button.primary:disabled {
+  color: var(--sub);
+  background: var(--soft);
+  opacity: 1;
+}
+.diagnostic > .dbar {
+  padding-block: 8px;
+}
+.field .netLabel {
+  font-size: 16px;
+}
+.discovery .resultRow i {
+  margin: 0;
+}
+.discovery .dhead .primary:disabled {
+  display: none;
+}
+.discoverList .noticeD {
+  padding: 7px 17px;
+  font-size: 12px;
+  background: var(--surface);
+}
+.world path[role="button"]:hover {
+  fill: #e69629;
+}
+.discovery,
+.diagWrap {
+  font-size: 14px;
+  line-height: 1.5;
+}
+.dhead,
+.dbar,
+.graphFoot,
+.graphCap,
+.resultRow,
+.resultTitle,
+.dlink,
+.topics button,
+.glance,
+.tabsD {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.dhead {
+  padding: 18px var(--pad);
+  border-bottom: 1px solid var(--line);
+  background: var(--bg);
+}
+.dhead h1 {
+  font-size: 24px;
+  letter-spacing: -0.8px;
+  margin: 0 0 2px;
+}
+.dhead p,
+.profile p,
+.diagnostic p,
+.noticeD {
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--sub);
+  margin: 0;
+}
+.dbar {
+  flex-wrap: wrap;
+}
+.dbar select,
+.dbar input[type="number"] {
+  width: auto;
+  max-width: 198px;
+  height: 36px;
+  background: var(--bg);
+  padding: 6px 10px;
+}
+.explorer,
+.networkBody,
+.diagWrap {
+  display: grid;
+  grid-template-columns: clamp(220px, 19vw, 288px) minmax(0, 1fr) clamp(
+      315px,
+      29vw,
+      458px
+    );
+  min-height: 0;
+  flex: 1;
+}
+.networkBody,
+.diagWrap {
+  grid-template-columns: minmax(0, 1fr) clamp(300px, 26vw, 420px);
+}
+.topics,
+.profile,
+.diagnostic,
+.windowed {
+  overflow: auto;
+  scrollbar-width: thin;
+  min-height: 0;
+}
+.topics {
+  padding: 12px 10px;
+  border-right: 1px solid var(--line);
+}
+.topics button {
+  justify-content: start;
+  padding: 10px 12px;
+  gap: 12px;
+  font-size: 13px;
+  line-height: 1.3;
+  text-align: left;
+  width: 100%;
+  margin-bottom: 3px;
+}
+.topics b {
+  margin-left: auto;
+  color: var(--sub);
+  font-size: 12px;
+}
+.topics svg,
+.resultRow svg,
+.dlink svg,
+.searchBox svg {
+  flex-shrink: 0;
+}
+.topics button[aria-pressed="true"],
+.bins button[aria-pressed="true"] {
+  background: var(--wash);
+  color: var(--accent);
+  font-weight: 700;
+}
+.topics h4,
+.profile h4 {
+  letter-spacing: 1.2px;
+  font-size: 11px;
+  color: var(--sub);
+  text-transform: uppercase;
+  margin: 21px 0 8px;
+}
+.topics h4 {
+  margin: 10px 12px 14px;
+}
+.discoverList {
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+}
+.discoverList > .dbar,
+.noticeD {
+  padding: 12px 20px;
+}
+.discoverList > .chips {
+  padding: 0 20px 6px;
+  flex-wrap: wrap;
+}
+.discoverList > .dbar:first-child {
+  padding-top: 20px;
+}
+.dbar .searchBox {
+  max-width: none;
+  min-width: 140px;
+  height: 38px;
+}
+.dbar .searchBox svg {
+  width: 17px;
+}
+.discoverList > .tabsD {
+  gap: 22px;
+  border-bottom: 1px solid var(--line);
+  padding-block: 0;
+  overflow: auto;
+  flex-wrap: nowrap;
+}
+.tabsD button {
+  padding: 9px 0 11px;
+  border-radius: 0;
+  border-bottom: 2px solid transparent;
+  font-size: 13px;
+  color: var(--sub);
+}
+.tabsD button[aria-pressed="true"] {
+  border-color: var(--accent);
+  color: var(--accent);
+  font-weight: 700;
+}
+.resultCount,
+.resultFoot {
+  font-size: 12px;
+  color: var(--sub);
+}
+.resultFoot {
+  border-top: 1px solid var(--line);
+}
+.resultCount select {
+  font-size: 12px;
+  height: 28px;
+  padding: 3px 7px;
+}
+.windowed {
+  overflow-anchor: none;
+  flex: 1;
+}
+.resultRow {
+  height: 84px;
+  margin-inline: 12px;
+  padding: 0 12px;
+  border-bottom: 1px solid var(--line);
+  gap: 14px;
+}
+.resultRow[data-current="true"] {
+  background: var(--wash);
+  box-shadow: inset 3px 0 var(--accent);
+  border-radius: 6px;
+  border-bottom-color: transparent;
+}
+.resultRow input {
+  width: 15px;
+  height: 15px;
+  margin: 0;
+  accent-color: var(--accent);
+}
+.resultTitle {
+  justify-content: flex-start;
+  flex: 1;
+  min-width: 0;
+  height: 90%;
+  text-align: left;
+  gap: 13px;
+}
+.resultTitle span,
+.dlink span {
+  min-width: 0;
+  flex: 1;
+}
+.resultTitle b {
+  color: var(--sub);
+  font-size: 12px;
+  font-weight: 550;
+  white-space: nowrap;
+}
+.resultTitle i {
+  display: grid;
+  place-items: center;
+  width: 37px;
+  height: 37px;
+  background: color-mix(in srgb, currentColor 10%, var(--bg));
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+.resultTitle i svg {
+  height: 20px;
+  width: 20px;
+}
+.resultTitle strong,
+.resultTitle small {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.resultTitle strong {
+  font-size: 15px;
+  letter-spacing: -0.22px;
+}
+.resultTitle small,
+.dlink small {
+  display: block;
+  margin-top: 4px;
+  color: var(--sub);
+  font-weight: 450;
+  font-size: 12px;
+}
+.profile {
+  padding: 24px clamp(16px, 1.7vw, 30px) 36px;
+  background: var(--bg);
+  border-left: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+.profile > small {
+  font-size: 12px;
+  color: var(--accent);
+  font-weight: 650;
+}
+.profile h2,
+.diagnostic h2 {
+  margin: 10px 0 12px;
+  font-size: 23px;
+  letter-spacing: -0.7px;
+  line-height: 1.2;
+}
+.profile .dbar {
+  margin: 15px 0;
+}
+.profile .textButton {
+  font-size: 13px;
+  padding: 5px 2px;
+}
+.profile a,
+.discovery a {
+  color: var(--accent);
+}
+.dlink {
+  width: 100%;
+  justify-content: space-between;
+  text-align: left;
+  line-height: 1.45;
+  font-size: 13px;
+  font-weight: 630;
+  border-radius: 0;
+  border-bottom: 1px solid var(--line);
+  padding: 12px 0;
+}
+.dlink svg {
+  color: var(--sub);
+  width: 15px;
+}
+.glance {
+  border-block: 1px solid var(--line);
+  justify-content: space-between;
+  padding: 14px 0;
+  margin: 20px 0 6px;
+  gap: 4px;
+}
+.glance span {
+  color: var(--sub);
+  font-size: 12px;
+  flex: 1;
+}
+.glance b {
+  display: block;
+  font-size: 23px;
+  color: var(--text);
+  font-weight: 620;
+}
+.app .returnList,
+.app .domainButton {
+  display: none;
+}
+.facetsD {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+.facetsD label {
+  margin: 0;
+}
+dialog:has(.compare) {
+  width: min(1100px, 94vw);
+  max-width: 94vw;
+}
+.compare {
+  overflow: auto;
+  max-height: 60vh;
+}
+.compare table {
+  border-collapse: collapse;
+  font-size: 13px;
+  line-height: 1.55;
+}
+.compare th,
+.compare td {
+  padding: 13px;
+  border: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+  min-width: 175px;
+}
+.compare th,
+.compare tr:first-child {
+  background: var(--wash);
+  position: sticky;
+  left: 0;
+  font-weight: 700;
+}
+.compare tr:first-child {
+  top: 0;
+  z-index: 2;
+}
+.discovery summary,
+.research dialog summary {
+  cursor: pointer;
+  padding: 8px 0;
+  color: var(--accent);
+}
+.netbar {
+  padding: 12px var(--pad);
+  border-bottom: 1px solid var(--line);
+}
+.netbar input[type="number"] {
+  width: 115px;
+}
+.netResults {
+  position: absolute;
+  top: 147px;
+  left: var(--pad);
+  background: var(--bg);
+  box-shadow: var(--shadow);
+  z-index: 3;
+  max-height: 45%;
+  width: min(440px, 90%);
+  overflow: auto;
+}
+.netResults button {
+  padding: 10px;
+  justify-content: start;
+  text-align: left;
+  width: 100%;
+}
+.field {
+  display: flex;
+  min-height: 0;
+  flex-direction: column;
+  background-image: radial-gradient(var(--line) 0.9px, transparent 1px);
+  background-size: 19px 19px;
+}
+.graphCap,
+.graphFoot {
+  padding: 14px 20px;
+  color: var(--sub);
+  font-size: 12px;
+  flex-wrap: wrap;
+}
+.graphCap b {
+  color: var(--text);
+}
+.graphCap button:first-of-type {
+  margin-left: auto;
+}
+.net {
+  width: 100%;
+  min-height: 0;
+  flex: 1;
+  touch-action: none;
+  user-select: none;
+  cursor: grab;
+}
+.net [role="button"],
+.world [role="button"] {
+  cursor: pointer;
+  outline: none;
+}
+.net g[role="button"]:is(:focus-visible, :hover) > :first-child,
+.world path:is(:focus-visible, :hover) {
+  stroke: #f7a31f;
+  stroke-width: 4px;
+}
+.netLabel {
+  fill: var(--text);
+  font-size: 14px;
+  font-weight: 650;
+  paint-order: stroke;
+  stroke: var(--surface);
+  stroke-width: 5px;
+}
+.graphFoot > div {
+  flex: 1;
+  display: flex;
+  gap: 8px 14px;
+  flex-wrap: wrap;
+}
+.graphFoot span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.graphFoot b {
+  display: inline-block;
+  border-radius: 50%;
+  width: 9px;
+  height: 9px;
+}
+.graphFoot button {
+  background: var(--bg);
+  border: 1px solid var(--line);
+  padding: 8px;
+}
+.diagnostic {
+  padding: 0 var(--pad) 24px;
+}
+.diagnostic h2 {
+  font-size: 19px;
+  gap: 8px;
+}
+.figureD {
+  border: 1px solid var(--line);
+  background: var(--bg);
+  padding: 18px;
+  border-radius: 10px;
+  margin: 14px 0 18px;
+}
+.figureD label {
+  color: var(--sub);
+  font-size: 12px;
+}
+.figureD label input[type="number"] {
+  width: 72px;
+}
+.world {
+  width: 100%;
+  display: block;
+  max-height: 370px;
+}
+.bins {
+  margin: 14px 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  column-gap: 18px;
+}
+.bins button {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr 44px 48px;
+  text-align: left;
+  padding: 6px;
+  gap: 10px;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+.bins i,
+.bins b,
+.timeD i {
+  height: 7px;
+  display: block;
+  background: var(--line);
+  border-radius: 4px;
+}
+.bins b,
+.timeD i {
+  background: var(--accent);
+}
+.bins small {
+  color: var(--sub);
+}
+.timeD {
+  display: flex;
+  overflow: auto;
+  align-items: end;
+  gap: 8px;
+  margin: 20px 0;
+}
+.timeD button {
+  flex-direction: column;
+  font-size: 12px;
+}
+.timeD i {
+  width: 24px;
+  border-radius: 4px 4px 0 0;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .profile {
+    animation: inspectIn 0.16s ease-out;
+  }
+  .net [role="button"] {
+    transition: opacity 0.18s;
+  }
+  .world path {
+    transition: fill 0.2s;
+  }
+}
+@keyframes inspectIn {
+  from {
+    opacity: 0.4;
+    transform: translateY(4px);
+  }
+}
+@media (max-width: 1120px) {
+  .app .domainButton {
+    display: flex;
+  }
+  .explorer {
+    grid-template-columns: minmax(0, 1fr) 325px;
+  }
+  .topics {
+    display: none;
+  }
+  .topics.opened {
+    display: block;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    background: var(--bg);
+    z-index: 4;
+    width: 282px;
+    box-shadow: var(--shadow);
+  }
+  .netbar select {
+    max-width: 155px;
+  }
+}
+@media (max-width: 840px) {
+  .dhead {
+    padding: 10px 12px;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .dhead > div:first-child {
+    width: 100%;
+  }
+  .dhead > .space {
+    display: none;
+  }
+  .dhead h1 {
+    font-size: 20px;
+  }
+  .dhead p {
+    font-size: 12px;
+  }
+  .dhead button,
+  .dbar button.btn,
+  .dbar button.primary {
+    font-size: 12px;
+    height: 32px;
+    padding-inline: 8px;
+  }
+  .dhead button svg {
+    display: none;
+  }
+  .explorer {
+    display: flex;
+    flex-direction: column;
+  }
+  .discoverList {
+    flex: 1;
+    min-height: 350px;
+  }
+  .explorer > .profile {
+    display: none;
+  }
+  .explorer > .profile.revealed {
+    display: block;
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+  }
+  .app .returnList {
+    display: flex;
+    margin: 0 0 15px;
+  }
+  .networkBody,
+  .diagWrap {
+    display: block;
+    overflow: auto;
+    flex: none;
+  }
+  .field {
+    height: 68dvh;
+    min-height: 450px;
+  }
+  .netbar {
+    gap: 5px;
+    padding: 8px;
+  }
+  .netbar select,
+  .netbar input[type="number"] {
+    font-size: 12px;
+    max-width: 32%;
+    flex: 1;
+    height: 32px;
+    padding-inline: 6px;
+    min-width: 74px;
+  }
+  .netbar .searchBox {
+    flex-basis: 100%;
+    height: 32px;
+  }
+  .netResults {
+    top: 128px;
+  }
+  .discoverList > .dbar,
+  .discoverList > .dbar:first-child {
+    padding: 9px;
+    gap: 6px;
+  }
+  .discoverList > .tabsD {
+    padding-block: 0;
+    justify-content: space-around;
+  }
+  .dbar input,
+  .tabsD button {
+    font-size: 12px;
+  }
+  .resultRow {
+    padding: 0 7px;
+    gap: 8px;
+    margin: 0 5px;
+  }
+  .resultTitle {
+    gap: 7px;
+  }
+  .resultTitle i {
+    width: 29px;
+    height: 29px;
+  }
+  .graphCap,
+  .graphFoot {
+    padding: 7px;
+    gap: 5px;
+    font-size: 11px;
+  }
+  .graphCap span {
+    display: none;
+  }
+  .graphFoot > div {
+    gap: 4px 8px;
+  }
+  .profile {
+    border-top: 1px solid var(--line);
+  }
+  .diagWrap .diagnostic {
+    overflow: visible;
+  }
+  .diagWrap .diagnostic .dbar {
+    gap: 5px;
+  }
+  .diagWrap .diagnostic h2 {
+    width: 100%;
+  }
+  .figureD {
+    padding: 8px;
+  }
+  .bins button {
+    gap: 5px;
+  }
+}
+@media (max-width: 600px) {
+  .dbar .searchBox {
+    min-width: 95px;
+    padding: 0 6px;
+  }
+  .dbar .searchBox input {
+    padding-inline: 3px;
+  }
+  .resultTitle strong {
+    font-size: 13px;
+  }
+  .resultTitle > svg {
+    display: none;
+  }
+  .dhead button,
+  .diagnostic > .dbar button.primary {
+    font-size: 11px;
+    padding: 0 6px;
+  }
+  .netbar select {
+    max-width: 48%;
+    flex-basis: 28%;
+  }
+  .netResults {
+    top: 160px;
+  }
+  .field .netLabel {
+    font-size: 21px;
+  }
+  .graphInspector {
+    position: relative;
+  }
+  .networkBody .field {
+    height: clamp(390px, 52dvh, 580px);
+    min-height: 390px;
+  }
+  .graphFoot > div {
+    flex-basis: 60%;
+    gap: 4px;
+  }
+  .discoverList .resultTitle > span > strong {
+    white-space: normal;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+  }
+  .netbar .searchBox input {
+    font-size: 13px;
+  }
+  .graphFoot > div {
+    flex-basis: 100%;
+  }
+  .diagnostic > .dbar select {
+    max-width: 43%;
+    font-size: 12px;
+  }
+  .facetsD {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-height: 650px) {
+  .explorer,
+  .networkBody,
+  .diagWrap {
+    flex: none;
+    min-height: 520px;
+  }
+  .discovery .dhead {
+    padding-block: 10px;
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "NY.GDP.MKTP.KD.ZG": [
+    "GDP growth (annual %)",
+    "GDP (annual % growth)"
+  ],
+  "NY.GDP.PCAP.KD.ZG": [
+    "GDP per capita growth (annual %)",
+    "GDP per capita (annual % growth)"
+  ],
+  "NE.CON.PRVT.PC.KD": [
+    "Households and NPISHs Final consumption expenditure per capita (constant 2015 US$)",
+    "Households and NPISHs final consumption expenditure per capita (constant 2015 US$)"
+  ],
+  "NV.IND.TOTL.ZS": [
+    "Industry (including construction), value added (% of GDP)",
+    "Industry, including construction, value added (% of GDP)"
+  ],
+  "NV.IND.TOTL.KD.ZG": [
+    "Industry (including construction), value added (annual % growth)",
+    "Industry, including construction, value added (annual % growth)"
+  ],
+  "FP.CPI.TOTL.ZG": [
+    "Inflation, consumer prices (annual %)",
+    "Inflation, consumer prices (annual % growth)"
+  ],
+  "NY.GDP.DEFL.KD.ZG": [
+    "Inflation, GDP deflator (annual %)",
+    "Inflation, GDP deflator (annual % growth)"
+  ],
+  "EN.GHG.ALL.PC.CE.AR5": [
+    "Total greenhouse gas emissions excluding LULUCF per capita (t CO2e/capita)",
+    "Total greenhouse gas emissions per capita excluding LULUCF (t CO2e/capita)"
+  ],
+  "FI.RES.TOTL.CD": [
+    "Total reserves (includes gold, current US$)",
+    "Total reserves, including gold (current US$)"
+  ]
+}

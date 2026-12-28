@@ -1,0 +1,236 @@
+[
+  {
+    "kind": "Publication",
+    "id": "pub-3f0d9aeb6dcc2d0f5fca",
+    "title": "The Effects of Exposure to Better Neighborhoods on Children: New Evidence from the Moving to Opportunity Experiment",
+    "doi": "10.1257/aer.20150572",
+    "authors": "Raj Chetty; Nathaniel Hendren; Lawrence F. Katz",
+    "year": 2016,
+    "format": "journal-article",
+    "venue": "American Economic Review",
+    "access": "Unknown",
+    "url": "https://doi.org/10.1257/aer.20150572",
+    "topic": "Housing & urban policy",
+    "source": "Crossref",
+    "external": "10.1257/aer.20150572",
+    "retrieved": "2026-12-27T16:28:37Z",
+    "verification": "Unverified",
+    "rights": "Bibliographic facts only",
+    "provenance": [
+      {
+        "provider": "Crossref",
+        "identifier": "10.1257/aer.20150572",
+        "retrieved": "2026-12-27T16:28:37Z",
+        "query": "https://api.crossref.org/works/10.1257/aer.20150572"
+      }
+    ]
+  },
+  {
+    "kind": "Publication",
+    "id": "pub-83074c76cb58cd258ca4",
+    "title": "Remedying Education: Evidence from Two Randomized Experiments in India",
+    "doi": "10.3386/w11904",
+    "authors": "Abhijit Banerjee; Shawn Cole; Esther Duflo; Leigh Linden",
+    "year": 2005,
+    "format": "report",
+    "venue": "National Bureau of Economic Research",
+    "access": "Unknown",
+    "url": "https://doi.org/10.3386/w11904",
+    "topic": "Education",
+    "source": "Crossref",
+    "external": "10.3386/w11904",
+    "retrieved": "2026-12-27T16:30:02Z",
+    "verification": "Unverified",
+    "rights": "Bibliographic facts only",
+    "provenance": [
+      {
+        "provider": "Crossref",
+        "identifier": "10.3386/w11904",
+        "retrieved": "2026-12-27T16:30:02Z",
+        "query": "https://api.crossref.org/works/10.3386/w11904"
+      }
+    ]
+  },
+  {
+    "kind": "Publication",
+    "id": "pub-f296e1faf794f4b964ea",
+    "title": "Training Disadvantaged Youth in Latin America: Evidence from a Randomized Trial",
+    "doi": "10.3386/w13931",
+    "authors": "Orazio Attanasio; Adriana Kugler; Costas Meghir",
+    "year": 2008,
+    "format": "report",
+    "venue": "National Bureau of Economic Research",
+    "access": "Unknown",
+    "url": "https://doi.org/10.3386/w13931",
+    "topic": "Employment & development",
+    "source": "Crossref",
+    "external": "10.3386/w13931",
+    "retrieved": "2026-12-27T16:29:02Z",
+    "verification": "Unverified",
+    "rights": "Bibliographic facts only",
+    "provenance": [
+      {
+        "provider": "Crossref",
+        "identifier": "10.3386/w13931",
+        "retrieved": "2026-12-27T16:29:02Z",
+        "query": "https://api.crossref.org/works/10.3386/w13931"
+      }
+    ]
+  },
+  {
+    "kind": "Publication",
+    "id": "pub-53ca7398417f9f1dcc46",
+    "title": "The Effects of Housing Assistance on Labor Supply: Evidence from a Voucher Lottery",
+    "doi": "10.3386/w14570",
+    "authors": "Brian Jacob; Jens Ludwig",
+    "year": 2008,
+    "format": "report",
+    "venue": "National Bureau of Economic Research",
+    "access": "Unknown",
+    "url": "https://doi.org/10.3386/w14570",
+    "topic": "Housing & urban policy",
+    "source": "Crossref",
+    "external": "10.3386/w14570",
+    "retrieved": "2026-12-27T16:28:33Z",
+    "verification": "Unverified",
+    "rights": "Bibliographic facts only",
+    "provenance": [
+      {
+        "provider": "Crossref",
+        "identifier": "10.3386/w14570",
+        "retrieved": "2026-12-27T16:28:33Z",
+        "query": "https://api.crossref.org/works/10.3386/w14570"
+      }
+    ]
+  },
+  {
+    "kind": "Publication",
+    "id": "pub-bd089a55c66af417c284",
+    "title": "Can Electronic Procurement Improve Infrastructure Provision? Evidence From Public Works in India and Indonesia",
+    "doi": "10.3386/w20344",
+    "authors": "Sean Lewis-Faupel; Yusuf Neggers; Benjamin Olken; Rohini Pande",
+    "year": 2014,
+    "format": "report",
+    "venue": "National Bureau of Economic Research",
+    "access": "Unknown",
+    "url": "https://doi.org/10.3386/w20344",
+    "topic": "Governance & institutions",
+    "source": "Crossref",
+    "external": "10.3386/w20344",
+    "retrieved": "2026-12-27T16:29:19Z",
+    "verification": "Unverified",
+    "rights": "Bibliographic facts only",
+    "provenance": [
+      {
+        "provider": "Crossref",
+        "identifier": "10.3386/w20344",
+        "retrieved": "2026-12-27T16:29:19Z",
+        "query": "https://api.crossref.org/works/10.3386/w20344"
+      }
+    ]
+  },
+  {
+    "kind": "Publication",
+    "id": "pub-91e760a0eb7cdd502e6d",
+    "title": "Exporting and Firm Performance: Evidence from a Randomized Trial",
+    "doi": "10.3386/w20690",
+    "authors": "David Atkin; Amit Khandelwal; Adam Osman",
+    "year": 2014,
+    "format": "report",
+    "venue": "National Bureau of Economic Research",
+    "access": "Unknown",
+    "url": "https://doi.org/10.3386/w20690",
+    "topic": "Trade & industry",
+    "source": "Crossref",
+    "external": "10.3386/w20690",
+    "retrieved": "2026-12-27T16:30:15Z",
+    "verification": "Unverified",
+    "rights": "Bibliographic facts only",
+    "provenance": [
+      {
+        "provider": "Crossref",
+        "identifier": "10.3386/w20690",
+        "retrieved": "2026-12-27T16:30:15Z",
+        "query": "https://api.crossref.org/works/10.3386/w20690"
+      }
+    ]
+  },
+  {
+    "kind": "Publication",
+    "id": "pub-daf7f9994cb301981ea9",
+    "title": "The Effects of Exposure to Better Neighborhoods on Children: New Evidence from the Moving to Opportunity Experiment",
+    "doi": "10.3386/w21156",
+    "authors": "Raj Chetty; Nathaniel Hendren; Lawrence Katz",
+    "year": 2015,
+    "format": "report",
+    "venue": "National Bureau of Economic Research",
+    "access": "Unknown",
+    "url": "https://doi.org/10.3386/w21156",
+    "topic": "Housing & urban policy",
+    "source": "Crossref",
+    "external": "10.3386/w21156",
+    "retrieved": "2026-12-27T16:28:35Z",
+    "verification": "Unverified",
+    "rights": "Bibliographic facts only",
+    "provenance": [
+      {
+        "provider": "Crossref",
+        "identifier": "10.3386/w21156",
+        "retrieved": "2026-12-27T16:28:35Z",
+        "query": "https://api.crossref.org/works/10.3386/w21156"
+      }
+    ]
+  },
+  {
+    "kind": "Publication",
+    "id": "pub-a625d83741cd6438c434",
+    "title": "General Equilibrium Effects of Cash Transfers: Experimental Evidence from Kenya",
+    "doi": "10.3386/w26600",
+    "authors": "Dennis Egger; Johannes Haushofer; Edward Miguel; Paul Niehaus; Michael Walker",
+    "year": 2019,
+    "format": "report",
+    "venue": "National Bureau of Economic Research",
+    "access": "Unknown",
+    "url": "https://doi.org/10.3386/w26600",
+    "topic": "Social protection",
+    "source": "Crossref",
+    "external": "10.3386/w26600",
+    "retrieved": "2026-12-27T16:29:38Z",
+    "verification": "Unverified",
+    "rights": "Bibliographic facts only",
+    "provenance": [
+      {
+        "provider": "Crossref",
+        "identifier": "10.3386/w26600",
+        "retrieved": "2026-12-27T16:29:38Z",
+        "query": "https://api.crossref.org/works/10.3386/w26600"
+      }
+    ]
+  },
+  {
+    "kind": "Publication",
+    "id": "pub-614d950bf88e7706b227",
+    "title": "Technical and Vocational Education and Training (TVET) Interventions to Improve the Employability and Employment of Young People in Low- and Middle-Income Countries: A Systematic Review",
+    "doi": "10.4073/csr.2013.9",
+    "authors": "Janice Tripney; Jorge Hombrados; Mark Newman; Kimberly Hovish; Chris Brown; Katarzyna Steinka-Fry; Eric Wilkey",
+    "year": 2013,
+    "format": "journal-article",
+    "venue": "Campbell Systematic Reviews: Better Evidence for a Better World",
+    "access": "Unknown",
+    "url": "https://doi.org/10.4073/csr.2013.9",
+    "topic": "Employment & development",
+    "source": "Crossref",
+    "external": "10.4073/csr.2013.9",
+    "retrieved": "2026-12-27T16:29:04Z",
+    "verification": "Unverified",
+    "rights": "Bibliographic facts only",
+    "provenance": [
+      {
+        "provider": "Crossref",
+        "identifier": "10.4073/csr.2013.9",
+        "retrieved": "2026-12-27T16:29:04Z",
+        "query": "https://api.crossref.org/works/10.4073/csr.2013.9"
+      }
+    ]
+  }
+]

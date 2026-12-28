@@ -1,0 +1,8 @@
+public/catalogue/*.json text eol=lf
+src/evidence/seeds.json text eol=lf
+*.png binary
+*.json.gz binary
+src/evidence/anchors.json text eol=lf
+src/evidence/relations.json text eol=lf
+public/observatory/*.gz binary
+public/observatory/manifest.json text eol=lf

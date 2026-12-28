@@ -1,0 +1,888 @@
+.app .obs {
+  padding: 18px clamp(12px, 2vw, 36px) 60px;
+  display: block;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+.obs h1 {
+  font-size: clamp(20px, 1.9vw, 30px);
+  line-height: 1.15;
+  letter-spacing: -0.045em;
+  margin: 6px 0 12px;
+  overflow-wrap: anywhere;
+}
+.obs p {
+  color: var(--sub);
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.oRow {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  flex-wrap: wrap;
+}
+.oTop {
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+.oTop strong {
+  font-size: 20px;
+  letter-spacing: -0.04em;
+}
+.oGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 2.15fr) minmax(320px, 1fr);
+  gap: 14px;
+  align-items: start;
+}
+.oPanel {
+  background: var(--bg);
+  border: 1px solid var(--line);
+  padding: clamp(12px, 1.35vw, 22px);
+  border-radius: 12px;
+  min-width: 0;
+  box-shadow: var(--shadow);
+}
+.obs small {
+  font-size: 11px;
+  letter-spacing: 0.085em;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-weight: 750;
+  display: block;
+  margin-bottom: 7px;
+}
+.oYear {
+  font-size: 34px;
+  letter-spacing: -0.06em;
+  color: var(--accent);
+  margin-left: auto;
+}
+.obs select,
+.obs input,
+.obs textarea {
+  width: 100%;
+  max-width: 100%;
+  background: var(--bg);
+  accent-color: var(--accent);
+  padding: 7px 9px;
+  border-radius: 6px;
+  border: 1px solid var(--line);
+  height: auto;
+  min-width: 0;
+  font-size: 13px;
+}
+.obs select {
+  height: 36px;
+}
+.obs input[type="range"] {
+  flex: 1;
+  min-width: 80px;
+  padding: 0;
+}
+.night .obs .geo {
+  background: #43576d;
+}
+.night .obs .keyStrip {
+  color: white;
+}
+.night .obs .geo .earth path[fill="var(--line)"] {
+  fill: #77889a;
+}
+.geo {
+  background: color-mix(in srgb, var(--surface), #249dc8 5%);
+  border-radius: 9px;
+  position: relative;
+  overflow: hidden;
+}
+.earth,
+.historyPlot {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.earth path:hover {
+  stroke: #f19639;
+  stroke-width: 1.35;
+}
+.keyStrip {
+  display: flex;
+  padding: 8px 14px 14px;
+  gap: 3px;
+  color: var(--sub);
+  font-size: 11px;
+  flex-wrap: wrap;
+}
+.keyStrip div {
+  flex: 1;
+  min-width: 50px;
+  text-align: center;
+}
+.keyStrip i {
+  display: block;
+  height: 9px;
+  margin-bottom: 5px;
+  border-radius: 2px;
+}
+.oMapTools {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+}
+.oMapTools button {
+  width: 28px;
+  height: 28px;
+  background: var(--bg);
+  font-size: 20px;
+  margin: 2px;
+  box-shadow: var(--shadow);
+}
+.mapTip {
+  position: absolute;
+  bottom: 65px;
+  left: 10px;
+  max-width: 90%;
+  background: var(--text);
+  color: var(--bg);
+  border-radius: 6px;
+  padding: 6px 10px;
+  pointer-events: none;
+}
+.obs details {
+  border-top: 1px solid var(--line);
+  margin-top: 16px;
+  padding-top: 12px;
+  overflow-wrap: anywhere;
+}
+.obs summary {
+  font-weight: 650;
+  cursor: pointer;
+}
+.obs a {
+  color: var(--accent);
+}
+.historyPlot {
+  font-size: 16px;
+  fill: var(--sub);
+  margin-top: 10px;
+}
+.historyPlot circle {
+  cursor: pointer;
+}
+@media (max-width: 960px) {
+  .oGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.oNav,
+.oTools,
+.oTop strong,
+.oTime,
+.oDim,
+.oNotice {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.oNav {
+  gap: 3px;
+  overflow: auto;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 15px;
+  scrollbar-width: thin;
+}
+.oNav button {
+  padding: 10px 13px;
+  white-space: nowrap;
+  color: var(--sub);
+  border-bottom: 2px solid transparent;
+  border-radius: 6px 6px 0 0;
+}
+.oNav button[aria-current] {
+  background: var(--wash);
+  color: var(--accent);
+  border-color: var(--accent);
+}
+.obs .oNav button svg {
+  width: 16px;
+}
+.oTop strong svg {
+  color: var(--accent);
+}
+.oTop span,
+.oMethod {
+  color: var(--sub);
+  font-size: 12px;
+}
+.oTools {
+  align-items: end;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+  gap: 12px;
+}
+.obs label {
+  display: block;
+  min-width: 0;
+  max-width: 100%;
+  font-weight: 600;
+  font-size: 12px;
+  color: var(--sub);
+  margin: 8px 0;
+}
+.obs label select,
+.obs label textarea {
+  margin-top: 5px;
+  color: var(--text);
+}
+.obs input[type="checkbox"] {
+  width: 15px;
+  height: 15px;
+  vertical-align: middle;
+}
+.obs textarea {
+  min-height: 75px;
+  resize: vertical;
+}
+.obs .oTools label {
+  margin: 0;
+}
+.oTools select {
+  max-width: 185px;
+  display: block;
+}
+.obs .keyStrip i {
+  width: 100%;
+  margin: 0 0 5px;
+}
+.obs .histogram i,
+.obs .oBar i {
+  margin: 0;
+}
+.obs .oPanel p {
+  margin: 9px 0;
+}
+.obs .oPanel label select {
+  display: block;
+}
+.obs .oPanel .oRow label {
+  min-width: 92px;
+}
+.obs .oPanel table th {
+  white-space: normal;
+}
+.obs .oPanel .historyPlot {
+  max-height: 310px;
+}
+.obs .oPanel .obsBubbles {
+  display: block;
+  max-height: 485px;
+}
+.obs .oMapTools {
+  z-index: 1;
+}
+.obs .oMethod {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: baseline;
+}
+.obs .oMethod details {
+  display: inline-block;
+}
+.obs .oPanel .oDim span {
+  min-width: 0;
+}
+.obs .oPanel summary {
+  line-height: 1.45;
+}
+.obs .oPanel td:first-child {
+  max-width: 350px;
+}
+.obs .oPanel .peers td:first-child {
+  min-width: 35px;
+}
+.obs .oPanel .oRow .btn {
+  white-space: normal;
+  height: auto;
+  min-height: 36px;
+}
+.obs .oPanel .jump {
+  margin: 0;
+}
+.obs .oGrid .oPanel .oMethod p {
+  font-size: 13px;
+}
+.obs .oPanel .oRow p {
+  margin: 7px 0;
+}
+
+.oTools .btn,
+.obs .oTime button {
+  background: var(--bg);
+  height: 36px;
+}
+.oTime {
+  min-width: 160px;
+  flex: 1;
+  max-width: 460px;
+}
+.oTime button {
+  width: 36px;
+  color: var(--accent);
+  border: 1px solid var(--line);
+}
+.obs hr {
+  border: 0;
+  border-top: 1px solid var(--line);
+  margin: 15px 0;
+}
+.obs h2 {
+  font-size: 18px;
+  letter-spacing: -0.035em;
+  margin: 8px 0;
+  line-height: 1.2;
+}
+.obs .jump,
+.obs .pick,
+.obs td button {
+  display: block;
+  text-align: left;
+  height: auto;
+  white-space: normal;
+  line-height: 1.45;
+  color: var(--accent);
+}
+.obs .jump {
+  padding: 6px 0;
+}
+.obs .pick {
+  border-bottom: 1px solid var(--line);
+  width: 100%;
+  padding: 10px 8px;
+  color: var(--text);
+}
+.obs .pick span {
+  display: block;
+  color: var(--sub);
+  font-size: 12px;
+}
+.app .obs .picker {
+  padding: 0;
+}
+.obs .picker select {
+  margin: 9px 0;
+}
+.obs .picker input {
+  position: sticky;
+  top: 0;
+}
+.oPanel + .oPanel {
+  margin-top: 14px;
+}
+.oPanel {
+  overflow-wrap: anywhere;
+}
+.scrollTable {
+  overflow: auto;
+  max-height: 540px;
+  margin: 12px 0;
+}
+.obs table {
+  font-size: 13px;
+  text-align: right;
+  width: 100%;
+  border-spacing: 0;
+}
+.obs th,
+.obs td {
+  padding: 11px 10px;
+  border-bottom: 1px solid var(--line);
+  min-width: 86px;
+  overflow-wrap: normal;
+}
+.obs th {
+  background: var(--surface);
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  color: var(--sub);
+  font-size: 12px;
+}
+.obs td:first-child,
+.obs th:first-child {
+  text-align: left;
+  min-width: 160px;
+}
+.obs td details,
+.oMethod details {
+  padding-top: 2px;
+  margin-top: 4px;
+  font-size: 11px;
+  border: 0;
+}
+.obs tr:hover,
+.obs .here {
+  background: var(--wash);
+}
+.oDim {
+  border-bottom: 1px solid var(--line);
+  padding: 9px 0;
+  justify-content: space-between;
+}
+.obs .oDim input {
+  max-width: 65px;
+  margin-left: auto;
+}
+.obs .oDim button {
+  min-width: 24px;
+  height: 30px;
+}
+.oMethod {
+  padding: 7px 0;
+}
+.obs .alert,
+.oNotice {
+  background: var(--wash);
+  padding: 10px;
+  border-radius: 8px;
+  color: var(--text);
+}
+.oNotice {
+  position: sticky;
+  top: 0;
+  z-index: 3;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  border: 1px solid var(--accent);
+}
+.oBar {
+  display: grid;
+  grid-template-columns: 38px 1fr 95px;
+  gap: 10px;
+  align-items: center;
+  font-weight: 600;
+  text-align: right;
+  padding: 4px 0;
+}
+.oBar div {
+  height: 15px;
+  position: relative;
+  background: var(--soft);
+}
+.oBar i {
+  position: absolute;
+  height: 100%;
+  border-radius: 3px;
+}
+.histogram {
+  display: flex;
+  align-items: end;
+  height: 100px;
+  gap: 2px;
+}
+.histogram i {
+  background: var(--accent);
+  flex: 1;
+}
+.parallel,
+.obsBubbles {
+  width: 100%;
+  fill: var(--sub);
+  font-size: 13px;
+}
+.obsBubbles circle {
+  cursor: pointer;
+}
+.obsBubbles circle:hover {
+  fill: orange;
+  stroke-width: 2;
+}
+.distance {
+  background: var(--accent);
+  height: 4px;
+  border-radius: 2px;
+  margin-bottom: 4px;
+}
+.obs .peers td:first-child,
+.obs .peers th:first-child {
+  min-width: 32px;
+}
+.obs .peers {
+  max-height: 315px;
+}
+.obs .peers td:nth-child(3) {
+  width: 32%;
+}
+.obs .peers td:nth-child(2) {
+  text-align: left;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .earth path {
+    transition: fill 0.25s;
+  }
+  .obsBubbles circle {
+    transition:
+      cx 0.32s,
+      cy 0.32s,
+      r 0.32s;
+  }
+}
+@media (max-width: 1100px) {
+  .oNav button {
+    padding-inline: 8px;
+  }
+  .oTools select {
+    max-width: 152px;
+  }
+  .oNav button svg {
+    display: none;
+  }
+}
+@media (max-width: 720px) {
+  .app .obs {
+    padding: 10px 10px 50px;
+  }
+  .oNav {
+    flex-wrap: wrap;
+    gap: 0;
+    margin-bottom: 8px;
+  }
+  .oNav button {
+    font-size: 12px;
+    padding: 7px 8px;
+  }
+  .obs .oTop {
+    margin-bottom: 5px;
+  }
+  .obs .oTop strong {
+    font-size: 18px;
+  }
+  .oTop span {
+    font-size: 11px;
+  }
+  .oTools {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 6px;
+    margin-bottom: 9px;
+  }
+  .oTools select,
+  .oTools .btn {
+    max-width: 100%;
+    font-size: 12px;
+    height: 33px;
+    padding: 5px;
+  }
+  .oTime {
+    min-width: 0;
+  }
+  .oYear {
+    font-size: 24px;
+  }
+  .obs .oGrid {
+    display: block;
+  }
+  .oGrid > div + div {
+    margin-top: 12px;
+  }
+  .keyStrip {
+    gap: 2px;
+    padding: 6px;
+    font-size: 10px;
+  }
+  .keyStrip div {
+    min-width: 23%;
+    padding-bottom: 5px;
+  }
+  .keyStrip {
+    row-gap: 5px;
+  }
+  .oMapTools button {
+    height: 22px;
+    width: 22px;
+  }
+  .oTools input[type="range"] {
+    min-width: 40px;
+  }
+  .obs .textButton {
+    font-size: 12px;
+  }
+  .obs .oPanel {
+    padding: 11px;
+  }
+  .obs .oRow {
+    gap: 6px;
+  }
+  .obs .btn,
+  .obs .primary {
+    padding-inline: 8px;
+  }
+  .obs .oTop .oRow {
+    justify-content: space-between;
+    width: 100%;
+  }
+  .obs .oTop .btn {
+    height: 30px;
+    font-size: 11px;
+  }
+  .oPanel h1 {
+    font-size: 20px;
+  }
+  .obs th,
+  .obs td {
+    padding: 8px 6px;
+  }
+}
+.app .obs {
+  padding-top: 0;
+  padding-inline: 0;
+  background: var(--bg);
+}
+.obs .oTop {
+  padding: 16px 2.1vw;
+  margin: 0;
+}
+.obs .oTop strong {
+  font-size: clamp(20px, 2vw, 30px);
+  letter-spacing: -0.05em;
+}
+.obs .oTop strong svg {
+  display: none;
+}
+.obs .oNav {
+  margin: 0;
+  padding: 0 2vw;
+}
+.obs .oNav button {
+  font-weight: 650;
+  border-radius: 5px 5px 0 0;
+}
+.obs .oNav button[aria-current] {
+  background: var(--text);
+  color: var(--bg);
+  border-color: var(--signal);
+}
+.obs .oTools {
+  background: var(--surface);
+  padding: 12px 2vw 16px;
+  border-bottom: 1px solid var(--line);
+  margin: 0;
+}
+.obs .oGrid {
+  gap: 0;
+}
+.obs .oPanel {
+  box-shadow: none;
+  border-radius: 0;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  padding: clamp(16px, 2vw, 32px);
+}
+.obs .oGrid > div:nth-child(2) {
+  border-left: 1px solid var(--line);
+}
+.obs .oGrid > div:nth-child(2):is(.oPanel, div),
+.obs .oGrid > div:nth-child(2) .oPanel {
+  background: var(--surface);
+}
+.obs .oPanel + .oPanel {
+  margin: 0;
+}
+.obs .oPanel small {
+  font-size: 12px;
+  text-transform: none;
+  letter-spacing: 0.005em;
+  color: var(--sub);
+}
+.obs .oPanel h1 {
+  font-size: clamp(23px, 2.15vw, 35px);
+}
+.obs .oYear {
+  font-weight: 650;
+  font-size: clamp(28px, 2.75vw, 44px);
+  color: var(--text);
+  font-variant-numeric: tabular-nums;
+}
+.app .obs .geo {
+  background: #e5e9eb;
+  border-radius: 3px;
+}
+.app.night .obs .geo {
+  background: #404041;
+}
+.obs .geo .earth {
+  --line: #a5acb0;
+}
+.obs .keyStrip {
+  padding-block: 6px;
+}
+.obs .oTime {
+  min-width: 225px;
+}
+.obs .oTime button {
+  color: var(--text);
+  font-size: 17px;
+  flex: none;
+}
+.obs .oTime button[aria-label*="time"] {
+  background: var(--signal);
+  color: black;
+  border: none;
+}
+.obs .oTime button:hover {
+  box-shadow: inset 0 0 0 2px var(--text);
+}
+.placeTitle,
+.compareNow,
+.pairRibbon,
+.baselinePair {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 15px;
+}
+.placeTitle b {
+  padding: 8px;
+  color: black;
+  background: var(--signal);
+  border-radius: 4px;
+  letter-spacing: 0.05em;
+}
+.obs .placeTitle :is(h1, h2) {
+  font-size: 26px;
+  letter-spacing: -0.04em;
+  margin: 0;
+}
+.nextViews button {
+  min-height: 36px;
+  font-size: 13px;
+  text-align: left;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.nextViews {
+  margin-top: 13px;
+}
+.compareNow {
+  margin-top: 15px;
+  flex-wrap: wrap;
+}
+.compareNow button {
+  display: grid;
+  gap: 4px;
+  justify-content: flex-start;
+  text-align: left;
+  flex: 1 1 110px;
+  padding: 10px 12px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  border-left: 3px solid var(--line);
+  border-radius: 0;
+  background: var(--surface);
+}
+.compareNow button:first-child {
+  background: var(--wash);
+  border-color: var(--signal);
+}
+.compareNow button:hover:not(:disabled) {
+  background: var(--soft);
+  border-color: var(--text);
+}
+.compareNow button:disabled {
+  opacity: 1;
+}
+.compareNow strong {
+  font-size: clamp(17px, 1.4vw, 26px);
+  letter-spacing: -0.04em;
+}
+.compareNow small {
+  margin: 0;
+}
+.pairRibbon {
+  background: #151514;
+  color: #eee;
+  border-radius: 6px;
+  padding: 17px 20px;
+  justify-content: space-between;
+  font-size: 13px;
+  flex-wrap: wrap;
+}
+.pairRibbon strong {
+  display: block;
+  color: var(--signal);
+  font-size: 21px;
+  letter-spacing: -0.03em;
+}
+.pairRibbon button {
+  color: white;
+  font-size: 13px;
+  padding: 10px;
+  border: 1px solid #606059;
+}
+.pairRibbon button:hover {
+  background: #333;
+}
+.obs .peers .distance {
+  background: var(--text);
+}
+.obs .oNotice,
+.obs > [role] {
+  padding: 12px 2vw;
+}
+@media (min-width: 1000px) {
+  .obs .oGrid {
+    grid-template-columns: minmax(0, 2.35fr) minmax(340px, 1fr);
+  }
+  .obs .oTools label {
+    max-width: 17vw;
+  }
+}
+@media (max-width: 850px) {
+  .obs .oNav {
+    flex-wrap: nowrap;
+    scrollbar-width: thin;
+  }
+  .obs .oNav button {
+    padding: 9px 10px;
+    min-height: 38px;
+  }
+  .obs .oTime {
+    min-width: 0;
+  }
+  .obs .oTime button:not([aria-label*="time"]) {
+    display: none;
+  }
+  .obs .oTools {
+    padding-inline: 12px;
+    gap: 8px;
+  }
+  .obs .oTop {
+    padding: 10px 13px;
+  }
+  .obs .oPanel {
+    padding: 14px;
+  }
+  .obs .oGrid > div:nth-child(2) {
+    border: 0;
+  }
+  .obs .oTop strong {
+    font-size: 20px;
+  }
+  .pairRibbon {
+    padding: 12px;
+    gap: 6px;
+  }
+  .pairRibbon strong {
+    font-size: 16px;
+  }
+  .obs .oTop span {
+    flex: 1;
+  }
+  .obs .oTop .oRow {
+    flex: 1;
+  }
+  .obs .oTime input {
+    min-width: 0;
+  }
+}

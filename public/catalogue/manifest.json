@@ -1,0 +1,224 @@
+{
+  "version": 1,
+  "sha256": "941e6bd91cd77f72c86d26190e8b0c2e62862a3c034e86fb01c2b0475ab835ea",
+  "records": 129,
+  "retained": 0,
+  "requests": [
+    {
+      "url": "https://api.crossref.org/works/10.3386/w14570",
+      "topic": "Housing & urban policy",
+      "retrieved": "2026-12-27T16:28:33Z",
+      "total": 1,
+      "skipped": 0,
+      "duplicates": 0
+    },
+    {
+      "url": "https://api.crossref.org/works/10.3386/w21156",
+      "topic": "Housing & urban policy",
+      "retrieved": "2026-12-27T16:28:35Z",
+      "total": 1,
+      "skipped": 0,
+      "duplicates": 0
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1257/aer.20150572",
+      "topic": "Housing & urban policy",
+      "retrieved": "2026-12-27T16:28:37Z",
+      "total": 1,
+      "skipped": 0,
+      "duplicates": 0
+    },
+    {
+      "url": "https://api.crossref.org/works?query.title=housing+vouchers&rows=12&filter=type%3Ajournal-article",
+      "topic": "Housing & urban policy",
+      "retrieved": "2026-12-27T16:28:38Z",
+      "total": 12,
+      "skipped": 0,
+      "duplicates": 0
+    },
+    {
+      "url": "https://api.openalex.org/works?filter=title.search%3Ahousing+vouchers%2Ctype%3Aarticle&per_page=12",
+      "topic": "Housing & urban policy",
+      "retrieved": "2026-12-27T16:28:43Z",
+      "total": 12,
+      "skipped": 1,
+      "duplicates": 7
+    },
+    {
+      "url": "https://api.datacite.org/dois?query=titles.title%3A%22housing+vouchers%22&page%5Bsize%5D=4",
+      "topic": "Housing & urban policy",
+      "retrieved": "2026-12-27T16:28:44Z",
+      "total": 4,
+      "skipped": 0,
+      "duplicates": 0
+    },
+    {
+      "url": "https://api.crossref.org/works/10.3386/w13931",
+      "topic": "Employment & development",
+      "retrieved": "2026-12-27T16:29:02Z",
+      "total": 1,
+      "skipped": 0,
+      "duplicates": 0
+    },
+    {
+      "url": "https://api.crossref.org/works/10.4073/csr.2013.9",
+      "topic": "Employment & development",
+      "retrieved": "2026-12-27T16:29:04Z",
+      "total": 1,
+      "skipped": 0,
+      "duplicates": 0
+    },
+    {
+      "url": "https://api.crossref.org/works?query.title=vocational+training+employment&rows=12&filter=type%3Ajournal-article",
+      "topic": "Employment & development",
+      "retrieved": "2026-12-27T16:29:05Z",
+      "total": 12,
+      "skipped": 0,
+      "duplicates": 0
+    },
+    {
+      "url": "https://api.openalex.org/works?filter=title.search%3Avocational+training+employment%2Ctype%3Aarticle&per_page=12",
+      "topic": "Employment & development",
+      "retrieved": "2026-12-27T16:29:10Z",
+      "total": 12,
+      "skipped": 3,
+      "duplicates": 5
+    },
+    {
+      "url": "https://api.datacite.org/dois?query=titles.title%3A%22vocational+training+employment%22&page%5Bsize%5D=4",
+      "topic": "Employment & development",
+      "retrieved": "2026-12-27T16:29:12Z",
+      "total": 4,
+      "skipped": 0,
+      "duplicates": 0
+    },
+    {
+      "url": "https://api.crossref.org/works/10.3386/w20344",
+      "topic": "Governance & institutions",
+      "retrieved": "2026-12-27T16:29:19Z",
+      "total": 1,
+      "skipped": 0,
+      "duplicates": 0
+    },
+    {
+      "url": "https://api.crossref.org/works?query.title=electronic+procurement&rows=12&filter=type%3Ajournal-article",
+      "topic": "Governance & institutions",
+      "retrieved": "2026-12-27T16:29:21Z",
+      "total": 12,
+      "skipped": 2,
+      "duplicates": 0
+    },
+    {
+      "url": "https://api.openalex.org/works?filter=title.search%3Aelectronic+procurement%2Ctype%3Aarticle&per_page=12",
+      "topic": "Governance & institutions",
+      "retrieved": "2026-12-27T16:29:25Z",
+      "total": 12,
+      "skipped": 3,
+      "duplicates": 3
+    },
+    {
+      "url": "https://api.datacite.org/dois?query=titles.title%3A%22electronic+procurement%22&page%5Bsize%5D=4",
+      "topic": "Governance & institutions",
+      "retrieved": "2026-12-27T16:29:26Z",
+      "total": 4,
+      "skipped": 0,
+      "duplicates": 0
+    },
+    {
+      "url": "https://api.crossref.org/works/10.3386/w26600",
+      "topic": "Social protection",
+      "retrieved": "2026-12-27T16:29:38Z",
+      "total": 1,
+      "skipped": 0,
+      "duplicates": 0
+    },
+    {
+      "url": "https://api.crossref.org/works?query.title=unconditional+cash+transfers&rows=12&filter=type%3Ajournal-article",
+      "topic": "Social protection",
+      "retrieved": "2026-12-27T16:29:40Z",
+      "total": 12,
+      "skipped": 0,
+      "duplicates": 0
+    },
+    {
+      "url": "https://api.openalex.org/works?filter=title.search%3Aunconditional+cash+transfers%2Ctype%3Aarticle&per_page=12",
+      "topic": "Social protection",
+      "retrieved": "2026-12-27T16:29:44Z",
+      "total": 12,
+      "skipped": 1,
+      "duplicates": 5
+    },
+    {
+      "url": "https://api.datacite.org/dois?query=titles.title%3A%22unconditional+cash+transfers%22&page%5Bsize%5D=4",
+      "topic": "Social protection",
+      "retrieved": "2026-12-27T16:29:46Z",
+      "total": 4,
+      "skipped": 0,
+      "duplicates": 0
+    },
+    {
+      "url": "https://api.crossref.org/works/10.3386/w11904",
+      "topic": "Education",
+      "retrieved": "2026-12-27T16:30:02Z",
+      "total": 1,
+      "skipped": 0,
+      "duplicates": 0
+    },
+    {
+      "url": "https://api.crossref.org/works?query.title=remedial+education&rows=12&filter=type%3Ajournal-article",
+      "topic": "Education",
+      "retrieved": "2026-12-27T16:30:04Z",
+      "total": 12,
+      "skipped": 1,
+      "duplicates": 0
+    },
+    {
+      "url": "https://api.openalex.org/works?filter=title.search%3Aremedial+education%2Ctype%3Aarticle&per_page=12",
+      "topic": "Education",
+      "retrieved": "2026-12-27T16:30:09Z",
+      "total": 12,
+      "skipped": 5,
+      "duplicates": 3
+    },
+    {
+      "url": "https://api.datacite.org/dois?query=titles.title%3A%22remedial+education%22&page%5Bsize%5D=4",
+      "topic": "Education",
+      "retrieved": "2026-12-27T16:30:11Z",
+      "total": 4,
+      "skipped": 0,
+      "duplicates": 0
+    },
+    {
+      "url": "https://api.crossref.org/works/10.3386/w20690",
+      "topic": "Trade & industry",
+      "retrieved": "2026-12-27T16:30:15Z",
+      "total": 1,
+      "skipped": 0,
+      "duplicates": 0
+    },
+    {
+      "url": "https://api.crossref.org/works?query.title=export+promotion+firms&rows=12&filter=type%3Ajournal-article",
+      "topic": "Trade & industry",
+      "retrieved": "2026-12-27T16:30:17Z",
+      "total": 12,
+      "skipped": 0,
+      "duplicates": 0
+    },
+    {
+      "url": "https://api.openalex.org/works?filter=title.search%3Aexport+promotion+firms%2Ctype%3Aarticle&per_page=12",
+      "topic": "Trade & industry",
+      "retrieved": "2026-12-27T16:30:23Z",
+      "total": 12,
+      "skipped": 2,
+      "duplicates": 3
+    },
+    {
+      "url": "https://api.datacite.org/dois?query=titles.title%3A%22export+promotion+firms%22&page%5Bsize%5D=4",
+      "topic": "Trade & industry",
+      "retrieved": "2026-12-27T16:30:25Z",
+      "total": 0,
+      "skipped": 0,
+      "duplicates": 0
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+name: Check international data release
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: observatory-check
+  cancel-in-progress: false
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python -m unittest pipeline.test_observatory
+      - run: python -m pipeline.observatory --refresh
+      - run: python -m unittest pipeline.test_observatory
+      - run: python -m pipeline.check_observations --fetch
+      - name: Summarize candidate revisions only
+        run: python -m json.tool raw/observatory/revision.json >> "$GITHUB_STEP_SUMMARY"

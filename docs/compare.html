@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>PolicyLab · Phase 6.5 visual review</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: #101010;
+        color: #fff;
+        font:
+          16px/1.4 system-ui,
+          sans-serif;
+        color-scheme: dark;
+      }
+      main {
+        max-width: 1600px;
+        margin: auto;
+        padding: 18px 3vw;
+      }
+      header,
+      footer,
+      .actions {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      header {
+        justify-content: space-between;
+        margin-bottom: 16px;
+      }
+      h1 {
+        font-size: clamp(20px, 2.1vw, 30px);
+        margin: 0;
+        letter-spacing: -0.045em;
+      }
+      span,
+      a {
+        color: #ffda26;
+      }
+      select,
+      button {
+        min-height: 44px;
+        font: inherit;
+        background: #262625;
+        color: white;
+        border: 1px solid #666;
+        border-radius: 5px;
+        padding: 6px 12px;
+        cursor: pointer;
+      }
+      select {
+        max-width: 100%;
+      }
+      button:hover {
+        background: #ffda26;
+        color: black;
+      }
+      :focus-visible {
+        outline: 3px solid #ffda26;
+        outline-offset: 3px;
+      }
+      figure {
+        position: relative;
+        width: min(100%, 117vh);
+        margin: 0 auto;
+        background: #292929;
+      }
+      figure.phone {
+        width: min(100%, 34vh);
+      }
+      img {
+        width: 100%;
+        display: block;
+      }
+      #old {
+        position: absolute;
+        inset: 0;
+        height: 100%;
+        object-fit: contain;
+        background: #282827;
+        clip-path: inset(0 calc(100% - var(--split)) 0 0);
+      }
+      i {
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        left: var(--split);
+        width: 2px;
+        background: #ffda26;
+        box-shadow: 0 0 0 1px #080808;
+      }
+      footer {
+        margin: 15px auto 0;
+        max-width: 960px;
+      }
+      input {
+        flex: 1;
+        min-width: 80px;
+        accent-color: #ffda26;
+        cursor: ew-resize;
+        height: 36px;
+      }
+      p {
+        margin: 9px auto;
+        text-align: center;
+        color: #ccc;
+        font-size: 14px;
+      }
+      @media (max-width: 600px) {
+        .actions,
+        select {
+          width: 100%;
+        }
+        .actions button {
+          flex: 1;
+        }
+        .actions {
+          gap: 6px;
+        }
+        footer {
+          gap: 6px;
+        }
+        main {
+          padding-top: 10px;
+        }
+        figure.phone {
+          width: min(100%, 28vh);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1><span>PolicyLab</span> / Design review</h1>
+        <div class="actions">
+          <select id="workspace" aria-label="Workspace"></select>
+          <button id="prev">← Previous</button><button id="next">Next →</button>
+        </div>
+      </header>
+      <figure>
+        <img id="current" alt="Current capture" />
+        <img id="old" alt="Earlier capture" /><i aria-hidden="true"></i>
+      </figure>
+      <footer>
+        <button id="before">Before</button>
+        <input
+          id="divider"
+          type="range"
+          min="0"
+          max="100"
+          value="0"
+          aria-label="Share of previous interface visible"
+        />
+        <button id="after">After</button>
+      </footer>
+      <p id="note" role="status"></p>
+      <p>
+        Move the slider to compare. Open full size ·
+        <a id="previousLink">0.6.0</a> / <a id="newLink">0.6.5</a>
+      </p>
+    </main>
+    <script>
+      const captures = [
+        ["First visit", "desktop", "home"],
+        ["Project library", "projects"],
+        ["Policy Canvas", "desktop"],
+        ["Mobile canvas", "mobile"],
+        ["Inspector", "inspect"],
+        ["Policy Explorer", "explorer"],
+        ["Evidence Register", "register"],
+        ["EvidenceGap", "matrix"],
+        ["Evidence Network", "network"],
+        ["Country Observatory", "observatory"],
+        ["Country comparison", "country-compare"],
+        ["Peer Finder", "peers-dark"],
+        ["Transferability", "transferability"],
+        ["Scenario Laboratory", "scenario"],
+        ["Mobile simulation", "scenario-phone"],
+        ["Decision Lab", "decision"],
+        ["Budget optimizer", "decision-budget"],
+        ["Policy Clash", "decision-clash"],
+        ["Mobile decisions", "decision-phone"],
+        ["Export", "export"],
+        ["Canvas help", "help"],
+      ];
+      const pick = document.querySelector("#workspace"),
+        figure = document.querySelector("figure"),
+        range = document.querySelector("#divider");
+      captures.forEach(([name], i) =>
+        pick.add(new Option(String(i + 1).padStart(2, "0") + " / " + name, i)),
+      );
+      function change(n) {
+        const i = (pick.selectedIndex + n + captures.length) % captures.length;
+        pick.selectedIndex = i;
+        const [title, file, now = file] = captures[i];
+        figure.classList.toggle("phone", /phone|mobile|inspect/.test(file));
+        for (const [id, link, path, version] of [
+          ["old", "previousLink", "before/" + file, "0.6.0"],
+          ["current", "newLink", now, "0.6.5"],
+        ]) {
+          const img = document.getElementById(id);
+          img.alt = title + " in PolicyLab " + version;
+          img.src = "screenshots/" + path + ".png";
+          document.getElementById(link).href = img.src;
+        }
+        document.getElementById("note").textContent =
+          i === 0
+            ? "Previously PolicyLab opened directly in the model editor."
+            : title + " · Example selections and screen sizes can vary.";
+      }
+      function split(n) {
+        range.value = n;
+        range.setAttribute(
+          "aria-valuetext",
+          n + "% before, " + (100 - n) + "% after",
+        );
+        figure.style.setProperty("--split", n + "%");
+        figure.querySelector("i").hidden = n == 0 || n == 100;
+      }
+      pick.onchange = () => change(0);
+      document.querySelector("#prev").onclick = () => change(-1);
+      document.querySelector("#next").onclick = () => change(1);
+      document.querySelector("#after").onclick = () => split(0);
+      document.querySelector("#before").onclick = () => split(100);
+      range.oninput = () => split(range.value);
+      change(0);
+      split(0);
+    </script>
+  </body>
+</html>
